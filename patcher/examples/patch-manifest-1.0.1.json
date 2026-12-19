@@ -1,0 +1,25 @@
+{
+  "game": "Aether Online: Lorencia — Solo Classic",
+  "id": "AO-LOR-001",
+  "version": "1.0.1",
+  "build": "2026.12.19",
+  "name": "Golden Tree",
+  "channel": "live",
+  "released": "2026-12-19T02:53:53.240Z",
+  "notes": "patch-notes/1.0.1.md",
+  "totalSize": 23,
+  "files": [
+    {
+      "path": "assets/app.js",
+      "url": "https://aethervaleonline.duckdns.org/assets/app.js",
+      "sha256": "f8c4fe40b61d8c10ec5eb7d3bd03dd8b0687fd78611dc681a701c0270f86a129",
+      "size": 15
+    },
+    {
+      "path": "shell_login.data",
+      "url": "https://aethervaleonline.duckdns.org/shell_login.data",
+      "sha256": "83fb269c7f44554b0b647fd80de15118a52d08867099fad53f5e0ca661a8ec97",
+      "size": 8
+    }
+  ]
+}

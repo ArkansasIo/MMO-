@@ -1,0 +1,76 @@
+{
+  "author": "Rimhin Studios: Hyakume Shinpo",
+  "build": {
+    "appId": "com.rimhinstudios.aetheronline.launcher",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**",
+      "www/**",
+      "lib/**",
+      "package.json"
+    ],
+    "icon": "resources/icon.png",
+    "linux": {
+      "artifactName": "AetherOnline-${version}-linux-${arch}.${ext}",
+      "category": "Game",
+      "maintainer": "Rimhin Studios: Hyakume Shinpo",
+      "target": [
+        "AppImage",
+        "deb"
+      ]
+    },
+    "mac": {
+      "artifactName": "AetherOnline-${version}-mac-${arch}.${ext}",
+      "category": "public.app-category.games",
+      "gatekeeperAssess": false,
+      "hardenedRuntime": false,
+      "identity": null,
+      "target": [
+        {
+          "arch": [
+            "x64",
+            "arm64"
+          ],
+          "target": "zip"
+        }
+      ]
+    },
+    "productName": "Aether Online",
+    "win": {
+      "artifactName": "AetherOnline-${version}-win-${arch}.${ext}",
+      "target": [
+        {
+          "arch": [
+            "x64"
+          ],
+          "target": "zip"
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "deb": {
+      "compression": "gz"
+    }
+  },
+  "copyright": "\u00a9 2026 ArkansasIo / Rimhin Studios",
+  "description": "Aether Online Lorencia Solo Classic launcher for Windows, macOS and Linux (Rimhin Studios)",
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "main": "electron/main.cjs",
+  "name": "aether-online-launcher",
+  "private": true,
+  "scripts": {
+    "dist:linux": "electron-builder --linux AppImage deb",
+    "dist:mac": "electron-builder --mac zip",
+    "dist:win": "electron-builder --win zip",
+    "start": "electron .",
+    "test": "node --test tests/patch.test.cjs tests/repair.test.cjs"
+  },
+  "version": "1.0.0",
+  "homepage": "https://aethervaleonline.duckdns.org/"
+}

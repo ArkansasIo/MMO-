@@ -1,0 +1,63 @@
+Aether Online: Lorencia — same-origin hosting (Linode / nginx)
+================================================================
+
+The 210 MB world package (assets/shell_login.data, 219,797,510 bytes,
+SHA-256 e478d52ade05ae9656b63c3c94739efb722b4197ff1dcef8ba71f3294016407a)
+ships with the game and streams progressively from this same server.
+Nothing in the load path points at a third-party host anymore — that
+external fetch is what used to interrupt loading ("check Wi-Fi, then
+tap Refresh") even on a healthy connection.
+
+Honest limit: the classic Emscripten engine needs its FULL data
+package before Enter World opens. The package metadata lists 3,542
+files with byte offsets (Music ~60 MB, Sound ~47 MB, Monster ~27 MB,
+World1-12 ~2-3 MB each), so Range-fetching subsets is technically
+possible, but the engine's run dependency waits for the whole package
+and creates every file from one ArrayBuffer. Lazy per-zone loading
+needs a repacked engine build; until then the package streams in the
+background while homepage/title/realms/creation stay usable, resumes
+from the byte it reached after a drop, and is cached on the device
+(Cache Storage / IndexedDB) so later visits do not re-download it.
+Only files whose manifest version changes re-download (patch).
+
+nginx (inside the server block serving this tree):
+
+    # World package + engine: long cache, Range resume.
+    # nginx serves byte ranges for static files by default.
+    location ~* \.(data|wasm)$ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        # Precompressed variants if generated (see below). Do NOT enable
+        # on-the-fly gzip for .data: a partial encoded body cannot be
+        # Range-resumed by decoded byte offset. The client detects an
+        # encoded 206 and restarts the file cleanly, but identity +
+        # Range is the fast path for resumes.
+        gzip off;
+        try_files $uri =404;
+    }
+
+    # Shell + art: cache, revalidate on patch (versioned URLs).
+    location /assets/ {
+        add_header Cache-Control "public, max-age=86400";
+        try_files $uri =404;
+    }
+
+    # Text shell assets compress well (~27% on the data package too,
+    # 210 MB -> ~154 MB at gzip -6, for full first downloads only).
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+    # If the brotli module is installed:
+    # brotli on;
+    # brotli_types text/css application/javascript application/json image/svg+xml;
+
+Optional precompression for the first full download (serve the .gz
+only to clients sending Accept-Encoding: gzip, with
+Content-Encoding: gzip and Vary: Accept-Encoding; keep identity +
+Range for resumes):
+
+    gzip -6 -k assets/shell_login.data   # ~154 MB
+    brotli -q 5 -k assets/shell_login.data
+
+Verify after deploy:
+    curl -sI https://<host>/assets/shell_login.data
+    curl -s -H 'Range: bytes=1000000-1000099' -o /dev/null -w '%{http_code} %{size_download}\n' \
+        https://<host>/assets/shell_login.data   # expect 206 and 100

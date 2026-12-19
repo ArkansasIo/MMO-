@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aether Online — Lorencia</title>
+<link rel="icon" href="assets/icon.png">
+<style>
+:root{--gold:#c8af7a;--bright:#efd594;--cta:#e8c476;--bronze:#8a6d35;--navy:#0b1226;--teal:#2dd4bf;--ivory:#f1eee4}
+*{box-sizing:border-box;margin:0;font-family:Georgia,'Times New Roman',serif}
+body{background:var(--navy);color:var(--ivory);overflow:hidden;height:100vh}
+.bg{position:fixed;inset:0;background:url(assets/bg.jpg) center/cover;filter:brightness(.82)}
+.bg:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,38,.25),transparent 40%,rgba(11,18,38,.88))}
+.screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.screen.on{display:flex}
+.logo{text-align:center;text-shadow:0 4px 30px #000}
+.logo h1{font-size:76px;letter-spacing:14px;color:var(--bright);font-weight:700}
+.logo h2{font-size:30px;letter-spacing:22px;color:var(--gold);margin-top:6px}
+.logo h3{font-size:15px;letter-spacing:10px;color:var(--ivory);opacity:.9;margin-top:10px}
+.rule{width:420px;height:2px;background:linear-gradient(90deg,transparent,var(--cta),transparent);margin:22px auto}
+.studio{letter-spacing:4px;color:var(--gold);font-size:14px;text-align:center}
+.barwrap{width:560px;max-width:80vw;height:18px;border:2px solid var(--bronze);border-radius:9px;background:rgba(11,18,38,.75);overflow:hidden;margin-top:26px}
+.bar{height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--bright));transition:width .3s}
+.status{margin-top:14px;color:var(--bright);letter-spacing:2px;font-size:15px;text-shadow:0 2px 8px #000}
+nav{position:fixed;left:0;top:0;bottom:0;width:240px;z-index:3;padding:90px 22px;background:linear-gradient(90deg,rgba(11,18,38,.92),rgba(11,18,38,.45),transparent);display:none;flex-direction:column;gap:6px}
+nav.on{display:flex}
+nav button{background:none;border:0;color:var(--ivory);text-align:left;font-size:19px;letter-spacing:3px;padding:10px 8px;cursor:pointer;white-space:nowrap}
+nav button:hover,nav button.sel{color:var(--bright);border-left:3px solid var(--cta)}
+main{position:fixed;inset:0;z-index:2;display:none;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:64px}
+main.on{display:flex}
+.play{background:linear-gradient(180deg,var(--bright),var(--cta) 55%,var(--bronze));color:#241a05;border:2px solid var(--bright);font-size:30px;letter-spacing:10px;padding:18px 92px;border-radius:8px;cursor:pointer;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.play:hover{filter:brightness(1.1)} .play:disabled{opacity:.55;cursor:wait}
+.patch{margin-top:18px;color:var(--bright);letter-spacing:2px;text-shadow:0 2px 8px #000;font-size:15px;text-align:center}
+footer{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;justify-content:space-between;padding:12px 20px;font-size:13px;color:var(--gold);letter-spacing:2px;background:linear-gradient(0deg,rgba(11,18,38,.95),transparent)}
+.panel{position:fixed;right:36px;top:90px;width:400px;max-width:90vw;z-index:5;background:rgba(11,18,38,.94);border:1px solid var(--bronze);border-radius:10px;padding:22px;display:none}
+.panel.on{display:block}.panel h4{color:var(--bright);letter-spacing:4px;margin-bottom:14px;font-size:19px}
+.panel label{display:block;font-size:13px;letter-spacing:2px;color:var(--gold);margin:12px 0 5px}
+.panel input[type=text]{width:100%;padding:9px;background:#101a38;color:var(--ivory);border:1px solid var(--bronze);border-radius:5px}
+.panel .row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:15px}
+.btn{margin-top:18px;background:var(--bronze);color:#fff;border:1px solid var(--cta);padding:10px 22px;letter-spacing:3px;cursor:pointer;border-radius:6px}
+.small{font-size:13px;opacity:.85;line-height:1.55}
+.repair{margin-top:14px;background:rgba(11,18,38,.8);color:var(--bright);border:1px solid var(--bronze);font-size:15px;letter-spacing:4px;padding:10px 34px;border-radius:6px;cursor:pointer}
+.repair:hover{border-color:var(--cta)} .repair:disabled{opacity:.55;cursor:wait}
+.check{font-size:13px;line-height:1.5;margin:8px 0;padding-left:22px;position:relative}
+.check b{color:var(--bright);letter-spacing:1px}
+.check.ok:before{content:'✓';position:absolute;left:0;color:var(--teal)}
+.check.fixed:before{content:'⚒';position:absolute;left:0;color:var(--cta)}
+.check.warn:before{content:'!';position:absolute;left:4px;color:#f5c542;font-weight:700}
+.check.error:before{content:'✗';position:absolute;left:0;color:#f87171}
+</style></head><body>
+<div class="bg"></div>
+
+<section id="splash" class="screen on">
+  <div class="logo"><h1>AETHER</h1><h2>ONLINE</h2><div class="rule"></div><h3>LORENCIA · SOLO CLASSIC</h3></div>
+  <p class="studio" style="margin-top:44px">RIMHIN STUDIOS: HYAKUME SHINPO</p>
+  <p class="small">Players first, honestly: no pay-to-win, power is earned in the world.</p>
+</section>
+
+<section id="loading" class="screen">
+  <div class="logo"><h1 style="font-size:52px">AETHER ONLINE</h1><h3>LORENCIA · SOLO CLASSIC</h3></div>
+  <div class="barwrap"><div class="bar" id="loadbar"></div></div>
+  <p class="status" id="loadstatus">Checking for updates…</p>
+</section>
+
+<nav id="rail">
+  <button class="sel" data-act="play">▶ PLAY</button>
+  <button data-act="news">NEWS</button>
+  <button data-act="realms">REALMS</button>
+  <button data-act="patch">CHECK PATCH</button>
+  <button data-act="repair">REPAIR</button>
+  <button data-act="settings">SETTINGS</button>
+</nav>
+
+<main id="home">
+  <div class="logo" style="margin-bottom:38px"><h1>AETHER ONLINE</h1><h2>LORENCIA</h2><h3>SOLO CLASSIC</h3></div>
+  <button class="play" id="playbtn">PLAY</button>
+  <p class="patch" id="patchstatus">Ready.</p>
+  <div class="barwrap" id="patchwrap" style="display:none"><div class="bar" id="patchbar"></div></div>
+  <button class="repair" id="repairbtn" title="Auto-fix debug: check game site, patch manifest, cache hashes and storage, and repair safe problems">⚒ REPAIR</button>
+</main>
+
+<aside class="panel" id="panel"><h4 id="paneltitle">SETTINGS</h4><div id="panelbody"></div></aside>
+
+<footer><span>RIMHIN STUDIOS · OAKVILLE, ONTARIO</span>
+<span id="verline">v1.0.0 · Build 2026.12.18 · “Golden Tree” · ID AO-LOR-001</span>
+<span>© 2026 ArkansasIo</span></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const bridge=window.aetherBridge||null;
+let cfg={gameUrl:'https://aethervaleonline.duckdns.org/',manifestUrl:'https://aethervaleonline.duckdns.org/patch-manifest.json',openExternal:false,fullscreen:false,music:true};
+const shot=new URLSearchParams(location.search).get('shot');
+function show(id){document.querySelectorAll('.screen,main,nav').forEach(e=>e.classList.remove('on'));
+  if(id==='home'){$('home').classList.add('on');$('rail').classList.add('on');}
+  else $(id).classList.add('on');}
+async function patchCheck(){
+  $('patchstatus').textContent='Checking for updates…';
+  if(!bridge){$('patchstatus').textContent='Web preview — patch check runs in the desktop launcher.';return;}
+  const r=await bridge.checkPatch();
+  $('patchwrap').style.display='none';
+  if(r.status==='up-to-date')$('patchstatus').textContent=`Up to date — v${r.version}. Cached files reused, nothing re-downloaded.`;
+  else if(r.status==='patched')$('patchstatus').textContent=`Patch v${r.version} installed — ${r.downloaded.length} file(s) updated, rest served from cache.`;
+  else if(r.status==='no-manifest')$('patchstatus').textContent='No patch server reachable yet — playing the web version. Try ⚒ REPAIR below if Play fails.';
+  else $('patchstatus').textContent='Patch check failed: '+(r.error||r.status)+' — try ⚒ REPAIR below.';
+  if(r.version)$('verline').textContent=`v${r.version}${r.build?' · Build '+r.build:''}${r.name?' · “'+r.name+'”':''} · ID AO-LOR-001`;
+}
+if(bridge)bridge.onPatchProgress(p=>{$('patchwrap').style.display='block';
+  $('patchbar').style.width=(p.totalBytes?Math.round(100*p.doneBytes/p.totalBytes):0)+'%';
+  $('patchstatus').textContent='Downloading patch: '+p.file;});
+async function boot(){
+  if(bridge)cfg=await bridge.getConfig();
+  if(shot==='splash')return;
+  show('loading');
+  for(let i=0;i<=100;i+=10){$('loadbar').style.width=i+'%';
+    $('loadstatus').textContent=i<50?'Checking for updates…':i<90?'Loading Lorencia…':'Ready.';
+    if(!shot)await new Promise(r=>setTimeout(r,140));}
+  show('home'); patchCheck();
+}
+if(shot==='home'){show('home');$('patchstatus').textContent='Up to date — cached files reused, patch-only downloads.';}
+else setTimeout(boot,shot?0:1800);
+$('playbtn').onclick=async()=>{
+  if(!bridge){location.href=cfg.gameUrl;return;}
+  $('playbtn').disabled=true;$('patchstatus').textContent='Entering Lorencia…';
+  const r=await bridge.play();
+  if(!r.ok){$('playbtn').disabled=false;$('patchstatus').textContent=r.error;}
+};
+function panel(title,html){$('paneltitle').textContent=title;$('panelbody').innerHTML=html;$('panel').classList.add('on');}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function runRepairUI(){
+  if(!bridge){panel('REPAIR','<p class="small">Web preview — Repair runs in the desktop launcher (Windows / Mac / Linux).</p>');return;}
+  const btn=$('repairbtn');btn.disabled=true;btn.textContent='⚒ REPAIRING…';
+  $('patchstatus').textContent='Running diagnostics — game site, manifest, cache hashes, storage…';
+  try{
+    const r=await bridge.repair();
+    if(r.config)cfg={...cfg,...r.config};
+    const rows=(r.checks||[]).map(c=>`<p class="check ${esc(c.status)}"><b>${esc(c.label)}</b> — ${esc(c.detail)}</p>`).join('');
+    const summary=r.error?('Repair failed: '+r.error)
+      :(r.fixes&&r.fixes.length?`Auto-fixed: ${r.fixes.join('; ')}.`
+        :(r.ok?'All checks passed — nothing to repair.':'Some checks need attention (see panel).'));
+    panel('REPAIR — AUTO-FIX DEBUG',rows+`<p class="small" style="margin-top:12px">${esc(summary)}</p>`);
+    $('patchstatus').textContent=summary;
+  }catch(e){$('patchstatus').textContent='Repair failed: '+e.message;}
+  btn.disabled=false;btn.textContent='⚒ REPAIR';$('patchwrap').style.display='none';
+}
+$('repairbtn').onclick=runRepairUI;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+  const a=b.dataset.act;
+  if(a==='play'){$('panel').classList.remove('on');}
+  if(a==='patch')patchCheck();
+  if(a==='repair')runRepairUI();
+  if(a==='news')panel('NEWS','<p class="small">Aether Online: Lorencia — Solo Classic.<br><br>9 realms · 50 worlds per realm · 100 players per world · 5,000 per realm · 20 character slots per account per realm.<br><br>Patch notes appear here when the patch server is live.</p>');
+  if(a==='realms')panel('REALMS','<p class="small">Lorencia · Noria · Devias · Golden Tree · Icarus · Atlans<br>+ 3 locked realms to come.<br><br>Realm status appears here when servers are live.</p>');
+  if(a==='settings')panel('SETTINGS',`
+    <label>GAME URL (SPACE / LINODE)</label><input type="text" id="s-url" value="${cfg.gameUrl}">
+    <label>PATCH MANIFEST URL</label><input type="text" id="s-manifest" value="${cfg.manifestUrl}">
+    <div class="row"><span>Open game in browser</span><input type="checkbox" id="s-ext" ${cfg.openExternal?'checked':''}></div>
+    <div class="row"><span>Fullscreen on Play</span><input type="checkbox" id="s-fs" ${cfg.fullscreen?'checked':''}></div>
+    <div class="row"><span>Music</span><input type="checkbox" id="s-music" ${cfg.music?'checked':''}></div>
+    <button class="btn" id="s-save">SAVE</button>
+    <button class="btn" id="s-clear">CLEAR CACHE</button>
+    <p class="small" style="margin-top:12px">Downloads are cached on this computer and only re-download when an update or patch changes them.</p>`);
+  const save=$('s-save'); if(save)save.onclick=async()=>{
+    cfg={...cfg,gameUrl:$('s-url').value.trim(),manifestUrl:$('s-manifest').value.trim(),
+      openExternal:$('s-ext').checked,fullscreen:$('s-fs').checked,music:$('s-music').checked};
+    if(bridge)await bridge.saveConfig(cfg);
+    $('patchstatus').textContent='Settings saved.';$('panel').classList.remove('on');};
+  const clear=$('s-clear'); if(clear)clear.onclick=async()=>{
+    if(bridge)await bridge.clearCache();$('patchstatus').textContent='Cache cleared — next Play downloads fresh.';};
+});
+</script></body></html>

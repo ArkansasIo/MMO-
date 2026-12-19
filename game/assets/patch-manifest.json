@@ -1,0 +1,46 @@
+{
+  "patch": "2026.12.18-1",
+  "version": "v1.0.0",
+  "build": "2026.12.18",
+  "name": "Golden Tree",
+  "notes": [
+    "Same-origin hosting: world files stream progressively from this server (Range resume) and cache on device.",
+    "Only changed update/patch files re-download, with resume on drops.",
+    "Patcher: check for updates, patch notes, rollback and clear in Options."
+  ],
+  "files": [
+    {
+      "key": "shell_login.data",
+      "label": "World data",
+      "url": "assets/shell_login.data",
+      "size": 219797510,
+      "version": "6b1bded7",
+      "sha256": "e478d52ade05ae9656b63c3c94739efb722b4197ff1dcef8ba71f3294016407a",
+      "verifyHash": false
+    },
+    {
+      "key": "shell_login.wasm",
+      "label": "Game engine",
+      "url": "assets/shell_login.wasm",
+      "size": 3142270,
+      "version": "cc3b3efe",
+      "sha256": "cc3b3efeaad72090e27101aa732e7d2185a34571c293a205de22515e359aa1b1"
+    },
+    {
+      "key": "muserver.data",
+      "label": "Realm server data",
+      "url": "assets/muserver.data",
+      "size": 1498124,
+      "version": "8050579d",
+      "sha256": "8050579d8e361b52a09ebaf129f29bd410b2c6aeafed79d0ae8dc1def0f06ab1"
+    },
+    {
+      "key": "muserver.wasm",
+      "label": "Realm server engine",
+      "url": "assets/muserver.wasm",
+      "size": 715624,
+      "version": "6fa848a2",
+      "sha256": "6fa848a297e37be86393e7c6e5579e65ad5b0a84e2addccaddf2c3a56b4cfec9"
+    }
+  ]
+}
