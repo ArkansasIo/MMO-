@@ -33,10 +33,10 @@ The phone Space build (`mu-online-solo-classic`) landed with:
   CLASSIC lockup, Continue/Enter World, Realm select, Character
   select/New Character, Back only. Ship art and old MU branding
   removed from player-facing screens.
-- **Realm page** — 12 realms in two columns (6 per column), 100
-  character slots per realm, each realm 100 worlds, 5,000 players per
-  realm (50 per world).
-- **World page** — World 1–100 after realm selection.
+- **Realm page** — 9 realms, worlds under each realm, 50 worlds
+  per realm, 100 players per world, 5,000 players per realm
+  (50 × 100), 20 character slots per account per realm.
+- **World page** — World 1–50 after realm selection.
 - **Lobby per world** — realm/world header, player list, chat shell,
   character select/create entry, Enter World.
 - **Character selection + Diablo IV-style new-character system** —
@@ -63,7 +63,7 @@ built and screenshot-verified in the Space. Inside the unchanged
 210 MB game bundle, only 4 classes are truly playable today (others
 map “plays as” one of those), and distinct 18 classes, playable
 90 instances/quests/professions, levels 1–720 in-engine, real
-12×100 realm/world capacity and in-bundle model/world replacement
+9×50 realm/world capacity and in-bundle model/world replacement
 remain later server/client phases. Each spec section is labeled
 shell-now / data-rebuild / engine-later / design-only. Real
 DualSense-on-iPhone pairing and reaching in-game login on Stephen's
@@ -107,3 +107,16 @@ Engine/source code is MIT licensed — see `LICENSE.md` (notice retained
 as the licence requires). Original game assets, lore and audio remain
 the intellectual property of their respective owners; this is a
 non-commercial preservation / redesign project.
+
+
+## Update — bundle bypass, HUD, Linode (2026-12-18 evening)
+
+- Bundle bypass with **no Reveal step**: ships / old MU branding
+  never player-visible. The 210 MB bundle was **not repacked**
+  (no Emscripten rebuild; still cross-origin) — bypassed, not
+  deleted from inside the bundle.
+- New in-game HUD: FFXIV + WoW layout, God of War 4 UI graphics.
+- Same assets as templates, hi-res DPR grade, clear textures,
+  Elden Ring + God of War 4 look.
+- Linode aethervale-online rebuilt: Ubuntu 24.04, RUNNING,
+  192.53.120.179, backups cancelled. Deploy pending root LISH login.
