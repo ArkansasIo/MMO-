@@ -42,8 +42,8 @@ save(crop_to(im, 1170/2532, cx=0.5, cy=0.45), "phone_splash_portrait.jpg", (1170
 # Icons: tight helm crop. Helm centre approx x=0.50, y=0.16 of frame; crop square around it.
 def helm_crop(img, frac=0.34):
     w, h = img.size
-    side = int(min(w, h) * frac * 1.6)
-    cx, cy = int(w * 0.50), int(h * 0.185)
+    side = int(min(w, h) * 0.46)
+    cx, cy = int(w * 0.50), int(h * 0.16)
     x0 = max(0, min(w - side, cx - side // 2))
     y0 = max(0, min(h - side, cy - side // 2))
     return img.crop((x0, y0, x0 + side, y0 + side))

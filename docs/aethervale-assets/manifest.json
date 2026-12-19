@@ -1,0 +1,6158 @@
+{
+ "source": "github.com/ArkansasIo/Aethrvaleonline-1.5 public/ui/3d (main, fetched 2026-12-18 via GitHub connector; originals 1408x1760 / 1152x2048 WebP, 252 MB total, kept in /tmp/aeth/originals this session only)",
+ "optimization": "classes/races/bosses max dimension 1024px WebP q80; monsters max 512px WebP q75",
+ "categories": {
+  "classes": {
+   "count": 18,
+   "bytes": 1402412,
+   "mb": 1.4
+  },
+  "races": {
+   "count": 9,
+   "bytes": 641500,
+   "mb": 0.64
+  },
+  "bosses": {
+   "count": 36,
+   "bytes": 3085196,
+   "mb": 3.09
+  },
+  "monsters": {
+   "count": 338,
+   "bytes": 6361426,
+   "mb": 6.36
+  }
+ },
+ "files": [
+  {
+   "file": "classes/artificer.webp",
+   "category": "classes",
+   "aethervale_name": "artificer",
+   "width": 576,
+   "height": 1024,
+   "bytes": 75272,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Fist Master"
+  },
+  {
+   "file": "classes/beastmaster.webp",
+   "category": "classes",
+   "aethervale_name": "beastmaster",
+   "width": 819,
+   "height": 1024,
+   "bytes": 73228,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Muse Elf"
+  },
+  {
+   "file": "classes/berserker.webp",
+   "category": "classes",
+   "aethervale_name": "berserker",
+   "width": 819,
+   "height": 1024,
+   "bytes": 92588,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Rage Fighter"
+  },
+  {
+   "file": "classes/chronomancer.webp",
+   "category": "classes",
+   "aethervale_name": "chronomancer",
+   "width": 576,
+   "height": 1024,
+   "bytes": 78630,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Grand Master"
+  },
+  {
+   "file": "classes/dawnwarden.webp",
+   "category": "classes",
+   "aethervale_name": "dawnwarden",
+   "width": 576,
+   "height": 1024,
+   "bytes": 95648,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Dark Lord"
+  },
+  {
+   "file": "classes/einherjar.webp",
+   "category": "classes",
+   "aethervale_name": "einherjar",
+   "width": 576,
+   "height": 1024,
+   "bytes": 70100,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Dark Knight"
+  },
+  {
+   "file": "classes/galdr-mage.webp",
+   "category": "classes",
+   "aethervale_name": "galdr-mage",
+   "width": 819,
+   "height": 1024,
+   "bytes": 70796,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Dark Wizard"
+  },
+  {
+   "file": "classes/grovekeeper.webp",
+   "category": "classes",
+   "aethervale_name": "grovekeeper",
+   "width": 576,
+   "height": 1024,
+   "bytes": 62056,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "High Elf"
+  },
+  {
+   "file": "classes/necromancer.webp",
+   "category": "classes",
+   "aethervale_name": "necromancer",
+   "width": 819,
+   "height": 1024,
+   "bytes": 91876,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Summoner"
+  },
+  {
+   "file": "classes/runepriest.webp",
+   "category": "classes",
+   "aethervale_name": "runepriest",
+   "width": 576,
+   "height": 1024,
+   "bytes": 55822,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Lord Emperor"
+  },
+  {
+   "file": "classes/shadowblade.webp",
+   "category": "classes",
+   "aethervale_name": "shadowblade",
+   "width": 819,
+   "height": 1024,
+   "bytes": 60576,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Duel Master"
+  },
+  {
+   "file": "classes/skald.webp",
+   "category": "classes",
+   "aethervale_name": "skald",
+   "width": 819,
+   "height": 1024,
+   "bytes": 75854,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Dragon Knight"
+  },
+  {
+   "file": "classes/spellblade.webp",
+   "category": "classes",
+   "aethervale_name": "spellblade",
+   "width": 819,
+   "height": 1024,
+   "bytes": 81582,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Magic Gladiator"
+  },
+  {
+   "file": "classes/stormcaller.webp",
+   "category": "classes",
+   "aethervale_name": "stormcaller",
+   "width": 576,
+   "height": 1024,
+   "bytes": 76802,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Soul Master"
+  },
+  {
+   "file": "classes/valkyrie.webp",
+   "category": "classes",
+   "aethervale_name": "valkyrie",
+   "width": 576,
+   "height": 1024,
+   "bytes": 81796,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Blade Master"
+  },
+  {
+   "file": "classes/voidbinder.webp",
+   "category": "classes",
+   "aethervale_name": "voidbinder",
+   "width": 819,
+   "height": 1024,
+   "bytes": 86334,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Bloody Summoner"
+  },
+  {
+   "file": "classes/warden.webp",
+   "category": "classes",
+   "aethervale_name": "warden",
+   "width": 819,
+   "height": 1024,
+   "bytes": 85854,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Grow Lancer"
+  },
+  {
+   "file": "classes/wildhunter.webp",
+   "category": "classes",
+   "aethervale_name": "wildhunter",
+   "width": 819,
+   "height": 1024,
+   "bytes": 87598,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "title hero stage",
+    "character creation class portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_class": "Fairy Elf"
+  },
+  {
+   "file": "races/aethborn.webp",
+   "category": "races",
+   "aethervale_name": "aethborn",
+   "width": 576,
+   "height": 1024,
+   "bytes": 77274,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Lorencian"
+  },
+  {
+   "file": "races/alfar.webp",
+   "category": "races",
+   "aethervale_name": "alfar",
+   "width": 576,
+   "height": 1024,
+   "bytes": 62496,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Noria Elf"
+  },
+  {
+   "file": "races/draugr-touched.webp",
+   "category": "races",
+   "aethervale_name": "draugr-touched",
+   "width": 819,
+   "height": 1024,
+   "bytes": 77866,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Tarkan Ashborn"
+  },
+  {
+   "file": "races/dvergr.webp",
+   "category": "races",
+   "aethervale_name": "dvergr",
+   "width": 819,
+   "height": 1024,
+   "bytes": 82284,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Kanturu Gearborn"
+  },
+  {
+   "file": "races/huldrefolk.webp",
+   "category": "races",
+   "aethervale_name": "huldrefolk",
+   "width": 576,
+   "height": 1024,
+   "bytes": 58030,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Losttower Wraithborn"
+  },
+  {
+   "file": "races/jotunborn.webp",
+   "category": "races",
+   "aethervale_name": "jotunborn",
+   "width": 576,
+   "height": 1024,
+   "bytes": 79748,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Devias Frostborn"
+  },
+  {
+   "file": "races/skogfolk.webp",
+   "category": "races",
+   "aethervale_name": "skogfolk",
+   "width": 576,
+   "height": 1024,
+   "bytes": 58964,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Aida Verdant"
+  },
+  {
+   "file": "races/svartalfar.webp",
+   "category": "races",
+   "aethervale_name": "svartalfar",
+   "width": 576,
+   "height": 1024,
+   "bytes": 66570,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Icarus Skyborn"
+  },
+  {
+   "file": "races/vaettir-kin.webp",
+   "category": "races",
+   "aethervale_name": "vaettir-kin",
+   "width": 819,
+   "height": 1024,
+   "bytes": 78268,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "character creation race portrait",
+    "character selection card",
+    "character sheet portrait"
+   ],
+   "lorencia_race": "Atlans Tideborn"
+  },
+  {
+   "file": "bosses/boss-alfhild.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-alfhild",
+   "width": 576,
+   "height": 1024,
+   "bytes": 85332,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-aslaug.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-aslaug",
+   "width": 576,
+   "height": 1024,
+   "bytes": 75622,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-astrid.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-astrid",
+   "width": 576,
+   "height": 1024,
+   "bytes": 76252,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-balgath.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-balgath",
+   "width": 819,
+   "height": 1024,
+   "bytes": 126474,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-bergdis.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-bergdis",
+   "width": 576,
+   "height": 1024,
+   "bytes": 77706,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-bersi.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-bersi",
+   "width": 819,
+   "height": 1024,
+   "bytes": 98492,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-bjornulf.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-bjornulf",
+   "width": 576,
+   "height": 1024,
+   "bytes": 84184,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-drakemaw-broodlord.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-drakemaw-broodlord",
+   "width": 819,
+   "height": 1024,
+   "bytes": 88746,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-freydis.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-freydis",
+   "width": 819,
+   "height": 1024,
+   "bytes": 102928,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-frost-queen.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-frost-queen",
+   "width": 819,
+   "height": 1024,
+   "bytes": 104378,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-gravewyrm.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-gravewyrm",
+   "width": 819,
+   "height": 1024,
+   "bytes": 99308,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-gudrun.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-gudrun",
+   "width": 576,
+   "height": 1024,
+   "bytes": 69652,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-hakon.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-hakon",
+   "width": 576,
+   "height": 1024,
+   "bytes": 75924,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-hallvard.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-hallvard",
+   "width": 819,
+   "height": 1024,
+   "bytes": 103050,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-hrafnkel.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-hrafnkel",
+   "width": 819,
+   "height": 1024,
+   "bytes": 79290,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-ingrid.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-ingrid",
+   "width": 576,
+   "height": 1024,
+   "bytes": 82060,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-ivarr.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-ivarr",
+   "width": 576,
+   "height": 1024,
+   "bytes": 89184,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-ketil.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-ketil",
+   "width": 819,
+   "height": 1024,
+   "bytes": 79782,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-kolbein.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-kolbein",
+   "width": 819,
+   "height": 1024,
+   "bytes": 81104,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-liv.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-liv",
+   "width": 576,
+   "height": 1024,
+   "bytes": 81218,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-maren.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-maren",
+   "width": 576,
+   "height": 1024,
+   "bytes": 74358,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-ogmund.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-ogmund",
+   "width": 576,
+   "height": 1024,
+   "bytes": 80006,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-orm.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-orm",
+   "width": 819,
+   "height": 1024,
+   "bytes": 87382,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-rognvald.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-rognvald",
+   "width": 576,
+   "height": 1024,
+   "bytes": 67492,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-runa.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-runa",
+   "width": 576,
+   "height": 1024,
+   "bytes": 77426,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-sigrid.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-sigrid",
+   "width": 576,
+   "height": 1024,
+   "bytes": 82504,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-sigrun.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-sigrun",
+   "width": 576,
+   "height": 1024,
+   "bytes": 77584,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-skarde.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-skarde",
+   "width": 576,
+   "height": 1024,
+   "bytes": 73934,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-solveig.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-solveig",
+   "width": 576,
+   "height": 1024,
+   "bytes": 84126,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-sten.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-sten",
+   "width": 819,
+   "height": 1024,
+   "bytes": 91882,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-storm-lord.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-storm-lord",
+   "width": 819,
+   "height": 1024,
+   "bytes": 119414,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-thorgils.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-thorgils",
+   "width": 576,
+   "height": 1024,
+   "bytes": 82040,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-tora.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-tora",
+   "width": 576,
+   "height": 1024,
+   "bytes": 84094,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-ulfhedin.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-ulfhedin",
+   "width": 819,
+   "height": 1024,
+   "bytes": 79118,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-void-lord.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-void-lord",
+   "width": 819,
+   "height": 1024,
+   "bytes": 98974,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "bosses/boss-yrsa.webp",
+   "category": "bosses",
+   "aethervale_name": "boss-yrsa",
+   "width": 576,
+   "height": 1024,
+   "bytes": 64176,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "Instances boss art (90 instances)",
+    "Campaign chapter boss art",
+    "guide bestiary"
+   ],
+   "suggested_use_note": "Assign across 30 dungeons/20 raids/25 trials/15 towers; 36 bosses cover raid+trial headline bosses first."
+  },
+  {
+   "file": "monsters/abyssal-maw.webp",
+   "category": "monsters",
+   "aethervale_name": "abyssal-maw",
+   "width": 410,
+   "height": 512,
+   "bytes": 21930,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/acolyte-tessa.webp",
+   "category": "monsters",
+   "aethervale_name": "acolyte-tessa",
+   "width": 410,
+   "height": 512,
+   "bytes": 11416,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ancient-guardian.webp",
+   "category": "monsters",
+   "aethervale_name": "ancient-guardian",
+   "width": 410,
+   "height": 512,
+   "bytes": 25202,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/anvil-shackle.webp",
+   "category": "monsters",
+   "aethervale_name": "anvil-shackle",
+   "width": 410,
+   "height": 512,
+   "bytes": 27186,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/apprentice-wren.webp",
+   "category": "monsters",
+   "aethervale_name": "apprentice-wren",
+   "width": 410,
+   "height": 512,
+   "bytes": 14518,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/archon-nyxaris.webp",
+   "category": "monsters",
+   "aethervale_name": "archon-nyxaris",
+   "width": 288,
+   "height": 512,
+   "bytes": 18974,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ashbone-raider.webp",
+   "category": "monsters",
+   "aethervale_name": "ashbone-raider",
+   "width": 410,
+   "height": 512,
+   "bytes": 18540,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ashbone-warcaller.webp",
+   "category": "monsters",
+   "aethervale_name": "ashbone-warcaller",
+   "width": 288,
+   "height": 512,
+   "bytes": 13934,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/aurelhorn-first-of-the-herd.webp",
+   "category": "monsters",
+   "aethervale_name": "aurelhorn-first-of-the-herd",
+   "width": 410,
+   "height": 512,
+   "bytes": 17534,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/azgorath-lord-of-the-pit.webp",
+   "category": "monsters",
+   "aethervale_name": "azgorath-lord-of-the-pit",
+   "width": 410,
+   "height": 512,
+   "bytes": 24774,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/balgath-the-one-eyed-foreman.webp",
+   "category": "monsters",
+   "aethervale_name": "balgath-the-one-eyed-foreman",
+   "width": 288,
+   "height": 512,
+   "bytes": 13876,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/barrow-wight.webp",
+   "category": "monsters",
+   "aethervale_name": "barrow-wight",
+   "width": 410,
+   "height": 512,
+   "bytes": 21554,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/basin-raptor.webp",
+   "category": "monsters",
+   "aethervale_name": "basin-raptor",
+   "width": 410,
+   "height": 512,
+   "bytes": 18706,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bastion-revenant.webp",
+   "category": "monsters",
+   "aethervale_name": "bastion-revenant",
+   "width": 410,
+   "height": 512,
+   "bytes": 23374,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bastion-warhound.webp",
+   "category": "monsters",
+   "aethervale_name": "bastion-warhound",
+   "width": 410,
+   "height": 512,
+   "bytes": 18188,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bellows-shackle.webp",
+   "category": "monsters",
+   "aethervale_name": "bellows-shackle",
+   "width": 288,
+   "height": 512,
+   "bytes": 13280,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bloated-cap.webp",
+   "category": "monsters",
+   "aethervale_name": "bloated-cap",
+   "width": 410,
+   "height": 512,
+   "bytes": 22014,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bloodmane-ravager.webp",
+   "category": "monsters",
+   "aethervale_name": "bloodmane-ravager",
+   "width": 410,
+   "height": 512,
+   "bytes": 21400,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bog-bloat.webp",
+   "category": "monsters",
+   "aethervale_name": "bog-bloat",
+   "width": 288,
+   "height": 512,
+   "bytes": 16224,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bog-thrall.webp",
+   "category": "monsters",
+   "aethervale_name": "bog-thrall",
+   "width": 288,
+   "height": 512,
+   "bytes": 12978,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bogtoad.webp",
+   "category": "monsters",
+   "aethervale_name": "bogtoad",
+   "width": 410,
+   "height": 512,
+   "bytes": 23596,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bone-brute.webp",
+   "category": "monsters",
+   "aethervale_name": "bone-brute",
+   "width": 410,
+   "height": 512,
+   "bytes": 23808,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bone-mage.webp",
+   "category": "monsters",
+   "aethervale_name": "bone-mage",
+   "width": 410,
+   "height": 512,
+   "bytes": 18590,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bone-minion.webp",
+   "category": "monsters",
+   "aethervale_name": "bone-minion",
+   "width": 410,
+   "height": 512,
+   "bytes": 15788,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bone-spike.webp",
+   "category": "monsters",
+   "aethervale_name": "bone-spike",
+   "width": 288,
+   "height": 512,
+   "bytes": 15494,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bonechill-widow.webp",
+   "category": "monsters",
+   "aethervale_name": "bonechill-widow",
+   "width": 410,
+   "height": 512,
+   "bytes": 24126,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/boneclad-revenant.webp",
+   "category": "monsters",
+   "aethervale_name": "boneclad-revenant",
+   "width": 410,
+   "height": 512,
+   "bytes": 19036,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/boneclad-warrior.webp",
+   "category": "monsters",
+   "aethervale_name": "boneclad-warrior",
+   "width": 410,
+   "height": 512,
+   "bytes": 23742,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bonelord-xarreth.webp",
+   "category": "monsters",
+   "aethervale_name": "bonelord-xarreth",
+   "width": 288,
+   "height": 512,
+   "bytes": 15886,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bound-pulsar.webp",
+   "category": "monsters",
+   "aethervale_name": "bound-pulsar",
+   "width": 288,
+   "height": 512,
+   "bytes": 14590,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/bound-soul.webp",
+   "category": "monsters",
+   "aethervale_name": "bound-soul",
+   "width": 410,
+   "height": 512,
+   "bytes": 20306,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/brakka-the-wallbreaker.webp",
+   "category": "monsters",
+   "aethervale_name": "brakka-the-wallbreaker",
+   "width": 410,
+   "height": 512,
+   "bytes": 21586,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/breach-wretch.webp",
+   "category": "monsters",
+   "aethervale_name": "breach-wretch",
+   "width": 410,
+   "height": 512,
+   "bytes": 22310,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/brood-clutch.webp",
+   "category": "monsters",
+   "aethervale_name": "brood-clutch",
+   "width": 410,
+   "height": 512,
+   "bytes": 21866,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/brood-cocoon.webp",
+   "category": "monsters",
+   "aethervale_name": "brood-cocoon",
+   "width": 410,
+   "height": 512,
+   "bytes": 16912,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodmother-egg.webp",
+   "category": "monsters",
+   "aethervale_name": "broodmother-egg",
+   "width": 410,
+   "height": 512,
+   "bytes": 22346,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodmother-vysska.webp",
+   "category": "monsters",
+   "aethervale_name": "broodmother-vysska",
+   "width": 410,
+   "height": 512,
+   "bytes": 26210,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodsworn-goadsmith.webp",
+   "category": "monsters",
+   "aethervale_name": "broodsworn-goadsmith",
+   "width": 410,
+   "height": 512,
+   "bytes": 21570,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodsworn-necromancer.webp",
+   "category": "monsters",
+   "aethervale_name": "broodsworn-necromancer",
+   "width": 410,
+   "height": 512,
+   "bytes": 18812,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodsworn-pyre-tender.webp",
+   "category": "monsters",
+   "aethervale_name": "broodsworn-pyre-tender",
+   "width": 410,
+   "height": 512,
+   "bytes": 18082,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodsworn-thawcaller.webp",
+   "category": "monsters",
+   "aethervale_name": "broodsworn-thawcaller",
+   "width": 410,
+   "height": 512,
+   "bytes": 22336,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/broodsworn-zealot.webp",
+   "category": "monsters",
+   "aethervale_name": "broodsworn-zealot",
+   "width": 288,
+   "height": 512,
+   "bytes": 13978,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/brutok-skullsmasher.webp",
+   "category": "monsters",
+   "aethervale_name": "brutok-skullsmasher",
+   "width": 410,
+   "height": 512,
+   "bytes": 25380,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/candlewright-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "candlewright-acolyte",
+   "width": 410,
+   "height": 512,
+   "bytes": 15620,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/canopy-weaver.webp",
+   "category": "monsters",
+   "aethervale_name": "canopy-weaver",
+   "width": 410,
+   "height": 512,
+   "bytes": 21276,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/cantor-ilvane.webp",
+   "category": "monsters",
+   "aethervale_name": "cantor-ilvane",
+   "width": 288,
+   "height": 512,
+   "bytes": 15580,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/captain-verlan.webp",
+   "category": "monsters",
+   "aethervale_name": "captain-verlan",
+   "width": 288,
+   "height": 512,
+   "bytes": 15726,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/carrion-crow.webp",
+   "category": "monsters",
+   "aethervale_name": "carrion-crow",
+   "width": 410,
+   "height": 512,
+   "bytes": 16464,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/cave-swarmer.webp",
+   "category": "monsters",
+   "aethervale_name": "cave-swarmer",
+   "width": 410,
+   "height": 512,
+   "bytes": 18102,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/chapel-gargoyle.webp",
+   "category": "monsters",
+   "aethervale_name": "chapel-gargoyle",
+   "width": 410,
+   "height": 512,
+   "bytes": 28458,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/choirmother-selthe.webp",
+   "category": "monsters",
+   "aethervale_name": "choirmother-selthe",
+   "width": 410,
+   "height": 512,
+   "bytes": 21870,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/cinder-artificer.webp",
+   "category": "monsters",
+   "aethervale_name": "cinder-artificer",
+   "width": 288,
+   "height": 512,
+   "bytes": 16436,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/cindraleth-the-maw-matriarch.webp",
+   "category": "monsters",
+   "aethervale_name": "cindraleth-the-maw-matriarch",
+   "width": 410,
+   "height": 512,
+   "bytes": 23208,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/coinsack-scurrier.webp",
+   "category": "monsters",
+   "aethervale_name": "coinsack-scurrier",
+   "width": 410,
+   "height": 512,
+   "bytes": 19688,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/colossal-bat.webp",
+   "category": "monsters",
+   "aethervale_name": "colossal-bat",
+   "width": 410,
+   "height": 512,
+   "bytes": 13986,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/corrupted-priest-malric.webp",
+   "category": "monsters",
+   "aethervale_name": "corrupted-priest-malric",
+   "width": 410,
+   "height": 512,
+   "bytes": 12498,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/corrupted-sporeling.webp",
+   "category": "monsters",
+   "aethervale_name": "corrupted-sporeling",
+   "width": 410,
+   "height": 512,
+   "bytes": 21948,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/crow-caller.webp",
+   "category": "monsters",
+   "aethervale_name": "crow-caller",
+   "width": 410,
+   "height": 512,
+   "bytes": 16082,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/crucible-warden.webp",
+   "category": "monsters",
+   "aethervale_name": "crucible-warden",
+   "width": 288,
+   "height": 512,
+   "bytes": 17094,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/crypt-shambler.webp",
+   "category": "monsters",
+   "aethervale_name": "crypt-shambler",
+   "width": 410,
+   "height": 512,
+   "bytes": 17610,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/crystal-lich.webp",
+   "category": "monsters",
+   "aethervale_name": "crystal-lich",
+   "width": 410,
+   "height": 512,
+   "bytes": 20828,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dawnhold-knight.webp",
+   "category": "monsters",
+   "aethervale_name": "dawnhold-knight",
+   "width": 288,
+   "height": 512,
+   "bytes": 20430,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deacon-vandric.webp",
+   "category": "monsters",
+   "aethervale_name": "deacon-vandric",
+   "width": 288,
+   "height": 512,
+   "bytes": 11562,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deacon-voss.webp",
+   "category": "monsters",
+   "aethervale_name": "deacon-voss",
+   "width": 288,
+   "height": 512,
+   "bytes": 11244,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deathstalker-voss.webp",
+   "category": "monsters",
+   "aethervale_name": "deathstalker-voss",
+   "width": 288,
+   "height": 512,
+   "bytes": 12492,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deep-lurker.webp",
+   "category": "monsters",
+   "aethervale_name": "deep-lurker",
+   "width": 410,
+   "height": 512,
+   "bytes": 20182,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deepfen-snapper.webp",
+   "category": "monsters",
+   "aethervale_name": "deepfen-snapper",
+   "width": 410,
+   "height": 512,
+   "bytes": 23972,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deepfen-spearjaw.webp",
+   "category": "monsters",
+   "aethervale_name": "deepfen-spearjaw",
+   "width": 410,
+   "height": 512,
+   "bytes": 19718,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deeprake.webp",
+   "category": "monsters",
+   "aethervale_name": "deeprake",
+   "width": 410,
+   "height": 512,
+   "bytes": 20390,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deeprock-digger.webp",
+   "category": "monsters",
+   "aethervale_name": "deeprock-digger",
+   "width": 410,
+   "height": 512,
+   "bytes": 20248,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/deeprock-tunneler.webp",
+   "category": "monsters",
+   "aethervale_name": "deeprock-tunneler",
+   "width": 410,
+   "height": 512,
+   "bytes": 20576,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/derelict-mech.webp",
+   "category": "monsters",
+   "aethervale_name": "derelict-mech",
+   "width": 410,
+   "height": 512,
+   "bytes": 22766,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/downs-bandit.webp",
+   "category": "monsters",
+   "aethervale_name": "downs-bandit",
+   "width": 410,
+   "height": 512,
+   "bytes": 16288,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dragonkin-broodguard.webp",
+   "category": "monsters",
+   "aethervale_name": "dragonkin-broodguard",
+   "width": 288,
+   "height": 512,
+   "bytes": 15240,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dragonkin-egg.webp",
+   "category": "monsters",
+   "aethervale_name": "dragonkin-egg",
+   "width": 410,
+   "height": 512,
+   "bytes": 22064,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dragonkin-whelp.webp",
+   "category": "monsters",
+   "aethervale_name": "dragonkin-whelp",
+   "width": 410,
+   "height": 512,
+   "bytes": 17484,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drakemaw-broodlord.webp",
+   "category": "monsters",
+   "aethervale_name": "drakemaw-broodlord",
+   "width": 410,
+   "height": 512,
+   "bytes": 21978,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dread-stalker.webp",
+   "category": "monsters",
+   "aethervale_name": "dread-stalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 14484,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-anchor.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-anchor",
+   "width": 288,
+   "height": 512,
+   "bytes": 16412,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-cantor.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-cantor",
+   "width": 288,
+   "height": 512,
+   "bytes": 13708,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-dead.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-dead",
+   "width": 410,
+   "height": 512,
+   "bytes": 18350,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-deckhand.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-deckhand",
+   "width": 410,
+   "height": 512,
+   "bytes": 19746,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-pilgrim.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-pilgrim",
+   "width": 410,
+   "height": 512,
+   "bytes": 18742,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-sergeant.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-sergeant",
+   "width": 288,
+   "height": 512,
+   "bytes": 15386,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-templeguard.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-templeguard",
+   "width": 288,
+   "height": 512,
+   "bytes": 19574,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-thrall.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-thrall",
+   "width": 288,
+   "height": 512,
+   "bytes": 15076,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-votary.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-votary",
+   "width": 288,
+   "height": 512,
+   "bytes": 12700,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/drowned-watchman.webp",
+   "category": "monsters",
+   "aethervale_name": "drowned-watchman",
+   "width": 410,
+   "height": 512,
+   "bytes": 22424,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/dune-troll.webp",
+   "category": "monsters",
+   "aethervale_name": "dune-troll",
+   "width": 410,
+   "height": 512,
+   "bytes": 27178,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/duskmurk.webp",
+   "category": "monsters",
+   "aethervale_name": "duskmurk",
+   "width": 288,
+   "height": 512,
+   "bytes": 12560,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/duskwisp.webp",
+   "category": "monsters",
+   "aethervale_name": "duskwisp",
+   "width": 410,
+   "height": 512,
+   "bytes": 15642,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/eastbrook-freight-caravan.webp",
+   "category": "monsters",
+   "aethervale_name": "eastbrook-freight-caravan",
+   "width": 410,
+   "height": 512,
+   "bytes": 19404,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/edda-reedhand.webp",
+   "category": "monsters",
+   "aethervale_name": "edda-reedhand",
+   "width": 410,
+   "height": 512,
+   "bytes": 18914,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ember-fiend.webp",
+   "category": "monsters",
+   "aethervale_name": "ember-fiend",
+   "width": 410,
+   "height": 512,
+   "bytes": 24058,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ember-sentinel.webp",
+   "category": "monsters",
+   "aethervale_name": "ember-sentinel",
+   "width": 410,
+   "height": 512,
+   "bytes": 24580,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/emberforge-tyrant.webp",
+   "category": "monsters",
+   "aethervale_name": "emberforge-tyrant",
+   "width": 410,
+   "height": 512,
+   "bytes": 25038,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/emberkin.webp",
+   "category": "monsters",
+   "aethervale_name": "emberkin",
+   "width": 410,
+   "height": 512,
+   "bytes": 18274,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/emberwing-drake.webp",
+   "category": "monsters",
+   "aethervale_name": "emberwing-drake",
+   "width": 410,
+   "height": 512,
+   "bytes": 23822,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fallen-captain-aldren.webp",
+   "category": "monsters",
+   "aethervale_name": "fallen-captain-aldren",
+   "width": 410,
+   "height": 512,
+   "bytes": 18342,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fanglord-beastmaster.webp",
+   "category": "monsters",
+   "aethervale_name": "fanglord-beastmaster",
+   "width": 288,
+   "height": 512,
+   "bytes": 16354,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fanglord-s-great-jaguar.webp",
+   "category": "monsters",
+   "aethervale_name": "fanglord-s-great-jaguar",
+   "width": 410,
+   "height": 512,
+   "bytes": 13202,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fen-sprite.webp",
+   "category": "monsters",
+   "aethervale_name": "fen-sprite",
+   "width": 410,
+   "height": 512,
+   "bytes": 19520,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fire-demon.webp",
+   "category": "monsters",
+   "aethervale_name": "fire-demon",
+   "width": 410,
+   "height": 512,
+   "bytes": 21840,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fisher-bram.webp",
+   "category": "monsters",
+   "aethervale_name": "fisher-bram",
+   "width": 410,
+   "height": 512,
+   "bytes": 18868,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/flicker-and-glimmer.webp",
+   "category": "monsters",
+   "aethervale_name": "flicker-and-glimmer",
+   "width": 410,
+   "height": 512,
+   "bytes": 21578,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/fogbound-arbalest.webp",
+   "category": "monsters",
+   "aethervale_name": "fogbound-arbalest",
+   "width": 410,
+   "height": 512,
+   "bytes": 18906,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/forest-wolf.webp",
+   "category": "monsters",
+   "aethervale_name": "forest-wolf",
+   "width": 410,
+   "height": 512,
+   "bytes": 18600,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/forgemaw-the-molten.webp",
+   "category": "monsters",
+   "aethervale_name": "forgemaw-the-molten",
+   "width": 410,
+   "height": 512,
+   "bytes": 25654,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/frostbound-revenant.webp",
+   "category": "monsters",
+   "aethervale_name": "frostbound-revenant",
+   "width": 410,
+   "height": 512,
+   "bytes": 24982,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/frostveil-supply-caravan.webp",
+   "category": "monsters",
+   "aethervale_name": "frostveil-supply-caravan",
+   "width": 410,
+   "height": 512,
+   "bytes": 24672,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/funeral-ringer.webp",
+   "category": "monsters",
+   "aethervale_name": "funeral-ringer",
+   "width": 410,
+   "height": 512,
+   "bytes": 16022,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gale-wisp.webp",
+   "category": "monsters",
+   "aethervale_name": "gale-wisp",
+   "width": 288,
+   "height": 512,
+   "bytes": 16612,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gaol-turnkey.webp",
+   "category": "monsters",
+   "aethervale_name": "gaol-turnkey",
+   "width": 288,
+   "height": 512,
+   "bytes": 14976,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gaoler-ossick.webp",
+   "category": "monsters",
+   "aethervale_name": "gaoler-ossick",
+   "width": 410,
+   "height": 512,
+   "bytes": 19014,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gilded-stag.webp",
+   "category": "monsters",
+   "aethervale_name": "gilded-stag",
+   "width": 410,
+   "height": 512,
+   "bytes": 16750,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/glacier-splinter.webp",
+   "category": "monsters",
+   "aethervale_name": "glacier-splinter",
+   "width": 288,
+   "height": 512,
+   "bytes": 19882,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gleamfolk-pixie.webp",
+   "category": "monsters",
+   "aethervale_name": "gleamfolk-pixie",
+   "width": 288,
+   "height": 512,
+   "bytes": 14752,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gleaning-sprite.webp",
+   "category": "monsters",
+   "aethervale_name": "gleaning-sprite",
+   "width": 410,
+   "height": 512,
+   "bytes": 22194,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/glimmermere-wader.webp",
+   "category": "monsters",
+   "aethervale_name": "glimmermere-wader",
+   "width": 288,
+   "height": 512,
+   "bytes": 12088,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/glimmerscale-lurker.webp",
+   "category": "monsters",
+   "aethervale_name": "glimmerscale-lurker",
+   "width": 410,
+   "height": 512,
+   "bytes": 13734,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/glimmerwisp.webp",
+   "category": "monsters",
+   "aethervale_name": "glimmerwisp",
+   "width": 410,
+   "height": 512,
+   "bytes": 14184,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gloam-fox.webp",
+   "category": "monsters",
+   "aethervale_name": "gloam-fox",
+   "width": 410,
+   "height": 512,
+   "bytes": 20290,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gloam-strider.webp",
+   "category": "monsters",
+   "aethervale_name": "gloam-strider",
+   "width": 410,
+   "height": 512,
+   "bytes": 13362,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gloamkin-stargazer.webp",
+   "category": "monsters",
+   "aethervale_name": "gloamkin-stargazer",
+   "width": 410,
+   "height": 512,
+   "bytes": 11840,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gorrak-the-ruthless.webp",
+   "category": "monsters",
+   "aethervale_name": "gorrak-the-ruthless",
+   "width": 288,
+   "height": 512,
+   "bytes": 19218,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gourdlight-crow.webp",
+   "category": "monsters",
+   "aethervale_name": "gourdlight-crow",
+   "width": 410,
+   "height": 512,
+   "bytes": 14652,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/grand-necromancer-velkhar.webp",
+   "category": "monsters",
+   "aethervale_name": "grand-necromancer-velkhar",
+   "width": 288,
+   "height": 512,
+   "bytes": 16032,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/grave-silt-bulwark.webp",
+   "category": "monsters",
+   "aethervale_name": "grave-silt-bulwark",
+   "width": 410,
+   "height": 512,
+   "bytes": 24700,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecall-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecall-acolyte",
+   "width": 288,
+   "height": 512,
+   "bytes": 11752,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecaller-adept.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecaller-adept",
+   "width": 410,
+   "height": 512,
+   "bytes": 20256,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecaller-cultist.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecaller-cultist",
+   "width": 410,
+   "height": 512,
+   "bytes": 20672,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecaller-mender.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecaller-mender",
+   "width": 410,
+   "height": 512,
+   "bytes": 15712,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecaller-necromancer.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecaller-necromancer",
+   "width": 288,
+   "height": 512,
+   "bytes": 15956,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravecaller-summoner.webp",
+   "category": "monsters",
+   "aethervale_name": "gravecaller-summoner",
+   "width": 410,
+   "height": 512,
+   "bytes": 18020,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravedigger-mosley.webp",
+   "category": "monsters",
+   "aethervale_name": "gravedigger-mosley",
+   "width": 288,
+   "height": 512,
+   "bytes": 11994,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/graveguard.webp",
+   "category": "monsters",
+   "aethervale_name": "graveguard",
+   "width": 288,
+   "height": 512,
+   "bytes": 11424,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravenbark-shambler.webp",
+   "category": "monsters",
+   "aethervale_name": "gravenbark-shambler",
+   "width": 410,
+   "height": 512,
+   "bytes": 19404,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/gravewing.webp",
+   "category": "monsters",
+   "aethervale_name": "gravewing",
+   "width": 410,
+   "height": 512,
+   "bytes": 25382,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/great-saurian.webp",
+   "category": "monsters",
+   "aethervale_name": "great-saurian",
+   "width": 410,
+   "height": 512,
+   "bytes": 21064,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/grix-the-tunnelking.webp",
+   "category": "monsters",
+   "aethervale_name": "grix-the-tunnelking",
+   "width": 410,
+   "height": 512,
+   "bytes": 20706,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/grubjaw-the-glutton.webp",
+   "category": "monsters",
+   "aethervale_name": "grubjaw-the-glutton",
+   "width": 410,
+   "height": 512,
+   "bytes": 23346,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hammer-shackle.webp",
+   "category": "monsters",
+   "aethervale_name": "hammer-shackle",
+   "width": 410,
+   "height": 512,
+   "bytes": 27506,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/healing-tide-totem.webp",
+   "category": "monsters",
+   "aethervale_name": "healing-tide-totem",
+   "width": 410,
+   "height": 512,
+   "bytes": 23050,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hedge-gnome.webp",
+   "category": "monsters",
+   "aethervale_name": "hedge-gnome",
+   "width": 410,
+   "height": 512,
+   "bytes": 21530,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hellguard.webp",
+   "category": "monsters",
+   "aethervale_name": "hellguard",
+   "width": 410,
+   "height": 512,
+   "bytes": 19380,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hoarfrost-warden.webp",
+   "category": "monsters",
+   "aethervale_name": "hoarfrost-warden",
+   "width": 410,
+   "height": 512,
+   "bytes": 24224,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hollow-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "hollow-acolyte",
+   "width": 410,
+   "height": 512,
+   "bytes": 16350,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hollow-chorister.webp",
+   "category": "monsters",
+   "aethervale_name": "hollow-chorister",
+   "width": 410,
+   "height": 512,
+   "bytes": 14784,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hollow-gravedigger.webp",
+   "category": "monsters",
+   "aethervale_name": "hollow-gravedigger",
+   "width": 288,
+   "height": 512,
+   "bytes": 12952,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/howdah-hexcaller.webp",
+   "category": "monsters",
+   "aethervale_name": "howdah-hexcaller",
+   "width": 410,
+   "height": 512,
+   "bytes": 20614,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/hunting-spear.webp",
+   "category": "monsters",
+   "aethervale_name": "hunting-spear",
+   "width": 410,
+   "height": 512,
+   "bytes": 11806,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ice-wisp.webp",
+   "category": "monsters",
+   "aethervale_name": "ice-wisp",
+   "width": 410,
+   "height": 512,
+   "bytes": 22926,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ice-wraith.webp",
+   "category": "monsters",
+   "aethervale_name": "ice-wraith",
+   "width": 288,
+   "height": 512,
+   "bytes": 17302,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ignivar-ashcaller.webp",
+   "category": "monsters",
+   "aethervale_name": "ignivar-ashcaller",
+   "width": 288,
+   "height": 512,
+   "bytes": 14250,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ignivar-herald-of-the-last-flame.webp",
+   "category": "monsters",
+   "aethervale_name": "ignivar-herald-of-the-last-flame",
+   "width": 288,
+   "height": 512,
+   "bytes": 23108,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/iron-cage.webp",
+   "category": "monsters",
+   "aethervale_name": "iron-cage",
+   "width": 410,
+   "height": 512,
+   "bytes": 18492,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ironvein-foreman.webp",
+   "category": "monsters",
+   "aethervale_name": "ironvein-foreman",
+   "width": 410,
+   "height": 512,
+   "bytes": 20638,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ironvein-sapper.webp",
+   "category": "monsters",
+   "aethervale_name": "ironvein-sapper",
+   "width": 410,
+   "height": 512,
+   "bytes": 15670,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/knellwyrm.webp",
+   "category": "monsters",
+   "aethervale_name": "knellwyrm",
+   "width": 288,
+   "height": 512,
+   "bytes": 14936,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/knight-commander-olen.webp",
+   "category": "monsters",
+   "aethervale_name": "knight-commander-olen",
+   "width": 288,
+   "height": 512,
+   "bytes": 14428,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/korgath-the-bound.webp",
+   "category": "monsters",
+   "aethervale_name": "korgath-the-bound",
+   "width": 288,
+   "height": 512,
+   "bytes": 17442,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/korzul-the-gravewyrm.webp",
+   "category": "monsters",
+   "aethervale_name": "korzul-the-gravewyrm",
+   "width": 410,
+   "height": 512,
+   "bytes": 24748,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/lady-of-the-bonechill.webp",
+   "category": "monsters",
+   "aethervale_name": "lady-of-the-bonechill",
+   "width": 288,
+   "height": 512,
+   "bytes": 22150,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/lagoon-snapper.webp",
+   "category": "monsters",
+   "aethervale_name": "lagoon-snapper",
+   "width": 410,
+   "height": 512,
+   "bytes": 20136,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ledger-wraith.webp",
+   "category": "monsters",
+   "aethervale_name": "ledger-wraith",
+   "width": 410,
+   "height": 512,
+   "bytes": 17930,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/lily-wisp.webp",
+   "category": "monsters",
+   "aethervale_name": "lily-wisp",
+   "width": 410,
+   "height": 512,
+   "bytes": 17068,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/magma-brute.webp",
+   "category": "monsters",
+   "aethervale_name": "magma-brute",
+   "width": 410,
+   "height": 512,
+   "bytes": 24800,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/magus-vel-kor-the-pactbound.webp",
+   "category": "monsters",
+   "aethervale_name": "magus-vel-kor-the-pactbound",
+   "width": 410,
+   "height": 512,
+   "bytes": 20938,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/marrow-golem.webp",
+   "category": "monsters",
+   "aethervale_name": "marrow-golem",
+   "width": 410,
+   "height": 512,
+   "bytes": 25988,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/marrow-troll.webp",
+   "category": "monsters",
+   "aethervale_name": "marrow-troll",
+   "width": 410,
+   "height": 512,
+   "bytes": 17460,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/marrowlord-varkas.webp",
+   "category": "monsters",
+   "aethervale_name": "marrowlord-varkas",
+   "width": 288,
+   "height": 512,
+   "bytes": 18196,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mere-hydra.webp",
+   "category": "monsters",
+   "aethervale_name": "mere-hydra",
+   "width": 410,
+   "height": 512,
+   "bytes": 22848,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mere-lurker.webp",
+   "category": "monsters",
+   "aethervale_name": "mere-lurker",
+   "width": 288,
+   "height": 512,
+   "bytes": 14844,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mire-prowler.webp",
+   "category": "monsters",
+   "aethervale_name": "mire-prowler",
+   "width": 410,
+   "height": 512,
+   "bytes": 20268,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mirefen-troll.webp",
+   "category": "monsters",
+   "aethervale_name": "mirefen-troll",
+   "width": 410,
+   "height": 512,
+   "bytes": 18740,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mirefen-widow.webp",
+   "category": "monsters",
+   "aethervale_name": "mirefen-widow",
+   "width": 410,
+   "height": 512,
+   "bytes": 14774,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mirefen-widowling.webp",
+   "category": "monsters",
+   "aethervale_name": "mirefen-widowling",
+   "width": 288,
+   "height": 512,
+   "bytes": 11866,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mirejaw-frenzy.webp",
+   "category": "monsters",
+   "aethervale_name": "mirejaw-frenzy",
+   "width": 410,
+   "height": 512,
+   "bytes": 21056,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mirejaw-the-ravenous.webp",
+   "category": "monsters",
+   "aethervale_name": "mirejaw-the-ravenous",
+   "width": 410,
+   "height": 512,
+   "bytes": 18452,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mist-chanter.webp",
+   "category": "monsters",
+   "aethervale_name": "mist-chanter",
+   "width": 410,
+   "height": 512,
+   "bytes": 16592,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mister-crabs.webp",
+   "category": "monsters",
+   "aethervale_name": "mister-crabs",
+   "width": 410,
+   "height": 512,
+   "bytes": 27886,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mogger-lackey.webp",
+   "category": "monsters",
+   "aethervale_name": "mogger-lackey",
+   "width": 410,
+   "height": 512,
+   "bytes": 15280,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mogger.webp",
+   "category": "monsters",
+   "aethervale_name": "mogger",
+   "width": 410,
+   "height": 512,
+   "bytes": 20150,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/moonfleece-grazer.webp",
+   "category": "monsters",
+   "aethervale_name": "moonfleece-grazer",
+   "width": 410,
+   "height": 512,
+   "bytes": 17948,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/moonlit-siren.webp",
+   "category": "monsters",
+   "aethervale_name": "moonlit-siren",
+   "width": 288,
+   "height": 512,
+   "bytes": 13312,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/moonmantle-ray.webp",
+   "category": "monsters",
+   "aethervale_name": "moonmantle-ray",
+   "width": 410,
+   "height": 512,
+   "bytes": 11842,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/moonspawn.webp",
+   "category": "monsters",
+   "aethervale_name": "moonspawn",
+   "width": 410,
+   "height": 512,
+   "bytes": 15878,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/moor-ram.webp",
+   "category": "monsters",
+   "aethervale_name": "moor-ram",
+   "width": 410,
+   "height": 512,
+   "bytes": 17584,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/morthen-the-gravecaller.webp",
+   "category": "monsters",
+   "aethervale_name": "morthen-the-gravecaller",
+   "width": 288,
+   "height": 512,
+   "bytes": 16356,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mother-of-mushrooms.webp",
+   "category": "monsters",
+   "aethervale_name": "mother-of-mushrooms",
+   "width": 410,
+   "height": 512,
+   "bytes": 23744,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/mudfin-skulker.webp",
+   "category": "monsters",
+   "aethervale_name": "mudfin-skulker",
+   "width": 410,
+   "height": 512,
+   "bytes": 17740,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/muster-chaplain.webp",
+   "category": "monsters",
+   "aethervale_name": "muster-chaplain",
+   "width": 288,
+   "height": 512,
+   "bytes": 16758,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/muster-drillmaster.webp",
+   "category": "monsters",
+   "aethervale_name": "muster-drillmaster",
+   "width": 410,
+   "height": 512,
+   "bytes": 18966,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/muster-footman.webp",
+   "category": "monsters",
+   "aethervale_name": "muster-footman",
+   "width": 288,
+   "height": 512,
+   "bytes": 13802,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/muster-sergeant.webp",
+   "category": "monsters",
+   "aethervale_name": "muster-sergeant",
+   "width": 288,
+   "height": 512,
+   "bytes": 17020,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/navigator-suli.webp",
+   "category": "monsters",
+   "aethervale_name": "navigator-suli",
+   "width": 410,
+   "height": 512,
+   "bytes": 20544,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/nhalia-mourner.webp",
+   "category": "monsters",
+   "aethervale_name": "nhalia-mourner",
+   "width": 288,
+   "height": 512,
+   "bytes": 12070,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/nythraxis-scourge-of-thornpeak.webp",
+   "category": "monsters",
+   "aethervale_name": "nythraxis-scourge-of-thornpeak",
+   "width": 410,
+   "height": 512,
+   "bytes": 23084,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ogre-sledge-hauler.webp",
+   "category": "monsters",
+   "aethervale_name": "ogre-sledge-hauler",
+   "width": 410,
+   "height": 512,
+   "bytes": 22450,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/old-cragmaw.webp",
+   "category": "monsters",
+   "aethervale_name": "old-cragmaw",
+   "width": 410,
+   "height": 512,
+   "bytes": 23052,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/old-greyjaw.webp",
+   "category": "monsters",
+   "aethervale_name": "old-greyjaw",
+   "width": 410,
+   "height": 512,
+   "bytes": 20314,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/old-marrowshell.webp",
+   "category": "monsters",
+   "aethervale_name": "old-marrowshell",
+   "width": 410,
+   "height": 512,
+   "bytes": 23378,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/old-thatchgrin.webp",
+   "category": "monsters",
+   "aethervale_name": "old-thatchgrin",
+   "width": 410,
+   "height": 512,
+   "bytes": 19474,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/orchard-treant.webp",
+   "category": "monsters",
+   "aethervale_name": "orchard-treant",
+   "width": 288,
+   "height": 512,
+   "bytes": 19810,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ossuary-cutthroat.webp",
+   "category": "monsters",
+   "aethervale_name": "ossuary-cutthroat",
+   "width": 288,
+   "height": 512,
+   "bytes": 13316,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ossuary-drake.webp",
+   "category": "monsters",
+   "aethervale_name": "ossuary-drake",
+   "width": 410,
+   "height": 512,
+   "bytes": 28104,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ossuary-sentinel.webp",
+   "category": "monsters",
+   "aethervale_name": "ossuary-sentinel",
+   "width": 288,
+   "height": 512,
+   "bytes": 16072,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ossuary-warrior.webp",
+   "category": "monsters",
+   "aethervale_name": "ossuary-warrior",
+   "width": 410,
+   "height": 512,
+   "bytes": 20366,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/pact-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "pact-acolyte",
+   "width": 288,
+   "height": 512,
+   "bytes": 12098,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/pale-choir-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "pale-choir-acolyte",
+   "width": 288,
+   "height": 512,
+   "bytes": 12438,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/pyre-colossus.webp",
+   "category": "monsters",
+   "aethervale_name": "pyre-colossus",
+   "width": 410,
+   "height": 512,
+   "bytes": 25452,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/raised-bonewalker.webp",
+   "category": "monsters",
+   "aethervale_name": "raised-bonewalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 16300,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/reedbound-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "reedbound-acolyte",
+   "width": 288,
+   "height": 512,
+   "bytes": 13244,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/remembrance-candle.webp",
+   "category": "monsters",
+   "aethervale_name": "remembrance-candle",
+   "width": 410,
+   "height": 512,
+   "bytes": 11458,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/restless-bones.webp",
+   "category": "monsters",
+   "aethervale_name": "restless-bones",
+   "width": 288,
+   "height": 512,
+   "bytes": 16002,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ridge-stalker.webp",
+   "category": "monsters",
+   "aethervale_name": "ridge-stalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 12654,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rift-spawnling.webp",
+   "category": "monsters",
+   "aethervale_name": "rift-spawnling",
+   "width": 410,
+   "height": 512,
+   "bytes": 22622,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/riftspawn.webp",
+   "category": "monsters",
+   "aethervale_name": "riftspawn",
+   "width": 410,
+   "height": 512,
+   "bytes": 23942,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rime-egg-sac.webp",
+   "category": "monsters",
+   "aethervale_name": "rime-egg-sac",
+   "width": 410,
+   "height": 512,
+   "bytes": 23518,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rime-elemental.webp",
+   "category": "monsters",
+   "aethervale_name": "rime-elemental",
+   "width": 410,
+   "height": 512,
+   "bytes": 24372,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rime-whelp.webp",
+   "category": "monsters",
+   "aethervale_name": "rime-whelp",
+   "width": 410,
+   "height": 512,
+   "bytes": 19458,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rimemane-yeti.webp",
+   "category": "monsters",
+   "aethervale_name": "rimemane-yeti",
+   "width": 410,
+   "height": 512,
+   "bytes": 26998,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rimeweb-hatchling.webp",
+   "category": "monsters",
+   "aethervale_name": "rimeweb-hatchling",
+   "width": 410,
+   "height": 512,
+   "bytes": 21810,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/rimeweb-spinner.webp",
+   "category": "monsters",
+   "aethervale_name": "rimeweb-spinner",
+   "width": 410,
+   "height": 512,
+   "bytes": 28036,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/risen-bonewalker.webp",
+   "category": "monsters",
+   "aethervale_name": "risen-bonewalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 13524,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/risen-royal-guard.webp",
+   "category": "monsters",
+   "aethervale_name": "risen-royal-guard",
+   "width": 288,
+   "height": 512,
+   "bytes": 15530,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/roused-stormling.webp",
+   "category": "monsters",
+   "aethervale_name": "roused-stormling",
+   "width": 410,
+   "height": 512,
+   "bytes": 20594,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sableweb-lurker.webp",
+   "category": "monsters",
+   "aethervale_name": "sableweb-lurker",
+   "width": 410,
+   "height": 512,
+   "bytes": 17806,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/saintless-effigy.webp",
+   "category": "monsters",
+   "aethervale_name": "saintless-effigy",
+   "width": 410,
+   "height": 512,
+   "bytes": 15604,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sanctum-boneguard.webp",
+   "category": "monsters",
+   "aethervale_name": "sanctum-boneguard",
+   "width": 288,
+   "height": 512,
+   "bytes": 16912,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sanctum-scaleguard.webp",
+   "category": "monsters",
+   "aethervale_name": "sanctum-scaleguard",
+   "width": 288,
+   "height": 512,
+   "bytes": 16364,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sethrael-the-palecoil.webp",
+   "category": "monsters",
+   "aethervale_name": "sethrael-the-palecoil",
+   "width": 410,
+   "height": 512,
+   "bytes": 15542,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sexton-marrow.webp",
+   "category": "monsters",
+   "aethervale_name": "sexton-marrow",
+   "width": 410,
+   "height": 512,
+   "bytes": 15416,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/shackled-prisoner.webp",
+   "category": "monsters",
+   "aethervale_name": "shackled-prisoner",
+   "width": 410,
+   "height": 512,
+   "bytes": 15488,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/shardlord-kazzix.webp",
+   "category": "monsters",
+   "aethervale_name": "shardlord-kazzix",
+   "width": 410,
+   "height": 512,
+   "bytes": 25842,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/shipwreck-captain.webp",
+   "category": "monsters",
+   "aethervale_name": "shipwreck-captain",
+   "width": 288,
+   "height": 512,
+   "bytes": 15836,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/shoal-scuttler.webp",
+   "category": "monsters",
+   "aethervale_name": "shoal-scuttler",
+   "width": 410,
+   "height": 512,
+   "bytes": 19982,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/shore-scuttler.webp",
+   "category": "monsters",
+   "aethervale_name": "shore-scuttler",
+   "width": 410,
+   "height": 512,
+   "bytes": 21508,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/silk-cocoon.webp",
+   "category": "monsters",
+   "aethervale_name": "silk-cocoon",
+   "width": 410,
+   "height": 512,
+   "bytes": 17592,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sister-nhalia-the-drowned-canticle.webp",
+   "category": "monsters",
+   "aethervale_name": "sister-nhalia-the-drowned-canticle",
+   "width": 288,
+   "height": 512,
+   "bytes": 13396,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sister-nhalia.webp",
+   "category": "monsters",
+   "aethervale_name": "sister-nhalia",
+   "width": 288,
+   "height": 512,
+   "bytes": 11184,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/skeletal-warrior.webp",
+   "category": "monsters",
+   "aethervale_name": "skeletal-warrior",
+   "width": 410,
+   "height": 512,
+   "bytes": 20350,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sledge-tusker.webp",
+   "category": "monsters",
+   "aethervale_name": "sledge-tusker",
+   "width": 410,
+   "height": 512,
+   "bytes": 19806,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sloomtooth-the-drowned.webp",
+   "category": "monsters",
+   "aethervale_name": "sloomtooth-the-drowned",
+   "width": 410,
+   "height": 512,
+   "bytes": 21852,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/snarlvine-lasher.webp",
+   "category": "monsters",
+   "aethervale_name": "snarlvine-lasher",
+   "width": 410,
+   "height": 512,
+   "bytes": 27770,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/snowdrift-wolf.webp",
+   "category": "monsters",
+   "aethervale_name": "snowdrift-wolf",
+   "width": 410,
+   "height": 512,
+   "bytes": 25650,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/soul-brazier.webp",
+   "category": "monsters",
+   "aethervale_name": "soul-brazier",
+   "width": 410,
+   "height": 512,
+   "bytes": 19208,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/spider-egg-sac.webp",
+   "category": "monsters",
+   "aethervale_name": "spider-egg-sac",
+   "width": 410,
+   "height": 512,
+   "bytes": 23794,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/spirit-of-aldren.webp",
+   "category": "monsters",
+   "aethervale_name": "spirit-of-aldren",
+   "width": 288,
+   "height": 512,
+   "bytes": 14680,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/spirit-of-malric.webp",
+   "category": "monsters",
+   "aethervale_name": "spirit-of-malric",
+   "width": 410,
+   "height": 512,
+   "bytes": 19488,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/spirit-of-voss.webp",
+   "category": "monsters",
+   "aethervale_name": "spirit-of-voss",
+   "width": 410,
+   "height": 512,
+   "bytes": 19698,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/spore-toad.webp",
+   "category": "monsters",
+   "aethervale_name": "spore-toad",
+   "width": 410,
+   "height": 512,
+   "bytes": 22186,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sporeling-gatherer.webp",
+   "category": "monsters",
+   "aethervale_name": "sporeling-gatherer",
+   "width": 410,
+   "height": 512,
+   "bytes": 17720,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sporeling.webp",
+   "category": "monsters",
+   "aethervale_name": "sporeling",
+   "width": 410,
+   "height": 512,
+   "bytes": 16590,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/stable-horse.webp",
+   "category": "monsters",
+   "aethervale_name": "stable-horse",
+   "width": 410,
+   "height": 512,
+   "bytes": 15202,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/stirring-bones.webp",
+   "category": "monsters",
+   "aethervale_name": "stirring-bones",
+   "width": 410,
+   "height": 512,
+   "bytes": 18524,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/stone-ogre.webp",
+   "category": "monsters",
+   "aethervale_name": "stone-ogre",
+   "width": 410,
+   "height": 512,
+   "bytes": 24042,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/storm-caller.webp",
+   "category": "monsters",
+   "aethervale_name": "storm-caller",
+   "width": 410,
+   "height": 512,
+   "bytes": 19664,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/stormcrag-elemental.webp",
+   "category": "monsters",
+   "aethervale_name": "stormcrag-elemental",
+   "width": 410,
+   "height": 512,
+   "bytes": 23868,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/stormscale-drake.webp",
+   "category": "monsters",
+   "aethervale_name": "stormscale-drake",
+   "width": 410,
+   "height": 512,
+   "bytes": 24430,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/straw-foreman.webp",
+   "category": "monsters",
+   "aethervale_name": "straw-foreman",
+   "width": 288,
+   "height": 512,
+   "bytes": 15178,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/strawling.webp",
+   "category": "monsters",
+   "aethervale_name": "strawling",
+   "width": 410,
+   "height": 512,
+   "bytes": 18398,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sump-troll-devourer.webp",
+   "category": "monsters",
+   "aethervale_name": "sump-troll-devourer",
+   "width": 410,
+   "height": 512,
+   "bytes": 24576,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sunbone-dread-totem.webp",
+   "category": "monsters",
+   "aethervale_name": "sunbone-dread-totem",
+   "width": 410,
+   "height": 512,
+   "bytes": 17924,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sunbone-hexcaller.webp",
+   "category": "monsters",
+   "aethervale_name": "sunbone-hexcaller",
+   "width": 410,
+   "height": 512,
+   "bytes": 25662,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sunbone-totem-binder.webp",
+   "category": "monsters",
+   "aethervale_name": "sunbone-totem-binder",
+   "width": 288,
+   "height": 512,
+   "bytes": 17754,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/sunbone-totem.webp",
+   "category": "monsters",
+   "aethervale_name": "sunbone-totem",
+   "width": 288,
+   "height": 512,
+   "bytes": 16448,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/swelling-gourd.webp",
+   "category": "monsters",
+   "aethervale_name": "swelling-gourd",
+   "width": 410,
+   "height": 512,
+   "bytes": 21822,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tempest-vharok.webp",
+   "category": "monsters",
+   "aethervale_name": "tempest-vharok",
+   "width": 410,
+   "height": 512,
+   "bytes": 24488,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tentacle-of-the-maw.webp",
+   "category": "monsters",
+   "aethervale_name": "tentacle-of-the-maw",
+   "width": 288,
+   "height": 512,
+   "bytes": 14700,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/terrace-howler.webp",
+   "category": "monsters",
+   "aethervale_name": "terrace-howler",
+   "width": 410,
+   "height": 512,
+   "bytes": 14654,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-barrow-king.webp",
+   "category": "monsters",
+   "aethervale_name": "the-barrow-king",
+   "width": 288,
+   "height": 512,
+   "bytes": 11104,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-borrowed-face.webp",
+   "category": "monsters",
+   "aethervale_name": "the-borrowed-face",
+   "width": 410,
+   "height": 512,
+   "bytes": 13076,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-bound-guardian.webp",
+   "category": "monsters",
+   "aethervale_name": "the-bound-guardian",
+   "width": 410,
+   "height": 512,
+   "bytes": 23286,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-broodmother.webp",
+   "category": "monsters",
+   "aethervale_name": "the-broodmother",
+   "width": 410,
+   "height": 512,
+   "bytes": 23972,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-drowned-warlord.webp",
+   "category": "monsters",
+   "aethervale_name": "the-drowned-warlord",
+   "width": 288,
+   "height": 512,
+   "bytes": 18612,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-drowsy-croaker.webp",
+   "category": "monsters",
+   "aethervale_name": "the-drowsy-croaker",
+   "width": 410,
+   "height": 512,
+   "bytes": 19722,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-gleamstag.webp",
+   "category": "monsters",
+   "aethervale_name": "the-gleamstag",
+   "width": 410,
+   "height": 512,
+   "bytes": 20078,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-gorgebloom.webp",
+   "category": "monsters",
+   "aethervale_name": "the-gorgebloom",
+   "width": 410,
+   "height": 512,
+   "bytes": 21424,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-idol-guardian.webp",
+   "category": "monsters",
+   "aethervale_name": "the-idol-guardian",
+   "width": 410,
+   "height": 512,
+   "bytes": 22142,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-meredark.webp",
+   "category": "monsters",
+   "aethervale_name": "the-meredark",
+   "width": 288,
+   "height": 512,
+   "bytes": 14656,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-pale-huntsman.webp",
+   "category": "monsters",
+   "aethervale_name": "the-pale-huntsman",
+   "width": 410,
+   "height": 512,
+   "bytes": 16290,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-sundered-horror.webp",
+   "category": "monsters",
+   "aethervale_name": "the-sundered-horror",
+   "width": 410,
+   "height": 512,
+   "bytes": 21700,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-topiary-bull.webp",
+   "category": "monsters",
+   "aethervale_name": "the-topiary-bull",
+   "width": 410,
+   "height": 512,
+   "bytes": 21312,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-waking-warden.webp",
+   "category": "monsters",
+   "aethervale_name": "the-waking-warden",
+   "width": 410,
+   "height": 512,
+   "bytes": 31866,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/the-wreck-warden.webp",
+   "category": "monsters",
+   "aethervale_name": "the-wreck-warden",
+   "width": 288,
+   "height": 512,
+   "bytes": 16174,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thicket-boar.webp",
+   "category": "monsters",
+   "aethervale_name": "thicket-boar",
+   "width": 410,
+   "height": 512,
+   "bytes": 16986,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thorn-sprout.webp",
+   "category": "monsters",
+   "aethervale_name": "thorn-sprout",
+   "width": 410,
+   "height": 512,
+   "bytes": 17274,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thornback-stalker.webp",
+   "category": "monsters",
+   "aethervale_name": "thornback-stalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 17742,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thornpeak-crusher.webp",
+   "category": "monsters",
+   "aethervale_name": "thornpeak-crusher",
+   "width": 410,
+   "height": 512,
+   "bytes": 22190,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thornpeak-ogre.webp",
+   "category": "monsters",
+   "aethervale_name": "thornpeak-ogre",
+   "width": 288,
+   "height": 512,
+   "bytes": 15016,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/threnos-the-first-voice.webp",
+   "category": "monsters",
+   "aethervale_name": "threnos-the-first-voice",
+   "width": 288,
+   "height": 512,
+   "bytes": 12698,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/thunzharr-the-waking-peak.webp",
+   "category": "monsters",
+   "aethervale_name": "thunzharr-the-waking-peak",
+   "width": 410,
+   "height": 512,
+   "bytes": 21940,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tide-scuttler.webp",
+   "category": "monsters",
+   "aethervale_name": "tide-scuttler",
+   "width": 410,
+   "height": 512,
+   "bytes": 24956,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tide-thrall.webp",
+   "category": "monsters",
+   "aethervale_name": "tide-thrall",
+   "width": 288,
+   "height": 512,
+   "bytes": 14922,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tidebound-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "tidebound-acolyte",
+   "width": 410,
+   "height": 512,
+   "bytes": 24244,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tideglass-colossus.webp",
+   "category": "monsters",
+   "aethervale_name": "tideglass-colossus",
+   "width": 288,
+   "height": 512,
+   "bytes": 19010,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tideglass-reflection.webp",
+   "category": "monsters",
+   "aethervale_name": "tideglass-reflection",
+   "width": 288,
+   "height": 512,
+   "bytes": 16748,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tidewisp.webp",
+   "category": "monsters",
+   "aethervale_name": "tidewisp",
+   "width": 410,
+   "height": 512,
+   "bytes": 20140,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tolling-bell.webp",
+   "category": "monsters",
+   "aethervale_name": "tolling-bell",
+   "width": 410,
+   "height": 512,
+   "bytes": 18962,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tongs-shackle.webp",
+   "category": "monsters",
+   "aethervale_name": "tongs-shackle",
+   "width": 410,
+   "height": 512,
+   "bytes": 17732,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/topiary-stag.webp",
+   "category": "monsters",
+   "aethervale_name": "topiary-stag",
+   "width": 410,
+   "height": 512,
+   "bytes": 20090,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/topiary-wolf.webp",
+   "category": "monsters",
+   "aethervale_name": "topiary-wolf",
+   "width": 410,
+   "height": 512,
+   "bytes": 23436,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/training-effigy.webp",
+   "category": "monsters",
+   "aethervale_name": "training-effigy",
+   "width": 410,
+   "height": 512,
+   "bytes": 17100,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/treant-elder.webp",
+   "category": "monsters",
+   "aethervale_name": "treant-elder",
+   "width": 288,
+   "height": 512,
+   "bytes": 18770,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/tug-the-warhorse.webp",
+   "category": "monsters",
+   "aethervale_name": "tug-the-warhorse",
+   "width": 410,
+   "height": 512,
+   "bytes": 19218,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vael-the-fogbinder.webp",
+   "category": "monsters",
+   "aethervale_name": "vael-the-fogbinder",
+   "width": 410,
+   "height": 512,
+   "bytes": 21102,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vale-bandit.webp",
+   "category": "monsters",
+   "aethervale_name": "vale-bandit",
+   "width": 410,
+   "height": 512,
+   "bytes": 14978,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/varkas-boneguard.webp",
+   "category": "monsters",
+   "aethervale_name": "varkas-boneguard",
+   "width": 410,
+   "height": 512,
+   "bytes": 25910,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/varkhul-forgefather-of-the-last-flame.webp",
+   "category": "monsters",
+   "aethervale_name": "varkhul-forgefather-of-the-last-flame",
+   "width": 288,
+   "height": 512,
+   "bytes": 20646,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/veiled-doe.webp",
+   "category": "monsters",
+   "aethervale_name": "veiled-doe",
+   "width": 410,
+   "height": 512,
+   "bytes": 17146,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/veiled-stag.webp",
+   "category": "monsters",
+   "aethervale_name": "veiled-stag",
+   "width": 410,
+   "height": 512,
+   "bytes": 15390,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/venom-weaver.webp",
+   "category": "monsters",
+   "aethervale_name": "venom-weaver",
+   "width": 410,
+   "height": 512,
+   "bytes": 21146,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vineclaw-stalker.webp",
+   "category": "monsters",
+   "aethervale_name": "vineclaw-stalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 16264,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vision-of-captain-aldren.webp",
+   "category": "monsters",
+   "aethervale_name": "vision-of-captain-aldren",
+   "width": 410,
+   "height": 512,
+   "bytes": 16992,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vision-of-high-priest-malric.webp",
+   "category": "monsters",
+   "aethervale_name": "vision-of-high-priest-malric",
+   "width": 410,
+   "height": 512,
+   "bytes": 16952,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vision-of-royal-assassin-voss.webp",
+   "category": "monsters",
+   "aethervale_name": "vision-of-royal-assassin-voss",
+   "width": 288,
+   "height": 512,
+   "bytes": 11292,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/void-demon.webp",
+   "category": "monsters",
+   "aethervale_name": "void-demon",
+   "width": 410,
+   "height": 512,
+   "bytes": 18584,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/void-stalker.webp",
+   "category": "monsters",
+   "aethervale_name": "void-stalker",
+   "width": 410,
+   "height": 512,
+   "bytes": 15314,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/voidscar-acolyte.webp",
+   "category": "monsters",
+   "aethervale_name": "voidscar-acolyte",
+   "width": 288,
+   "height": 512,
+   "bytes": 12696,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/voracious-chest.webp",
+   "category": "monsters",
+   "aethervale_name": "voracious-chest",
+   "width": 410,
+   "height": 512,
+   "bytes": 29274,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/voskar-the-emberwing.webp",
+   "category": "monsters",
+   "aethervale_name": "voskar-the-emberwing",
+   "width": 410,
+   "height": 512,
+   "bytes": 26526,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/vysska-s-hatchling.webp",
+   "category": "monsters",
+   "aethervale_name": "vysska-s-hatchling",
+   "width": 410,
+   "height": 512,
+   "bytes": 18192,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/warlord-drogmar.webp",
+   "category": "monsters",
+   "aethervale_name": "warlord-drogmar",
+   "width": 288,
+   "height": 512,
+   "bytes": 16048,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/warlord-grask.webp",
+   "category": "monsters",
+   "aethervale_name": "warlord-grask",
+   "width": 288,
+   "height": 512,
+   "bytes": 14774,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/water-elemental.webp",
+   "category": "monsters",
+   "aethervale_name": "water-elemental",
+   "width": 288,
+   "height": 512,
+   "bytes": 23000,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/widow-hatchling.webp",
+   "category": "monsters",
+   "aethervale_name": "widow-hatchling",
+   "width": 410,
+   "height": 512,
+   "bytes": 12562,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/widowsilk-spinner.webp",
+   "category": "monsters",
+   "aethervale_name": "widowsilk-spinner",
+   "width": 410,
+   "height": 512,
+   "bytes": 19408,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/wild-boar.webp",
+   "category": "monsters",
+   "aethervale_name": "wild-boar",
+   "width": 410,
+   "height": 512,
+   "bytes": 17560,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/willow-sprite.webp",
+   "category": "monsters",
+   "aethervale_name": "willow-sprite",
+   "width": 410,
+   "height": 512,
+   "bytes": 21938,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/willowfen-remedy-caravan.webp",
+   "category": "monsters",
+   "aethervale_name": "willowfen-remedy-caravan",
+   "width": 410,
+   "height": 512,
+   "bytes": 25598,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/wood-wraith.webp",
+   "category": "monsters",
+   "aethervale_name": "wood-wraith",
+   "width": 288,
+   "height": 512,
+   "bytes": 13722,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/wraithbinder-maldrec.webp",
+   "category": "monsters",
+   "aethervale_name": "wraithbinder-maldrec",
+   "width": 288,
+   "height": 512,
+   "bytes": 15586,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/wreckbound-sailor.webp",
+   "category": "monsters",
+   "aethervale_name": "wreckbound-sailor",
+   "width": 288,
+   "height": 512,
+   "bytes": 16132,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/wreckfield-thief.webp",
+   "category": "monsters",
+   "aethervale_name": "wreckfield-thief",
+   "width": 288,
+   "height": 512,
+   "bytes": 14544,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/ysolei-avatar-of-the-drowned-moon.webp",
+   "category": "monsters",
+   "aethervale_name": "ysolei-avatar-of-the-drowned-moon",
+   "width": 288,
+   "height": 512,
+   "bytes": 15038,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/yumi.webp",
+   "category": "monsters",
+   "aethervale_name": "yumi",
+   "width": 410,
+   "height": 512,
+   "bytes": 14538,
+   "original_width": 1408,
+   "original_height": 1760,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  },
+  {
+   "file": "monsters/zulgar-voice-of-the-basin.webp",
+   "category": "monsters",
+   "aethervale_name": "zulgar-voice-of-the-basin",
+   "width": 288,
+   "height": 512,
+   "bytes": 11156,
+   "original_width": 1152,
+   "original_height": 2048,
+   "lorencia_uses": [
+    "guide bestiary",
+    "Campaign chapter art",
+    "Instances trash/elite art"
+   ]
+  }
+ ],
+ "total_files": 401,
+ "total_bytes": 11490534,
+ "total_mb": 11.49,
+ "class_mapping_aethervale_to_lorencia": {
+  "einherjar": "Dark Knight",
+  "valkyrie": "Blade Master",
+  "skald": "Dragon Knight",
+  "galdr-mage": "Dark Wizard",
+  "stormcaller": "Soul Master",
+  "chronomancer": "Grand Master",
+  "wildhunter": "Fairy Elf",
+  "beastmaster": "Muse Elf",
+  "grovekeeper": "High Elf",
+  "spellblade": "Magic Gladiator",
+  "shadowblade": "Duel Master",
+  "dawnwarden": "Dark Lord",
+  "runepriest": "Lord Emperor",
+  "necromancer": "Summoner",
+  "voidbinder": "Bloody Summoner",
+  "berserker": "Rage Fighter",
+  "artificer": "Fist Master",
+  "warden": "Grow Lancer"
+ },
+ "race_mapping_aethervale_to_lorencia": {
+  "aethborn": "Lorencian",
+  "alfar": "Noria Elf",
+  "jotunborn": "Devias Frostborn",
+  "vaettir-kin": "Atlans Tideborn",
+  "draugr-touched": "Tarkan Ashborn",
+  "svartalfar": "Icarus Skyborn",
+  "huldrefolk": "Losttower Wraithborn",
+  "skogfolk": "Aida Verdant",
+  "dvergr": "Kanturu Gearborn"
+ }
+}

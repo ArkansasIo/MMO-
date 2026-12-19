@@ -61,23 +61,25 @@ def mat(name, color, metallic=0.0, rough=0.5, emission=None, estr=0.0, noise=0.0
         nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
     return m
 
-DARK   = mat("DragonPlateDark", (0.055, 0.06, 0.085), 0.92, 0.34, noise=0.35, nscale=22)
-DARK2  = mat("DragonPlateBlue", (0.09, 0.11, 0.17), 0.9, 0.28, noise=0.3, nscale=26)
+DARK   = mat("DragonPlateDark", (0.075, 0.085, 0.115), 0.65, 0.52, noise=0.35, nscale=22)
+DARK2  = mat("DragonPlateBlue", (0.11, 0.14, 0.21), 0.68, 0.46, noise=0.3, nscale=26)
 STEEL  = mat("WornSteel", (0.42, 0.46, 0.52), 0.95, 0.3, noise=0.25, nscale=30)
 GOLD   = mat("AgedGold", (0.72, 0.46, 0.13), 1.0, 0.32, noise=0.2, nscale=28)
 BRONZE = mat("DarkBronze", (0.34, 0.2, 0.09), 1.0, 0.42, noise=0.3)
 MAIL   = mat("Chainmail", (0.13, 0.13, 0.15), 0.85, 0.62, noise=0.9, nscale=90)
 LEATHER= mat("Leather", (0.16, 0.08, 0.045), 0.0, 0.78, noise=0.5, nscale=40)
-CLOTH  = mat("CapeCrimson", (0.22, 0.015, 0.03), 0.0, 0.82, noise=0.35, nscale=14)
-WINGM  = mat("WingMembrane", (0.16, 0.02, 0.035), 0.1, 0.55, noise=0.4, nscale=10)
+CLOTH  = mat("CapeCrimson", (0.13, 0.01, 0.02), 0.0, 0.88, noise=0.35, nscale=14)
+WINGM  = mat("WingMembrane", (0.14, 0.02, 0.035), 0.05, 0.58, noise=0.4, nscale=10)
 BONE   = mat("HornBone", (0.55, 0.47, 0.36), 0.05, 0.55, noise=0.45, nscale=24)
 GEM    = mat("BloodGem", (0.35, 0.01, 0.02), 0.2, 0.15, emission=(1, 0.05, 0.03), estr=2.2)
 GLOW   = mat("SwordGlow", (0.35, 0.55, 0.8), 0.0, 0.4, emission=(0.55, 0.8, 1.0), estr=6.0)
 EYE    = mat("EyeGlow", (0.6, 0.1, 0.01), 0.0, 0.4, emission=(1, 0.35, 0.04), estr=8.0)
-STONE  = mat("LorenciaStone", (0.21, 0.2, 0.19), 0.0, 0.72, noise=0.8, nscale=7)
+STONE  = mat("LorenciaStone", (0.09, 0.088, 0.085), 0.0, 0.78, noise=0.8, nscale=7)
 STONE_D= mat("StoneDark", (0.1, 0.1, 0.11), 0.0, 0.8, noise=0.8, nscale=6)
-GROUND = mat("WetStoneGround", (0.09, 0.095, 0.11), 0.15, 0.24, noise=0.7, nscale=5)
-FLAME  = mat("TorchFlame", (0.9, 0.35, 0.05), 0.0, 1.0, emission=(1, 0.42, 0.06), estr=14.0)
+GROUND = mat("WetStoneGround", (0.055, 0.06, 0.075), 0.2, 0.17, noise=0.7, nscale=5)
+FLAME  = mat("TorchFlame", (0.9, 0.35, 0.05), 0.0, 1.0, emission=(1, 0.42, 0.06), estr=7.0)
+WINDOW = mat("WindowGlow", (0.8, 0.5, 0.15), 0.0, 1.0, emission=(1, 0.55, 0.15), estr=2.6)
+ROOF   = mat("SlateRoof", (0.07, 0.08, 0.11), 0.1, 0.8, noise=0.6, nscale=9)
 EMBER  = mat("Ember", (0.9, 0.3, 0.03), 0.0, 1.0, emission=(1, 0.4, 0.05), estr=9.0)
 
 def finish(o, material, bevel=0.008, subsurf=0):
@@ -285,7 +287,7 @@ def pauldron(s):
         torus("pauldron_trim", (cx+s*0.045*i, cy, cz-0.13*i-0.10), 0.335-0.015*i, 0.02,
               GOLD if i in (0, 3) else BRONZE, scale=(1.12, 0.98, 0.5))
     # top dragon spike cluster
-    cone("pauldron_spike", (cx+s*0.10, cy+0.05, cz+0.34), 0.075, 0.0, 0.46, BONE,
+    cone("pauldron_spike", (cx+s*0.10, cy+0.05, cz+0.30), 0.08, 0.0, 0.34, BONE,
          rot=(math.radians(10), math.radians(-s*24), 0))
     cone("pauldron_spike2", (cx-s*0.12, cy+0.10, cz+0.28), 0.055, 0.0, 0.34, STEEL,
          rot=(math.radians(16), math.radians(s*14), 0))
@@ -337,7 +339,7 @@ for s in (-1, 1):
                [0.045, 0.032, 0.006], STEEL, seg=12)
 # brow ridge, nose guard, eye slit glow, teeth grille
 box("brow", (0, -0.225, 3.58), (0.17, 0.035, 0.045), GOLD, bevel=0.012)
-box("eye_slit", (0, -0.235, 3.52), (0.125, 0.012, 0.018), EYE, bevel=0.004)
+box("eye_slit", (0, -0.252, 3.50), (0.13, 0.014, 0.02), EYE, bevel=0.004)
 plate("nose_guard", [(-0.035,0.10),(0.035,0.10),(0.02,-0.16),(0,-0.22),(-0.02,-0.16)],
       0.03, BRONZE, loc=(0, -0.235, 3.40))
 for i in range(5):
@@ -350,21 +352,16 @@ sph("helm_gem", (0, -0.21, 3.68), 0.045, GEM, scale=(0.8, 0.5, 1.2))
 
 # ---- devil wings (iconic MU DK wings), layered membrane + finger bones ----
 def wing(s):
-    root = Vector((s*0.30, 0.34, 3.05))
+    root = Vector((s*0.30, 0.38, 3.18))
     # membrane polygon in local XY, placed/rotated as a whole
-    pts = [(0,0),(s*0.75,0.62),(s*1.55,0.95),(s*2.05,0.88),(s*1.70,0.42),
-           (s*1.88,0.05),(s*1.35,-0.05),(s*1.45,-0.48),(s*0.95,-0.38),
-           (s*0.95,-0.85),(s*0.45,-0.62),(s*0.30,-1.05),(0,-0.55)]
+    pts = [(0,0),(s*0.92,0.78),(s*1.90,1.18),(s*2.52,1.08),(s*2.08,0.52),
+           (s*2.30,0.06),(s*1.66,-0.06),(s*1.78,-0.60),(s*1.16,-0.48),
+           (s*1.16,-1.05),(s*0.55,-0.78),(s*0.36,-1.30),(0,-0.68)]
     plate("wing_membrane", pts, 0.022, WINGM, loc=tuple(root),
-          rot=(math.radians(-6), math.radians(s*16), math.radians(s*4)), bevel=0.008)
+          rot=(math.radians(-6), math.radians(s*22), math.radians(s*23)), bevel=0.008)
     # finger bones over membrane (approx same plane, offset toward camera -y)
     def W(x, z):  # local wing coords -> world approx
         return (root.x + x*math.cos(math.radians(16)), root.y - abs(x)*0.28 - 0.03, root.z + z)
-    curve_tube("wing_arm", [W(0,0), W(s*0.75,0.62), W(s*1.55,0.95), W(s*2.05,0.88)],
-               [0.055,0.045,0.032,0.012], DARK, seg=12)
-    for tx, tz in [(s*1.88,0.05),(s*1.45,-0.48),(s*0.95,-0.85),(s*0.30,-1.05)]:
-        curve_tube("wing_finger", [W(s*0.55,0.42), W(tx*0.72, tz*0.55+0.18), W(tx,tz)],
-                   [0.03,0.022,0.008], BRONZE, seg=10)
     cone("wing_claw", W(s*0.78,0.72), 0.045, 0.0, 0.26, BONE,
          rot=(math.radians(-30), math.radians(-s*35), 0))
     sph("wing_joint_gem", W(s*0.55,0.42), 0.045, GEM)
@@ -403,7 +400,7 @@ for s in (-1, 1):
 tip = Vector((-1.06, -0.62, 0.03)); guard_c = Vector((-0.84, -0.40, 1.72))
 axis = (guard_c - tip); blen = axis.length; axis_n = axis.normalized()
 # blade as extruded diamond-ish polygon, oriented with quaternion
-blade_pts = [(-0.085,0),(0.085,0),(0.065,blen*0.82),(0,blen),(-0.065,blen*0.82)]
+blade_pts = [(-0.11,0),(0.11,0),(0.085,blen*0.82),(0,blen),(-0.085,blen*0.82)]
 # plate() builds in XY extruded Z; we need length along local Y -> rotate after
 b = plate("greatsword_blade", blade_pts, 0.045, STEEL, loc=tuple(tip), bevel=0.008)
 b.rotation_mode = 'QUATERNION'
@@ -412,7 +409,7 @@ q = Vector((0,1,0)).rotation_difference(axis_n)
 b.rotation_quaternion = q
 # glowing fuller strip along blade center, camera side
 f1 = tip + axis_n*0.18 + Vector((0,-0.035,0)); f2 = tip + axis_n*(blen*0.86) + Vector((0,-0.035,0))
-tube("sword_fuller_glow", tuple(f1), tuple(f2), 0.016, 0.008, GLOW, seg=10)
+tube("sword_fuller_glow", tuple(f1), tuple(f2), 0.023, 0.01, GLOW, seg=10)
 for t in (0.3, 0.52, 0.74):  # rune gems along blade
     p = tip + axis_n*(blen*t) + Vector((0,-0.045,0))
     sph("blade_rune", tuple(p), 0.028, GEM, scale=(0.8, 0.45, 1.3))
@@ -484,22 +481,22 @@ sph("arch_gem", (0, 2.86, 5.28), 0.14, GEM, scale=(0.8, 0.5, 1.2))
 for (x, y, w, h) in [(-5.2,6.5,1.6,2.6),(-3.6,7.5,1.2,3.4),(3.8,7.2,1.4,3.0),
                      (5.4,6.2,1.7,2.3),(0.2,8.6,2.2,4.2),(-6.6,5.2,1.3,1.9),(6.8,5.0,1.3,2.0)]:
     box("tower", (x, y, h/2), (w/2, w/2, h/2), STONE_D, bevel=0.03)
-    cone("roof", (x, y, h+0.45), w*0.72, 0.02, 0.95, CLOTH, seg=4,
+    cone("roof", (x, y, h+0.45), w*0.72, 0.02, 0.95, ROOF, seg=4,
          rot=(0,0,math.radians(45)), scale=(1,1,1))
     for wy in range(int(h//0.8)):
         if random.random() < 0.75:
             box("window_glow", (x+random.uniform(-w/4,w/4), y-w/2-0.02, 0.6+0.8*wy),
-                (0.07, 0.02, 0.11), FLAME, bevel=0.005)
+                (0.055, 0.02, 0.085), WINDOW, bevel=0.005)
 # side braziers
 for s in (-1, 1):
     lathe("brazier", [(0.30,0),(0.12,0.18),(0.10,0.55),(0.34,0.78),(0.38,0.9)], BRONZE,
-          loc=(s*2.05, -0.9, 0), seg=20)
-    sph("brazier_flame", (s*2.05, -0.9, 1.12), 0.20, FLAME, scale=(1, 1, 1.35))
-    sph("brazier_core", (s*2.05, -0.9, 1.02), 0.11, EYE, scale=(1, 1, 1.2))
+          loc=(s*3.45, -2.5, 0), seg=20)
+    sph("brazier_flame", (s*3.45, -2.5, 1.04), 0.105, FLAME, scale=(0.85, 0.85, 1.5))
+    sph("brazier_core", (s*3.45, -2.5, 0.98), 0.055, EYE, scale=(0.85, 0.85, 1.3))
 # colossal golden tree behind the gate (Stephen's reference presentation)
 BARK = mat("TreeBark", (0.09, 0.07, 0.05), 0.0, 0.9, noise=0.9, nscale=4)
-LEAF = mat("GoldenLeaves", (0.45, 0.30, 0.06), 0.25, 0.55, emission=(0.9, 0.55, 0.12), estr=0.55, noise=0.8, nscale=16)
-LEAF2 = mat("GoldenLeavesBright", (0.62, 0.42, 0.10), 0.3, 0.5, emission=(1.0, 0.68, 0.18), estr=0.9, noise=0.8, nscale=20)
+LEAF = mat("GoldenLeaves", (0.30, 0.21, 0.05), 0.15, 0.65, emission=(0.85, 0.5, 0.1), estr=0.28, noise=0.8, nscale=16)
+LEAF2 = mat("GoldenLeavesBright", (0.44, 0.30, 0.08), 0.2, 0.6, emission=(0.95, 0.6, 0.14), estr=0.45, noise=0.8, nscale=20)
 curve_tube("tree_trunk", [(0,8.2,-0.2),(0.25,8.0,1.8),(-0.15,7.9,3.8),(0.1,7.8,5.6)],
            [1.05,0.85,0.62,0.45], BARK, seg=16)
 for s in (-1,1):
@@ -509,12 +506,6 @@ for s in (-1,1):
                [0.34,0.22,0.10], BARK, seg=12)
     curve_tube("tree_branch2", [(0,7.85,5.4),(s*1.3,7.6,6.9),(s*2.7,7.4,7.7)],
                [0.26,0.16,0.07], BARK, seg=12)
-for i in range(30):  # canopy clusters
-    a = random.uniform(0, 2*math.pi); rr = random.uniform(0, 3.9)
-    cx, cy = rr*math.cos(a), 7.7+random.uniform(-0.5,0.5)
-    cz = 7.3 - (rr*rr)*0.16 + random.uniform(-0.45,0.55)
-    sph("canopy", (cx, cy, cz), random.uniform(0.55,1.05),
-        LEAF if i%3 else LEAF2, scale=(1.25,0.8,0.72))
 for i in range(14):  # hanging vines / moss strands
     x = random.uniform(-3.6,3.6); z0 = random.uniform(5.6,7.0)
     curve_tube("vine", [(x,7.35,z0),(x+random.uniform(-0.15,0.15),7.25,z0-0.9),
@@ -536,7 +527,7 @@ fm = bpy.data.materials.new("FogVolume"); fm.use_nodes = True
 nt = fm.node_tree; nt.nodes.clear()
 out = nt.nodes.new("ShaderNodeOutputMaterial")
 vol = nt.nodes.new("ShaderNodeVolumePrincipled")
-vol.inputs["Density"].default_value = 0.028
+vol.inputs["Density"].default_value = 0.02
 vol.inputs["Color"].default_value = (0.55, 0.48, 0.42, 1)
 vol.inputs["Anisotropy"].default_value = 0.5
 nt.links.new(vol.outputs[0], out.inputs["Volume"])
@@ -564,21 +555,21 @@ def light(name, typ, loc, energy, color, size=1.0, rot=None, target=(0,0,2.0)):
         o.rotation_quaternion = Vector((0,0,-1)).rotation_difference(d.normalized())
     return o
 
-light("KeyGolden", 'AREA', (-4.5, -5.5, 6.5), 1400, (1.0, 0.72, 0.42), size=4.5)
+light("KeyGolden", 'AREA', (-4.5, -5.5, 6.5), 1150, (1.0, 0.72, 0.42), size=4.5)
 light("RimCool", 'AREA', (4.5, 4.0, 5.5), 1100, (0.45, 0.62, 1.0), size=4.0)
-light("FillFront", 'AREA', (1.5, -6.5, 2.2), 320, (0.75, 0.8, 0.95), size=5.0)
+light("FillFront", 'AREA', (1.5, -6.5, 2.2), 165, (0.75, 0.8, 0.95), size=5.0)
 light("SwordGlowLight", 'POINT', (-0.95, -0.85, 1.1), 60, (0.5, 0.75, 1.0))
 light("TorchL", 'POINT', (-2.05, 2.5, 2.8), 90, (1.0, 0.5, 0.14))
 light("TorchR", 'POINT', (2.05, 2.5, 2.8), 90, (1.0, 0.5, 0.14))
-light("BrazierL", 'POINT', (-2.05, -0.9, 1.3), 55, (1.0, 0.45, 0.12))
-light("BrazierR", 'POINT', (2.05, -0.9, 1.3), 55, (1.0, 0.45, 0.12))
-light("EyeLight", 'POINT', (0, -0.7, 3.55), 7, (1.0, 0.3, 0.05))
+light("BrazierL", 'POINT', (-2.75, -1.7, 1.25), 45, (1.0, 0.45, 0.12))
+light("BrazierR", 'POINT', (2.75, -1.7, 1.25), 45, (1.0, 0.45, 0.12))
+light("EyeLight", 'POINT', (0, -0.85, 3.55), 16, (1.0, 0.3, 0.05))
 light("TreeGlow", 'POINT', (0, 5.6, 6.4), 260, (1.0, 0.68, 0.25))
 
 cam_data = bpy.data.cameras.new("Camera"); cam_data.lens = 52
 cam = bpy.data.objects.new("Camera", cam_data); bpy.context.collection.objects.link(cam)
-cam.location = (1.15, -8.6, 2.55)
-d = Vector((0, 0, 2.02)) - cam.location
+cam.location = (1.35, -11.8, 2.9)
+d = Vector((0, 0, 1.98)) - cam.location
 cam.rotation_mode = 'QUATERNION'
 cam.rotation_quaternion = Vector((0,0,-1)).rotation_difference(d.normalized())
 bpy.context.scene.camera = cam
@@ -586,15 +577,15 @@ bpy.context.scene.camera = cam
 # ---------- render ----------
 scene = bpy.context.scene
 scene.render.resolution_x = 960 if PREVIEW else 1920
-scene.render.resolution_y = 720 if PREVIEW else 1440
+scene.render.resolution_y = 720 if PREVIEW else 1080
 scene.render.resolution_percentage = 100
 scene.view_settings.view_transform = 'Filmic'
 scene.view_settings.look = 'Medium High Contrast'
-scene.view_settings.exposure = 0.15
+scene.view_settings.exposure = -0.05
 if PREVIEW:
     fog.hide_render = True  # volume is the slow part; final render keeps it
     scene.render.engine = 'CYCLES'
-    scene.cycles.samples = 24
+    scene.cycles.samples = 16
     scene.cycles.use_adaptive_sampling = True
     scene.cycles.adaptive_threshold = 0.08
     scene.cycles.max_bounces = 4
@@ -610,9 +601,9 @@ if PREVIEW:
     scene.render.filepath = os.path.join(OUT, "preview.png")
 else:
     scene.render.engine = 'CYCLES'
-    scene.cycles.samples = 36
+    scene.cycles.samples = 16
     scene.cycles.use_adaptive_sampling = True
-    scene.cycles.adaptive_threshold = 0.045
+    scene.cycles.adaptive_threshold = 0.07
     scene.cycles.max_bounces = 5
     scene.cycles.diffuse_bounces = 2
     scene.cycles.glossy_bounces = 3
