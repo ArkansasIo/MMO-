@@ -1,0 +1,1550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Solo Classic - Aetherfall: Ring of the Fallen God</title>
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var generalTitle = (params.get('title') || '').trim();
+          var htmlTitle = (params.get('html_title') || params.get('htmltitle') || params.get('html-title') || params.get('html title') || params.get('htmlTitle') || generalTitle).trim();
+          var preloaderTitle = (params.get('preloader') || params.get('preloader_title') || params.get('preloadertitle') || params.get('preloader-title') || generalTitle).trim();
+          var brandTitle = (params.get('brand') || params.get('brand_title') || params.get('brandTitle') || generalTitle).trim();
+
+          window.__muHtmlTitle = htmlTitle;
+          window.__muPreloaderTitle = preloaderTitle;
+          window.__muBrandTitle = brandTitle;
+
+          // Transparent embed mode: ?embed=1 (used when this page is iframed)
+          if (params.get('embed') === '1' || params.get('transparent') === '1') {
+            document.documentElement.classList.add('mu-embed-mode');
+          }
+
+          if (htmlTitle) {
+            document.title = htmlTitle;
+          }
+
+          var applyElements = function () {
+            if (preloaderTitle) {
+              var pEls = document.querySelectorAll('.mu-preloader-title, #mu-preloader-title');
+              for (var i = 0; i < pEls.length; i++) {
+                pEls[i].textContent = preloaderTitle;
+              }
+            }
+            if (brandTitle) {
+              var bEls = document.querySelectorAll('.mu-brand-title, #mu-brand-title');
+              for (var j = 0; j < bEls.length; j++) {
+                bEls[j].textContent = brandTitle;
+              }
+            }
+          };
+
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', applyElements);
+          } else {
+            applyElements();
+          }
+        } catch (e) {
+          console.error('Error applying title params:', e);
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
+    <meta name="theme-color" content="#08090d">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <script>
+      (function () {
+        var isDesktop = !!(window.muDesktop || window.location.protocol === 'app:');
+        if (isDesktop || navigator.onLine === false) return;
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cinzel+Decorative:wght@700;900&family=Alegreya+Sans:wght@400;500;700;800&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap';
+        document.head.appendChild(link);
+      })();
+    </script>
+        <link rel="preload" as="image" href="assets/title_bg.jpg?v=aether119">
+        <link rel="stylesheet" href="assets/style.css?v=aether126">
+    <style>
+      /* Keep the game clear of the phone host's bottom bar. */
+      canvas#canvas { height: calc(100% - 40px - max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      #muStick { bottom: calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      #muKeys { padding-bottom: calc(6px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      /* Phone width: keep game controls reachable; drop external links from the bar. */
+      @media (max-width: 560px) {
+        #muLinkIssues, #muLinkDiscussions, #muLinkSupport, #muLinkRealServer { display: none; }
+        .mu-topbar-left, .mu-topbar-right { gap: 4px; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Homepage (pre-title landing) -->
+    <div id="muHomeScreen" class="mu-home hidden" aria-label="Aetherfall homepage">
+      <header class="mu-home-nav">
+        <span class="mu-home-build" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</span>
+        <span class="mu-home-brand">AETHERFALL <small>RING OF THE FALLEN GOD &middot; SOLO CLASSIC</small></span>
+        <nav class="mu-home-corner" aria-label="Account">
+          <button type="button" id="muHomeAccount" aria-expanded="false" aria-controls="muAccountMenu"><span aria-hidden="true">&#128100;</span>Account<span aria-hidden="true">&#9662;</span></button>
+          <div id="muAccountMenu" class="mu-account-menu" hidden>
+            <button type="button" id="muHomeAccountProfile">Account</button>
+            <button type="button" id="muHomeOptionsSettings"><span aria-hidden="true">&#9881;</span>Options / Settings</button>
+          </div>
+        </nav>
+      </header>
+      <nav class="mu-home-rail" aria-label="Aetherfall homepage menu">
+        <div class="mu-rail-group open"><button type="button" class="mu-rail-toggle" aria-expanded="true" aria-controls="muRail-play">Play<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-play">
+          <button type="button" data-home-action="play">Play</button>
+          <button type="button" data-home-action="download">Download</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-game">Game<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-game" hidden>
+          <button type="button" data-home-action="expansions">Expansions</button>
+          <button type="button" data-home-action="roadmap">Roadmap</button>
+          <button type="button" data-home-action="rules">Rules</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-news">News<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-news" hidden>
+          <button type="button" data-home-action="news">News</button>
+          <button type="button" data-home-action="patch">Updates / Patch Notes</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-community">Community<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-community" hidden>
+          <button type="button" data-home-action="leaderboard">Leaderboard</button>
+          <button type="button" data-home-action="stats">Live Stats</button>
+          <button type="button" data-home-action="discord">Discord</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-realms">Realms<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-realms" hidden>
+          <button type="button" data-home-action="realms">Realm Status</button>
+          <button type="button" data-home-action="maintenance">Maintenance</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-store">Store<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-store" hidden>
+          <button type="button" data-home-action="store">Store</button>
+          <button type="button" data-home-action="plus">Aether Plus</button>
+          </div></div>
+        <div class="mu-rail-group"><button type="button" class="mu-rail-toggle" aria-expanded="false" aria-controls="muRail-help">Help<span aria-hidden="true">&#9662;</span></button><div class="mu-rail-items" id="muRail-help" hidden>
+          <button type="button" data-home-action="support">Support</button>
+          <button type="button" data-home-action="about">About the Studio</button>
+          <button type="button" data-home-action="credits">Credits</button>
+          </div></div>
+      </nav>
+      <section id="muHomePanel" class="mu-home-panel" aria-label="Homepage panel" hidden>
+        <button type="button" id="muHomePanelClose" class="mu-home-panel-close" aria-label="Close panel">&times;</button>
+        <h2 id="muHomePanelTitle"></h2>
+        <div id="muHomePanelBody"></div>
+        <div id="muHomePanelActions" class="mu-home-panel-actions"></div>
+      </section>
+      <section class="mu-home-hero">
+        <img class="mu-home-hero-art" src="assets/aethervale/classes/einherjar.webp" alt="Dark Knight of Lorencia">
+        <div class="mu-home-hero-copy mu-home-login-panel">
+          <p class="mu-home-eyebrow">Rimhin Studios: Hyakume Shinpo</p>
+          <div class="mu-logo-lockup mu-home-lockup" role="img" aria-label="Solo Classic - Aetherfall: Ring of the Fallen God">
+            <span class="mu-logo-main">AETHERFALL</span>
+            <span class="mu-logo-sub">Ring of the Fallen God</span>
+            <span class="mu-logo-sub2">SOLO CLASSIC</span>
+          </div>
+          <p class="mu-home-tagline">A Norse World-Tree browser MMO</p>
+          <h1 class="mu-home-headline">Beneath the Great Aethertree</h1>
+          <p class="mu-home-motto">Players first, honestly: no pay-to-win, power is earned in the world.</p>
+          <p class="mu-home-developed">Developed by ArkansasIo &middot; Rimhin Studios: Hyakume Shinpo</p>
+          <div class="mu-home-ctas">
+            <button type="button" id="muHomePlay" class="mu-menu-plate mu-plate-primary mu-plate-play mu-home-enter">Enter the World</button>
+            <button type="button" id="muHomeDownload" class="mu-home-secondary">Download App &amp; Launcher</button>
+          </div>
+          <button type="button" id="muHomeChooseWorld" class="mu-home-choose">Choose your world</button>
+          <div class="mu-home-status-grid">
+            <aside class="mu-home-tip" aria-label="Tip"><strong>TIP</strong><span>Web play — no download to start. Press Play and the world streams in the background (about 210 MB first time, Wi-Fi recommended), then stays cached on this device; only updates/patches re-download. <span id="muHomePatchStatus"></span> Pair a PS5 DualSense in Bluetooth, then press any button.</span></aside>
+            <aside class="mu-home-realm-status" aria-label="Realm status"><strong>Realm status</strong><span id="muHomeRealmStatus">Lorencia [Story] · World 1 · Open</span><span>6 realms open · 3 locked · 100/world · 5,000/realm</span></aside>
+          </div>
+          <a class="mu-home-explore" href="#muHomePatch">Explore the world</a>
+          <p class="mu-home-realm" id="muHomeRealm">Realm: Lorencia [Story] &middot; 9 races &times; 18 classes &middot; PS5 controller ready</p>
+          <nav class="mu-home-bottom-strip" aria-label="Homepage sections">
+            <a href="#muHomePatch">Patch Notes</a><a href="#muHomeJourney">Start Journey</a><a href="#muHomeClasses">Peoples &amp; Classes</a><a href="#muHomeInstances">Instances</a><a href="#muHomeCampaign">Campaign</a>
+          </nav>
+        </div>
+      </section>
+      <section class="mu-home-section" id="muHomePatch">
+        <h2>Latest Patch Notes</h2>
+        <p>“Fallen Crowns” — Version 1.1.0 · Build 126 · 2026.12.21 · Build ID AO-LOR-126</p>
+        <div class="mu-home-news-cards">
+          <article><span>Update</span><h3>Homepage &amp; clean title</h3><p>Grouped dropdowns, Account corner, exact Aether gold, and a second title with only Continue, Realm, Character and Back.</p><button type="button" data-home-action="patch">Read patch notes</button></article>
+          <article><span>Realms</span><h3>9 realms, 50 worlds each</h3><p>Two-column realm cards, 20 character slots per account, 100 players per world and a lobby for every world.</p><button type="button" data-home-action="realms">Realm status</button></article>
+          <article><span>Creation</span><h3>Nine peoples, eighteen classes</h3><p>Diablo IV-style Race → Class → Customize → Confirm, with Aethervale art and fully visible role, difficulty and trait text.</p><button type="button" data-home-action="news">Latest news</button></article>
+        </div>
+      </section>
+      <section class="mu-home-section" id="muHomeJourney">
+        <h2>Start Your Journey</h2>
+        <ol class="mu-home-journey">
+          <li><b>1</b><h3>Choose your world</h3><p>Pick a realm, then one of its 50 worlds.</p><button type="button" id="muJourneyWorld">Choose realm</button></li>
+          <li><b>2</b><h3>Create your hero</h3><p>Nine peoples and eighteen classes await.</p><a href="#muHomeClasses">Pick a people &amp; class</a></li>
+          <li><b>3</b><h3>Enter the lobby</h3><p>Meet simulated companions in your world lobby.</p><button type="button" id="muJourneyLobby">Enter title</button></li>
+          <li><b>4</b><h3>Earn your power</h3><p>No pay-to-win — progress is earned in the world.</p><button type="button" data-home-action="rules">Read the rules</button></li>
+        </ol>
+      </section>
+      <section class="mu-home-section" id="muHomeClasses">
+        <h2>Nine Peoples, Eighteen Classes</h2>
+        <p>Pick a people or class to start creation — realm and world come first, then your hero takes shape.</p>
+        <h3 class="mu-home-pick-title">Nine peoples</h3>
+        <div id="muHomeRacePicks" class="mu-home-picks"></div>
+        <h3 class="mu-home-pick-title">Eighteen classes</h3>
+        <div id="muHomeClassPicks" class="mu-home-picks"></div>
+        <div class="mu-home-cards">
+          <figure><img src="assets/aethervale/classes/einherjar.webp" alt="Dark Knight" loading="lazy"><figcaption>Dark Knight</figcaption></figure>
+          <figure><img src="assets/aethervale/classes/galdr-mage.webp" alt="Dark Wizard" loading="lazy"><figcaption>Dark Wizard</figcaption></figure>
+          <figure><img src="assets/aethervale/classes/wildhunter.webp" alt="Fairy Elf" loading="lazy"><figcaption>Fairy Elf</figcaption></figure>
+          <figure><img src="assets/aethervale/classes/spellblade.webp" alt="Magic Gladiator" loading="lazy"><figcaption>Magic Gladiator</figcaption></figure>
+        </div>
+      </section>
+      <section class="mu-home-section" id="muHomeInstances">
+        <h2>90 Instances</h2>
+        <p>30 dungeons, 20 raids, 25 trials and 15 towers beneath the Golden Tree.</p>
+        <div class="mu-home-cards">
+          <figure><img src="assets/aethervale/bosses/boss-frost-queen.webp" alt="Frost Queen boss" loading="lazy"><figcaption>Frost Queen</figcaption></figure>
+          <figure><img src="assets/aethervale/bosses/boss-gravewyrm.webp" alt="Gravewyrm boss" loading="lazy"><figcaption>Gravewyrm</figcaption></figure>
+          <figure><img src="assets/aethervale/bosses/boss-drakemaw-broodlord.webp" alt="Drakemaw Broodlord boss" loading="lazy"><figcaption>Drakemaw Broodlord</figcaption></figure>
+        </div>
+      </section>
+      <section class="mu-home-section" id="muHomeCampaign">
+        <h2>The Campaign</h2>
+        <p>12 acts and 50 chapters, nine fairy tiers, nine rarity tiers and 18 professions &mdash; levels 1 to 720 across 12 ranks.</p>
+        <button type="button" id="muHomePlayBottom" class="mu-menu-plate mu-plate-primary mu-plate-play mu-home-enter">Play Aetherfall</button>
+        <p class="mu-home-ps5">Touch or PS5 DualSense &mdash; pair in Bluetooth, then press any button.</p>
+      </section>
+      <footer class="mu-home-footer">
+        Developed by ArkansasIo &middot; Rimhin Studios: Hyakume Shinpo (&#30334;&#30446;&#36827;&#27497;) &middot; Oakville, Ontario &middot; &copy; 2026 ArkansasIo
+        <nav class="mu-home-footer-links" aria-label="Help">
+          <button type="button" id="muHomeGuide">Guide</button>
+          <button type="button" id="muHomeFooterOptions">Options</button>
+          <button type="button" id="muHomeCredits">Credits</button>
+        </nav>
+        <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+      </footer>
+    </div>
+
+    <!-- Fullscreen Lorencia preloader -->
+    <div id="muPreloader" class="mu-preloader">
+      <div class="mu-preloader-bg"></div>
+      <canvas id="muParticleCanvas" class="mu-particle-canvas"></canvas>
+      <div class="mu-preloader-card">
+        <!-- Strict Modern Title -->
+        <div class="mu-title-section">
+          <div class="mu-logo-lockup" role="img" aria-label="Solo Classic - Aetherfall: Ring of the Fallen God">
+            <svg class="mu-logo-wings" viewBox="0 0 220 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M96 30 C74 12 46 6 14 12 C34 20 48 30 58 42 C44 40 30 42 18 48 C42 54 72 48 96 38"/><path d="M124 30 C146 12 174 6 206 12 C186 20 172 30 162 42 C176 40 190 42 202 48 C178 54 148 48 124 38"/><path d="M110 6 L124 26 L110 58 L96 26 Z"/></g></svg>
+            <span class="mu-logo-main">AETHERFALL</span>
+            <span class="mu-logo-sub">Ring of the Fallen God</span>
+            <span class="mu-logo-sub2">SOLO CLASSIC</span>
+          </div>
+          <h1 class="mu-preloader-title mu-sr-only">SOLO CLASSIC - AETHERFALL: RING OF THE FALLEN GOD</h1>
+          <script>if (window.__muPreloaderTitle) { var t=document.querySelector('.mu-preloader-title'); t.textContent=window.__muPreloaderTitle; t.classList.remove('mu-sr-only'); document.querySelector('.mu-logo-lockup').style.display='none'; }</script>
+        </div>
+
+        <!-- Hero presentation, center stage -->
+        <div class="mu-hero-stage" id="muTitleHeroStage" tabindex="0" role="group" aria-label="Hero — drag, swipe, or use arrow keys to move your character left and right">
+          <img id="muTitleHeroArt" class="mu-title-hero-art" src="assets/aethervale/classes/einherjar.webp" alt="">
+          <span class="mu-hero-glow"></span>
+        </div>
+
+        <!-- Bottom cluster: identity, realm, Enter World, loading -->
+        <div class="mu-title-bottom">
+          <button type="button" class="mu-title-identity mu-menu-plate" id="muTitleCharacter" aria-label="Select character">
+            <span id="muStageInitial" class="mu-stage-initial">?</span>
+            <span class="mu-stage-id">
+              <span id="muStageName" class="mu-stage-name">Unnamed Hero</span>
+              <span id="muStageClass" class="mu-stage-class">Lorencian Dark Knight &middot; Lv 1</span>
+            </span>
+          </button>
+          <div id="muHeroLine" class="mu-hero-line" hidden></div>
+          <button type="button" id="muRealmChip" class="mu-realm-chip mu-menu-plate">Realm: Lorencia [Story] &middot; Change</button>
+          <button type="button" class="mu-menu-plate mu-plate-primary mu-plate-play" id="muTitlePlay"><span class="mu-plate-gem" aria-hidden="true"></span><span id="muPlayLabel">Enter World</span><span class="mu-plate-gem" aria-hidden="true"></span></button>
+          <button type="button" class="mu-title-create mu-menu-plate" id="muTitleCreate">+ Create Character</button>
+          <div class="mu-title-links">
+            <button type="button" id="muTitlePatch"><img src="assets/aethervale/items/ancient_crypt_door.webp" alt="" loading="lazy">Patch Notes</button>
+            <button type="button" id="muTitleCredits"><img src="assets/aethervale/items/amberfall_sap_bucket.webp" alt="" loading="lazy">Credits</button>
+          </div>
+          <div class="mu-progress-box">
+            <div class="mu-progress-meta">
+              <div class="mu-status-label-wrap">
+                <span class="mu-status-pulse-dot"></span>
+                <span id="muStatusMsg">Ready — the world streams in the background</span>
+              </div>
+              <span id="muStatusDetail">0%</span>
+            </div>
+            <div class="mu-bar-frame">
+              <img class="mu-bar-frame-img" src="assets/loading_bar_frame.png?v=aether119" alt="" aria-hidden="true">
+              <span class="mu-bar-gem" aria-hidden="true"></span>
+              <div class="mu-bar-track">
+                <div id="muBarFill" class="mu-bar-fill" style="width: 3%;">
+                  <div class="mu-bar-plasma"></div>
+                </div>
+              </div>
+              <button type="button" id="muLoadRefresh" class="mu-load-refresh" aria-label="Refresh loading — resume from cache without re-downloading finished files" title="Refresh loading — resumes from cache, finished files are not re-downloaded">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+                <span id="muLoadRefreshLabel">Refresh</span>
+              </button>
+            </div>
+          </div>
+          <div class="mu-tips-box">
+            <span class="mu-tip-tag">TIP</span>
+            <span id="muTipText" class="mu-tip-msg">Loading game assets...</span>
+          </div>
+          <div class="mu-first-load">
+            <span id="muPatchStatus">Web play: no download to start — press Play and the world streams in the background, then stays cached; only updates/patches re-download.</span>
+            <div class="mu-credit">Solo Classic - Aetherfall: Ring of the Fallen God &middot; Rimhin Studios: Hyakume Shinpo (&#30334;&#30446;&#36827;&#27497;) &middot; &copy; 2026 ArkansasIo</div>
+            <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+          </div>
+        </div>
+
+        <button type="button" id="muTitleBack" class="mu-title-back" aria-label="Back to homepage">&larr; Back</button>
+        <div id="muPadTitle" class="mu-pad-status" role="status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 7h9.6a5.2 5.2 0 0 1 5.1 6.3l-.7 2.6a3 3 0 0 1-5.2 1.3L14.6 15H9.4L8 17.2a3 3 0 0 1-5.2-1.3l-.7-2.6A5.2 5.2 0 0 1 7.2 7Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 10.5v3M6 12h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="15.8" cy="10.8" r="1" fill="currentColor"/><circle cx="18" cy="13" r="1" fill="currentColor"/></svg>
+          <span id="muPadTitleText">PS5 ready &mdash; press any button</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 40px Top Control Bar -->
+    <header id="muTopBar" class="mu-topbar" aria-label="Game Controls Bar">
+      <div class="mu-topbar-left">
+        <div class="mu-brand-box">
+          <svg class="mu-brand-emblem" viewBox="0 0 220 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M96 30 C74 12 46 6 14 12 C34 20 48 30 58 42 C44 40 30 42 18 48 C42 54 72 48 96 38"/><path d="M124 30 C146 12 174 6 206 12 C186 20 172 30 162 42 C176 40 190 42 202 48 C178 54 148 48 124 38"/><path d="M110 6 L124 26 L110 58 L96 26 Z"/></g></svg><span class="mu-brand-title">AETHERFALL</span>
+          <script>if (window.__muBrandTitle) document.querySelector('.mu-brand-title').textContent = window.__muBrandTitle;</script>
+          <span class="mu-brand-sep">/</span>
+          <span class="mu-brand-desc">LORENCIA</span>
+        </div>
+        <div class="mu-realm-badge realm-easy" id="muRealmBadge" title="Server Realm: Lorencia [Story] (300x EXP Rate, 150% Drops, Level 300 Reset)">
+          <span class="mu-realm-dot"></span>
+          <span class="mu-realm-label" id="muRealmLabel">LORENCIA [STORY] (300x)</span>
+        </div>
+        <div class="mu-pad-badge" id="muPadBadge" hidden title="Controller connected">
+          <span class="mu-pad-dot"></span><span id="muPadBadgeText">Controller</span>
+        </div>
+
+        <div class="mu-top-sep"></div>
+
+      </div>
+
+      <div class="mu-topbar-right">
+        <!-- Save Game Button -->
+        <button id="muBtnSave" class="mu-top-btn" type="button" title="Save Game (Save progress right now)" aria-label="Save Game">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+            <polyline points="17 21 17 13 7 13 7 21"></polyline>
+            <polyline points="7 3 7 8 15 8"></polyline>
+          </svg>
+          <span class="mu-btn-text">Save</span>
+        </button>
+
+        <!-- Import Save Button -->
+        <button id="muBtnImport" class="mu-top-btn" type="button" title="Import Save (Loads save file and reloads game)" aria-label="Import Save">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="mu-btn-text">Import</span>
+        </button>
+        <input type="file" id="muSaveFileInput" accept=".musav,.json" style="display:none">
+
+        <!-- Export Save Button -->
+        <button id="muBtnExport" class="mu-top-btn" type="button" title="Export Save (Download backup save file)" aria-label="Export Save">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span class="mu-btn-text">Export</span>
+        </button>
+
+        <div class="mu-top-sep"></div>
+
+        <!-- Auto-Attack Play / Stop Toggle Button -->
+        <button id="muBtnAutoAttack" class="mu-top-btn mu-btn-auto" type="button" title="Start Auto-Attack (Hold RMB at Center)" aria-label="Auto-Attack Toggle">
+          <!-- Play Icon (idle) -->
+          <svg class="mu-btn-icon mu-icon-play" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+          <!-- Stop Icon (active) -->
+          <svg class="mu-btn-icon mu-icon-stop" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+            <rect x="5" y="5" width="14" height="14" rx="2"></rect>
+          </svg>
+          <span class="mu-btn-text" id="muAutoAttackText">Auto</span>
+        </button>
+
+        <!-- Game Guide & Info Button -->
+        <button id="muBtnInfo" class="mu-top-btn" type="button" title="Game Guide & Instructions (Controls, Commands, Server Rates)" aria-label="Game Guide">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <circle cx="12" cy="8" r="1.25" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span class="mu-btn-text">Info</span>
+        </button>
+
+        <div class="mu-top-sep"></div>
+
+
+
+        <!-- Install Offline PWA Button (shown only when browser offers installation) -->
+        <button id="muBtnInstallPwa" class="mu-top-btn" type="button" title="Install Offline App (PWA)" aria-label="Install App" style="display:none;">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v12"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <rect x="4" y="17" width="16" height="4" rx="1"></rect>
+          </svg>
+          <span class="mu-btn-text">Install</span>
+        </button>
+
+        <button id="muBtnOptions" class="mu-top-btn" type="button" title="Options & Settings" aria-label="Options">
+          <svg class="mu-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"></path></svg>
+          <span class="mu-btn-text">Options</span>
+        </button>
+
+        <!-- Fullscreen Button -->
+        <button id="muBtnFullscreen" class="mu-top-btn" type="button" title="Fullscreen (Toggle full screen)" aria-label="Fullscreen">
+          <!-- Enter Fullscreen -->
+          <svg class="mu-btn-icon mu-icon-fs-enter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+          </svg>
+          <!-- Exit Fullscreen -->
+          <svg class="mu-btn-icon mu-icon-fs-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M10 4v6m0 0H4m6 0L3 3m10 7h6m-6 0V4m0 6l7-7"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+
+    <!-- Character Creation Screen -->
+    <div id="muCreateScreen" class="mu-screen mu-di-screen mu-create-screen" aria-hidden="true" role="dialog" aria-label="Create Character">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <button type="button" class="mu-modal-close mu-di-back" id="muCreateBackHead" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="mu-di-head-title"><h2>Create Character</h2><p id="muCreateRealm">Realm: Lorencia [Story] &middot; 9 races &times; 18 classes</p></div>
+          <span class="mu-di-head-spacer" aria-hidden="true"></span>
+        </div>
+        <nav class="mu-create-steps" aria-label="Creation screens">
+          <button type="button" data-step="1" class="active" aria-pressed="true">Race</button>
+          <button type="button" data-step="2" aria-pressed="false">Class</button>
+          <button type="button" data-step="3" aria-pressed="false">Attributes</button>
+          <button type="button" data-step="4" aria-pressed="false">Name</button>
+          <button type="button" data-step="5" aria-pressed="false">Confirm</button>
+        </nav>
+        <div class="mu-screen-body mu-create-body">
+          <div class="mu-create-stage" id="muCreateHeroStage" tabindex="0" role="group" aria-label="Hero preview — full character, updates with your race and class">
+            <img id="muCreateHeroImg" class="mu-hero-art" src="assets/aethervale/races/aethborn.webp" alt="" loading="lazy">
+            <span class="mu-hero-glow"></span>
+          </div>
+          <div class="mu-create-stage-id">
+            <span id="muCreateHeroName" class="mu-stage-name">Lorencian</span>
+            <span id="muCreateHeroSub" class="mu-stage-class">Race 1 of 9</span>
+          </div>
+          <div class="mu-create-panels">
+            <section class="mu-create-panel" data-panel="1" aria-label="Choose race">
+              <h3 class="mu-pick-title">Race &mdash; 9 in front</h3>
+              <div id="muRaceGrid" class="mu-arc-lineup mu-arc-races" role="group" aria-label="Choose race, curved arc of 9"></div>
+              <p id="muRaceDetail" class="mu-pick-detail"></p>
+            </section>
+            <section class="mu-create-panel" data-panel="2" aria-label="Choose class" hidden>
+              <h3 class="mu-pick-title">Class &mdash; 8 in front, 10 in back</h3>
+              <div id="muClassBack" class="mu-arc-lineup mu-arc-back" role="group" aria-label="Choose class, back row of 10"></div>
+              <div id="muClassGrid" class="mu-arc-lineup mu-arc-front" role="group" aria-label="Choose class, front row of 8"></div>
+              <p id="muClassDetail" class="mu-pick-detail"></p>
+            </section>
+            <section class="mu-create-panel" data-panel="3" aria-label="Attributes, stats and substats" hidden>
+              <h3 class="mu-pick-title">Attributes &mdash; presets first</h3>
+              <div id="muPresetGrid" class="mu-choice-row" role="group" aria-label="Attribute presets"></div>
+              <div class="mu-spend-row">
+                <button type="button" id="muSpendToggle" class="mu-toggle" aria-expanded="false">Spend Points &middot; 18 left</button>
+                <button type="button" id="muSpendReset" class="mu-toggle">Reset points</button>
+                <span id="muPointsNote" class="mu-points-note">Presets spend the 18 creation points for you &mdash; Reset frees all 18 to spend your own way. Nothing to do with levels.</span>
+              </div>
+              <p class="mu-pick-note">Tap an attribute for its stats, then a stat for its substats. Rings show 1&ndash;12 stars, number and percentage.</p>
+              <div id="muAttrList" class="mu-attr-list"></div>
+            </section>
+            <section class="mu-create-panel" data-panel="4" aria-label="Name your hero" hidden>
+              <label class="mu-field-label" for="muHeroName">Hero name</label>
+              <input id="muHeroName" class="mu-text-input" type="text" maxlength="10" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Tap here and type your hero name" aria-describedby="muHeroNameHint muCreateError">
+              <p class="mu-field-hint" id="muHeroNameHint">4&ndash;10 letters or numbers &middot; press Enter to continue</p>
+              <p class="mu-create-error" id="muCreateError" role="alert" hidden></p>
+              <h3 class="mu-pick-title">Starter title</h3>
+              <div id="muTitleGrid" class="mu-choice-row"></div>
+              <h3 class="mu-pick-title">Fairy companion &mdash; Tier 1</h3>
+              <div id="muFairyGrid" class="mu-choice-row"></div>
+              <h3 class="mu-pick-title">Starting gear</h3>
+              <div id="muGearPreview" class="mu-gear-preview"></div>
+            </section>
+            <section class="mu-create-panel" data-panel="5" aria-label="Confirm hero" hidden>
+              <h3 class="mu-pick-title">Confirm your hero</h3>
+              <div id="muConfirmSummary" class="mu-confirm-summary"></div>
+            </section>
+            <p id="muCreateDesc" class="mu-create-desc"></p>
+          </div>
+        </div>
+        <div class="mu-screen-foot mu-di-foot mu-create-foot">
+          <span id="muCreateSummary" class="mu-create-summary"></span>
+          <div class="mu-create-nav">
+            <button type="button" id="muCreateBack" class="mu-toggle">Back</button>
+            <button type="button" id="muCreateSave" class="mu-menu-plate mu-plate-primary mu-plate-play mu-di-big">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dungeon Finder Screen -->
+    <div id="muInstancesScreen" class="mu-screen mu-finder-screen" aria-hidden="true" role="dialog" aria-label="Dungeon finder">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog mu-finder-dialog">
+        <div class="mu-screen-head">
+          <div><h2>Dungeon Finder</h2><p>90 instances beneath the Great Aethertree &mdash; solo queue with companions. Shell queue only; named instances are not yet playable inside the classic world bundle.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close dungeon finder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <div class="mu-modal-tabs" id="muInstanceTabs" role="tablist" aria-label="Instance type">
+          <button type="button" class="mu-tab-btn active" data-inst="dungeons">Dungeons &middot; 30</button>
+          <button type="button" class="mu-tab-btn" data-inst="raids">Raids &middot; 20</button>
+          <button type="button" class="mu-tab-btn" data-inst="trials">Trials &middot; 25</button>
+          <button type="button" class="mu-tab-btn" data-inst="towers">Towers &middot; 15</button>
+        </div>
+        <div class="mu-screen-body mu-finder-body">
+          <div class="mu-finder-controls">
+            <input id="muFinderSearch" class="mu-text-input" type="search" placeholder="Search name, zone or boss" aria-label="Search instances">
+            <label class="mu-finder-field">Difficulty
+              <select id="muFinderDifficulty" aria-label="Difficulty">
+                <option value="Normal">Normal</option><option value="Hard">Hard</option>
+                <option value="Heroic">Heroic</option><option value="Mythic">Mythic</option>
+                <option value="Nightmare">Nightmare</option>
+              </select>
+            </label>
+          </div>
+          <div class="mu-finder-roles" role="group" aria-label="Choose your role">
+            <span>Your role</span>
+            <button type="button" data-role="Tank" aria-pressed="false"><i aria-hidden="true">&#128737;</i>Tank</button>
+            <button type="button" data-role="Healer" aria-pressed="false"><i aria-hidden="true">&#10010;</i>Healer</button>
+            <button type="button" data-role="Damage" class="active" aria-pressed="true"><i aria-hidden="true">&#9876;</i>Damage</button>
+          </div>
+          <div id="muFinderQueue" class="mu-finder-queue" aria-live="polite"></div>
+          <div id="muInstanceList" class="mu-instance-list mu-finder-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Campaign Journal Screen -->
+    <div id="muCampaignScreen" class="mu-screen" aria-hidden="true" role="dialog" aria-label="Campaign journal">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <div><h2>Quest Journal</h2><p>12 acts &middot; 50 chapters + side quests &mdash; journal &amp; roadmap; in-game quests arrive in a later phase.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close campaign"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <div class="mu-modal-tabs" id="muQuestTabs">
+          <button type="button" class="mu-tab-btn active" data-quest="main">Main Campaign</button>
+          <button type="button" class="mu-tab-btn" data-quest="side">Side Quests</button>
+        </div>
+        <div class="mu-screen-body">
+          <p class="mu-pick-note" id="muCampaignProgress"></p>
+          <div id="muCampaignList"></div>
+          <div id="muSideQuestList" hidden></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Character Selection Screen -->
+    <div id="muSelectScreen" class="mu-screen mu-di-screen mu-select-screen" aria-hidden="true" role="dialog" aria-label="Character selection">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <button type="button" class="mu-modal-close mu-di-back" data-close-screen aria-label="Back to title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="mu-di-head-title"><h2>Select Character</h2><p id="muSelectRealm">Realm: Lorencia [Story]</p></div>
+          <span class="mu-di-head-spacer" aria-hidden="true"></span>
+        </div>
+        <div class="mu-screen-body mu-select-body">
+          <div class="mu-select-stage" id="muSelectHeroStage" tabindex="0" role="group" aria-label="Hero preview — drag, swipe, or use arrow keys to move your character left and right">
+            <img id="muSelectHeroImg" class="mu-hero-art" src="assets/aethervale/classes/einherjar.webp" alt="" loading="lazy">
+            <span class="mu-hero-glow"></span>
+            <span class="mu-create-stage-id">
+              <span id="muSelectHeroName" class="mu-stage-name">Unnamed Hero</span>
+              <span id="muSelectHeroSub" class="mu-stage-class">Lorencian Dark Knight &middot; Lv 1</span>
+            </span>
+          </div>
+          <input id="muSelectSearch" class="mu-text-input mu-select-search" type="search" placeholder="Search 20 slots (5 open, 15 locked)" aria-label="Search character slots">
+          <div id="muSelectList" class="mu-select-slots"></div>
+          <div class="mu-select-pager">
+            <button type="button" id="muSelectPrev" class="mu-toggle">&larr; Prev</button>
+            <span id="muSelectPageInfo">Slots 1-10 of 20 &middot; 5 open, 15 locked</span>
+            <button type="button" id="muSelectNext" class="mu-toggle">Next &rarr;</button>
+          </div>
+          <nav class="mu-select-links" aria-label="Hero menus">
+            <button type="button" id="muSelCampaign">Campaign</button>
+            <button type="button" id="muSelInstances">Dungeon Finder</button>
+            <button type="button" id="muSelProfessions">Professions</button>
+            <button type="button" id="muSelSheet2">Character Sheet</button>
+            <button type="button" id="muSelInterface">Interface</button>
+          </nav>
+          <p class="mu-select-note">20 slots &middot; 5 open, 15 locked &mdash; shell heroes on this device; in-game characters live in the game world.</p>
+        </div>
+        <div class="mu-screen-foot mu-di-foot mu-select-foot">
+          <button type="button" id="muSelectDelete" class="mu-toggle mu-toggle-danger">Delete</button>
+          <button type="button" id="muSelectSheet" class="mu-toggle">Sheet</button>
+          <button type="button" id="muSelectEnter" class="mu-menu-plate mu-plate-primary mu-plate-play mu-di-big">Enter World</button>
+          <button type="button" id="muSelectCreate" class="mu-toggle">+ Create</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Character / Equipment / Inventory: Diablo-style HUD windows -->
+    <div id="muCharacterScreen" class="mu-screen mu-char-screen" aria-hidden="true" role="dialog" aria-label="Character, equipment and inventory">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog mu-char-dialog">
+        <div class="mu-screen-head">
+          <div><h2 id="muCharTitle">Character</h2><p>Shell profile windows &mdash; live in-game stats and items stay in the game world.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close character windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <nav class="mu-char-tabs" aria-label="Character windows">
+          <button type="button" data-char-tab="character" class="active" aria-pressed="true"><span aria-hidden="true">&#9876;</span>Character</button>
+          <button type="button" data-char-tab="equipment" aria-pressed="false"><span aria-hidden="true">&#128737;</span>Equipment</button>
+          <button type="button" data-char-tab="inventory" aria-pressed="false"><span aria-hidden="true">&#127890;</span>Inventory</button>
+        </nav>
+        <div class="mu-screen-body mu-char-body">
+          <section data-char-panel="character">
+            <div class="mu-char-hero">
+              <div class="mu-char-portrait"><img id="muCharArt" src="assets/aethervale/classes/einherjar.webp" alt="" loading="lazy"><span id="muCharInitial" hidden>?</span></div>
+              <div class="mu-char-id"><div id="muCharName" class="mu-char-name">Unnamed Hero</div><div id="muCharSub" class="mu-char-sub"></div><div id="muCharRank" class="mu-char-rank"></div></div>
+            </div>
+            <h3 class="mu-pick-title">Attributes <span class="mu-pick-note">(shell profile estimate)</span></h3>
+            <div id="muCharStats" class="mu-stat-grid"></div>
+            <h3 class="mu-pick-title">Fairy Companion</h3><div id="muCharFairy"></div>
+            <h3 class="mu-pick-title">Professions &amp; Campaign</h3><div id="muCharSummary"></div>
+          </section>
+          <section data-char-panel="equipment" hidden>
+            <p class="mu-pick-note">Tap a slot to set its rarity tier. Original shell item images and names are kept.</p>
+            <div class="mu-paperdoll">
+              <div class="mu-paperdoll-hero"><img id="muEquipArt" src="assets/aethervale/classes/einherjar.webp" alt="Your character" loading="lazy"><span id="muEquipName">Unnamed Hero</span></div>
+              <div id="muCharEquip" class="mu-equip-grid"></div>
+            </div>
+          </section>
+          <section data-char-panel="inventory" hidden>
+            <p class="mu-pick-note">Aethervale item art &mdash; shell presentation; in-game items keep their classic icons for now.</p>
+            <div id="muCharInventory" class="mu-inv-grid"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Realm Select Screen -->
+    <div id="muRealmsScreen" class="mu-screen mu-di-screen mu-realms-screen" aria-hidden="true" role="dialog" aria-label="Realm select">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <button type="button" class="mu-modal-close mu-di-back" data-close-screen aria-label="Back to title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="mu-di-head-title">
+            <div class="mu-logo-lockup mu-head-lockup" aria-hidden="true"><span class="mu-logo-main">AETHERFALL</span><span class="mu-logo-sub">Ring of the Fallen God</span><span class="mu-logo-sub2">SOLO CLASSIC</span></div>
+            <h2>Select Realm</h2><p>9 realms &middot; 20 slots &middot; 50 worlds &middot; 100 players/world &middot; 5,000/realm</p>
+          </div>
+          <span class="mu-di-head-spacer" aria-hidden="true"></span>
+        </div>
+        <div class="mu-screen-body">
+          <input id="muRealmSearch" class="mu-text-input" type="search" placeholder="Search realms" aria-label="Search realms">
+          <div id="muRealmGrid" class="mu-realm-list"></div>
+        </div>
+        <div class="mu-screen-foot mu-di-foot mu-realm-foot">
+          <button type="button" id="muRealmContinue" class="mu-menu-plate mu-plate-primary mu-plate-play mu-di-big">Continue</button>
+          <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- World / channel picker -->
+    <div id="muWorldScreen" class="mu-screen mu-di-screen mu-realms-screen" aria-hidden="true" role="dialog" aria-label="World select">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <button type="button" class="mu-modal-close mu-di-back" id="muWorldBack" aria-label="Back to realms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="mu-di-head-title">
+            <div class="mu-logo-lockup mu-head-lockup" aria-hidden="true"><span class="mu-logo-main">AETHERFALL</span><span class="mu-logo-sub">Ring of the Fallen God</span><span class="mu-logo-sub2">SOLO CLASSIC</span></div>
+            <h2 id="muWorldTitle">Select World</h2><p>50 worlds &middot; capacity 100 players per world &middot; 5,000 per realm &middot; shell channel for now, engine worlds in a later phase</p>
+          </div>
+          <span class="mu-di-head-spacer" aria-hidden="true"></span>
+        </div>
+        <div class="mu-screen-body">
+          <input id="muWorldSearch" class="mu-text-input" type="search" placeholder="Search worlds (1-50)" aria-label="Search worlds">
+          <div id="muWorldGrid" class="mu-world-grid"></div>
+        </div>
+        <div class="mu-screen-foot mu-di-foot mu-realm-foot">
+          <button type="button" id="muWorldContinue" class="mu-menu-plate mu-plate-primary mu-plate-play mu-di-big">Continue</button>
+          <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- World lobby -->
+    <div id="muLobbyScreen" class="mu-screen mu-di-screen mu-realms-screen" aria-hidden="true" role="dialog" aria-label="World lobby">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <button type="button" class="mu-modal-close mu-di-back" id="muLobbyBack" aria-label="Back to worlds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="mu-di-head-title">
+            <div class="mu-logo-lockup mu-head-lockup" aria-hidden="true"><span class="mu-logo-main">AETHERFALL</span><span class="mu-logo-sub">Ring of the Fallen God</span><span class="mu-logo-sub2">SOLO CLASSIC</span></div>
+            <h2 id="muLobbyTitle">Lobby</h2><p id="muLobbySub">World lobby</p>
+          </div>
+          <span class="mu-di-head-spacer" aria-hidden="true"></span>
+        </div>
+        <div class="mu-screen-body mu-lobby-body">
+          <section class="mu-lobby-panel" aria-label="Heroes in this world">
+            <h3 class="mu-pick-title">Heroes here &middot; capacity 100</h3>
+            <div id="muLobbyPlayers" class="mu-lobby-players"></div>
+            <p class="mu-pick-note">Solo world for now &mdash; listed companions are simulated NPC heroes until real multiplayer arrives.</p>
+          </section>
+          <section class="mu-lobby-panel" aria-label="Lobby chat">
+            <h3 class="mu-pick-title">Lobby chat</h3>
+            <div id="muLobbyChat" class="mu-lobby-chat" aria-live="polite"></div>
+            <form id="muLobbyChatForm" class="mu-lobby-chat-form">
+              <input id="muLobbyChatInput" class="mu-text-input" type="text" maxlength="120" placeholder="Say something to the lobby" aria-label="Lobby chat message">
+              <button type="submit" class="mu-toggle">Send</button>
+            </form>
+          </section>
+        </div>
+        <div class="mu-screen-foot mu-di-foot mu-lobby-foot">
+          <div class="mu-lobby-actions">
+            <button type="button" id="muLobbyCharacters" class="mu-toggle">Characters</button>
+            <button type="button" id="muLobbyCreate" class="mu-toggle">+ Create</button>
+          </div>
+          <button type="button" id="muLobbyEnter" class="mu-menu-plate mu-plate-primary mu-plate-play mu-di-big">Enter World</button>
+          <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Professions Screen -->
+    <div id="muProfessionsScreen" class="mu-screen" aria-hidden="true" role="dialog" aria-label="Professions">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <div><h2>Professions</h2><p>6 gathering + 12 crafting professions &mdash; journal &amp; roadmap until the server profession phase. Skill 1&ndash;720 saves on this device.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close professions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <div class="mu-screen-body">
+          <h3 class="mu-pick-title">Gathering</h3>
+          <div id="muGatherList" class="mu-instance-list"></div>
+          <h3 class="mu-pick-title">Crafting</h3>
+          <div id="muCraftList" class="mu-instance-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Options Screen -->
+    <div id="muOptionsScreen" class="mu-screen" aria-hidden="true" role="dialog" aria-label="Options">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog">
+        <div class="mu-screen-head">
+          <div><div class="mu-logo-lockup mu-head-lockup" aria-hidden="true"><span class="mu-logo-main">AETHERFALL</span><span class="mu-logo-sub">Ring of the Fallen God</span><span class="mu-logo-sub2">SOLO CLASSIC</span></div><h2>Options</h2><p>Settings saved on this device.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close options"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <div class="mu-screen-body">
+          <h3 class="mu-pick-title">Sound &amp; Display</h3>
+          <div class="mu-opt-row"><span>Game sound</span><button type="button" class="mu-toggle" id="optSound" aria-pressed="true">On</button></div>
+          <div class="mu-opt-row"><span>Character voices</span><button type="button" class="mu-toggle" id="optVoices" aria-pressed="true">On</button></div>
+          <div class="mu-opt-row"><span>Title music</span><button type="button" class="mu-toggle" id="optMusic" aria-pressed="true">On</button></div>
+          <div class="mu-opt-row"><span>Music volume</span><input type="range" id="optMusicVolume" min="0" max="100" step="5" value="60" aria-label="Title music volume"></div>
+          <div class="mu-opt-row"><span>Fullscreen</span><button type="button" class="mu-toggle" id="optFullscreen">Toggle</button></div>
+          <h3 class="mu-pick-title">PS5 Controller</h3>
+          <p class="mu-pick-note" id="optPadStatus">No controller detected &mdash; pair a DualSense in Bluetooth, then press any button.</p>
+          <p class="mu-pick-note">Left stick walks &middot; right stick cursor &middot; Cross left-click &middot; R2/R1 cast &middot; Square/Triangle/L2 potions &middot; L1 pick up &middot; L3 minimap &middot; R3 warp &middot; Circle Esc &middot; Options Enter. Full list in the Game Guide.</p>
+          <h3 class="mu-pick-title">Updates &amp; Patcher</h3>
+          <p class="mu-pick-note" id="muPatcherStatus">Patch 2026.12.21-126 &middot; Version 1.1.0 &middot; Build 126 &middot; “Fallen Crowns” &middot; Build ID AO-LOR-126</p>
+          <div class="mu-patcher-bar" aria-hidden="true"><div class="mu-patcher-bar-fill" id="muPatcherBarFill"></div></div>
+          <ul class="mu-patcher-notes" id="muPatcherNotes"></ul>
+          <div class="mu-opt-row"><span>Game updates</span><button type="button" class="mu-toggle" id="muPatchCheck">Check for updates</button></div>
+          <div class="mu-opt-row"><span>Download patch</span><button type="button" class="mu-toggle" id="muPatchApply" hidden>Apply patch</button></div>
+          <div class="mu-opt-row"><span>Restart after patch</span><button type="button" class="mu-toggle" id="muPatchRestart" hidden>Restart now</button></div>
+          <div class="mu-opt-row"><span>Previous patch</span><button type="button" class="mu-toggle mu-toggle-danger" id="muPatchRollback" hidden>Roll back</button></div>
+          <p class="mu-pick-note">The patcher checks the patch server manifest, compares version/build, and downloads only the files that changed &mdash; engine and server files are SHA-256 hash-verified, the big world-data package is size/ETag-checked against its pinned hash &mdash; then cached on this device. Patch notes appear above; after a patch you will be prompted to restart. Roll back returns to the previous patch, and clearing the cache below removes the downloaded files. Saves and heroes are never touched.</p>
+          <h3 class="mu-pick-title">Game Files (Web Streaming Cache)</h3>
+          <p class="mu-pick-note" id="muCacheStatus">Checking game files on this device&hellip;</p>
+          <p class="mu-pick-note" id="muCacheDetail"></p>
+          <div class="mu-opt-row"><span>Cached game files</span><button type="button" class="mu-toggle mu-toggle-danger" id="optClearCache">Clear cache</button></div>
+          <p class="mu-pick-note">No download is needed to start on web: pressing Play streams the world files in the background (the classic engine needs its full data package before Enter World can open, so the first stream &mdash; and any update/patch &mdash; shows progress on the title screen). Files then stay cached on this device and are reused with no re-download; only a changed update/patch file streams again. Clearing the cache never touches saves or heroes.</p>
+          <h3 class="mu-pick-title">Diagnostics &amp; Repair</h3>
+          <p class="mu-pick-note">Checks cache, manifest, storage, WebGL, audio, controller and save integrity; auto-fixes safe issues (corrupted cache entries are cleared and re-verified, stale flags removed) and reports what it found. Saves and heroes are never deleted.</p>
+          <div class="mu-opt-row"><span>Auto-fix &amp; repair</span><button type="button" class="mu-toggle" id="optRepair">&#128295; Repair</button></div>
+          <ul class="mu-patcher-notes" id="muRepairReport" aria-live="polite"></ul>
+          <h3 class="mu-pick-title">Save Data</h3>
+          <div class="mu-opt-row"><span>Backup save file</span><button type="button" class="mu-toggle" id="optExport">Export</button></div>
+          <div class="mu-opt-row"><span>Restore save file</span><button type="button" class="mu-toggle" id="optImport">Import</button></div>
+          <div class="mu-opt-row"><span>Reset all saves</span><button type="button" class="mu-toggle mu-toggle-danger" id="optReset">Reset&hellip;</button></div>
+          <p class="mu-pick-note">Reset clears every realm&rsquo;s stored save on this device and reloads the game. Export a backup first.</p>
+          <div class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aether Interface: WoW-style UI components, original expression.
+         Every panel is labeled Live / Shell / Simulated; simulated
+         systems are shell previews until the server phase. -->
+    <div id="muInterfaceScreen" class="mu-screen" aria-hidden="true" role="dialog" aria-label="Aether interface panels">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog mu-interface-dialog">
+        <div class="mu-screen-head">
+          <div><h2>Interface</h2><p>Frames, bars, bags, social, world and system panels. <b>Live</b> = connected to the game or your saved shell profile &middot; <b>Simulated</b> = shell preview until the server phase.</p></div>
+          <button type="button" class="mu-modal-close" data-close-screen aria-label="Close interface panels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <div class="mu-screen-body">
+          <nav id="muInterfaceNav" class="mu-interface-nav" aria-label="Interface categories"></nav>
+          <div id="muInterfacePanel" class="mu-interface-panel"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credits -->
+    <div id="muCreditsScreen" class="mu-screen mu-char-screen" aria-hidden="true" role="dialog" aria-label="Credits">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog mu-char-dialog">
+        <div class="mu-screen-head"><div><h2>Credits</h2><p>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</p></div>
+        <button type="button" class="mu-modal-close" data-close-screen aria-label="Close credits"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div>
+        <div class="mu-screen-body mu-credits-body">
+          <h3>Rimhin Studios: Hyakume Shinpo</h3>
+          <p class="mu-credits-sub">&#30334;&#30446;&#36827;&#27497; &mdash; &ldquo;Hundred-Eyes Progress&rdquo;<br>Canadian independent studio &middot; Oakville, Ontario</p>
+          <div class="mu-credits-row"><b>Stephen</b><span>Executive Producer / Creative Director / Lead Game Designer</span></div>
+          <div class="mu-credits-row"><b>Arlo Marine Margot</b><span>Lead Programmer / Producer</span></div>
+          <p class="mu-credits-motto">&ldquo;Players first, honestly: no pay-to-win, power is earned in the world.&rdquo;</p>
+          <p>&copy; 2026 ArkansasIo / Rimhin Studios</p>
+          <p class="mu-pick-note">About / Licence: classic client components remain under their original MIT-style licence terms where legally required.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Patch Notes -->
+    <div id="muPatchScreen" class="mu-screen mu-char-screen" aria-hidden="true" role="dialog" aria-label="Patch notes">
+      <div class="mu-screen-backdrop" data-close-screen></div>
+      <div class="mu-screen-dialog mu-char-dialog">
+        <div class="mu-screen-head"><div><h2>Patch Notes</h2><p>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</p></div>
+        <button type="button" class="mu-modal-close" data-close-screen aria-label="Close patch notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div>
+        <div class="mu-screen-body mu-patch-body">
+          <h3>Loading &amp; asset streaming</h3>
+          <ul><li>Loading bar shows real MB, percent, speed and ETA; Refresh/interrupted restarts reset the bar honestly and resume from cache.</li>
+          <li>Title, creation and menu assets load first; the 210 MB world streams in the background, caches on device, and only changed patch files re-download.</li>
+          <li>Create Character opens creation directly instead of realm select first.</li><li>Fixed a strip of the home screen showing on the right edge in-world: home/title/loading overlays are now fully removed on entry and the game canvas fills the full phone width.</li></ul>
+          <h3>Character creation &mdash; homepage look</h3>
+          <ul><li>Separate Race (9 in front), Class (8 in front, 10 in back), Attributes, Name and Confirm screens in the Project Homepage bronze/gold arc design.</li>
+          <li>Attributes, stats and substats with 1&ndash;12 star rings, number and percentage; presets first, then Spend Points with 18 creation points (nothing to do with levels).</li>
+          <li>Full-body character display fixed: no dark slab, no caption over feet, no inset overlap. Hero names are 4&ndash;10 characters with clear errors; Enter advances.</li>
+          <li>Character select: 20 slots, 5 open, 15 locked; existing heroes keep working.</li></ul>
+          <h3>Story &amp; naming</h3>
+          <ul><li>Norse fallen-gods presentation names for races and classes in the shell; internal saves and playable class mapping unchanged. In-world bundle names remain classic for now.</li></ul>
+          <h3>HUD, menu &amp; panels</h3>
+          <ul><li>Resized phone HUD in smoky dark + muted gold inventory colours, ornate framed panels and detailed image buttons.</li>
+          <li>Diablo-style Character / Equipment / Inventory windows: equipment slots around your character, separate inventory grid. Shell presentation; live items stay in the world.</li>
+          <li>Hand cursor tracks the real mouse 1:1 on desktop; touch is unaffected.</li></ul>
+          <h3>Dungeon Finder</h3>
+          <ul><li>Browse, search and filter all 90 instances &mdash; dungeons, raids, trials and towers &mdash; choose Tank / Healer / Damage, queue and leave. Solo companion queue is simulated in the shell; named instances are not yet playable inside the classic bundle.</li></ul>
+          <h3>Bestiary &amp; monsters</h3>
+          <ul><li>Bestiary entries are locked until seen, discovered when encountered, and fully unlocked when seen and slain; progress saves on this device.</li>
+          <li>High-resolution monster showcase models load lazily in the bestiary so entry is never blocked. In-world models remain the classic bundle&rsquo;s this build.</li></ul>
+          <h3>Music, credits &amp; debug</h3>
+          <ul><li>Original orchestral dark-fantasy title theme: starts on first tap, loops, fades out entering the world, volume/mute in Options.</li>
+          <li>Credits screen added. Full debug pass: console, broken assets, dead controls, overlap and clipping checked at phone and desktop widths.</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-game Aether HUD: FFXIV/WoW layout, God of War Norse carved
+         stone/wood + rune trim, Aether gold/navy. Covers the bundle's
+         old bottom HUD bar; live HP/MP/BP come from server packets. -->
+    <div id="muHud" aria-label="Game HUD">
+      <!-- WoW-style unit frame + FFXIV party list -->
+      <div class="mu-unit-frame">
+        <button type="button" id="muHudProfile" class="mu-hud-profile" aria-label="Open character sheet">
+          <span class="mu-hud-portrait"><img id="muHudArt" src="assets/aethervale/classes/einherjar.webp" alt="" loading="lazy"><span id="muHudInitial" hidden>?</span><span id="muHudLevel" class="mu-hud-level">1</span></span>
+          <span class="mu-hud-id"><span id="muHudName">Hero</span><span id="muHudSub">Shell profile</span>
+            <span class="mu-unit-bars">
+              <span class="mu-unit-bar hp"><i id="muUnitHpFill"></i><b id="muUnitHpText">HP —</b></span>
+              <span class="mu-unit-bar mp"><i id="muUnitMpFill"></i><b id="muUnitMpText">MP —</b></span>
+            </span>
+          </span>
+        </button>
+        <div id="muPartyFrames" class="mu-party-frames" aria-label="Party"></div>
+        <div id="muRaidFrames" class="mu-raid-frames" aria-label="Raid frames" hidden></div>
+        <div id="muBuffRow" class="mu-buff-row" aria-label="Buffs and debuffs"></div>
+      </div>
+
+      <!-- FFXIV minimap frame + quest tracker -->
+      <div class="mu-hud-right">
+        <button type="button" id="muMinimap" class="mu-minimap" aria-label="Toggle minimap">
+          <span class="mu-minimap-ring" aria-hidden="true"><span class="mu-minimap-n">N</span><span class="mu-minimap-dot"></span></span>
+          <span class="mu-minimap-zone" id="muMinimapZone">Lorencia</span>
+          <span class="mu-minimap-sub" id="muMinimapSub">World 1</span>
+        </button>
+        <div id="muQuestTracker" class="mu-quest-tracker" aria-label="Quest tracker"></div>
+      </div>
+
+      <button type="button" id="muHudMenuBtn" class="mu-hud-menu-btn" aria-label="Open game menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span>
+      </button>
+      <div id="muHudDrawer" class="mu-hud-drawer" aria-label="Game menu" aria-hidden="true">
+        <div class="mu-drawer-head"><span>Aether Menu</span>
+          <button type="button" id="muDrawerClose" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <nav class="mu-drawer-grid" aria-label="Game menus">
+          <button type="button" data-drawer="character"><span class="mu-drawer-icon">&#9876;</span>Character</button>
+          <button type="button" data-drawer="switch"><span class="mu-drawer-icon">&#9823;</span>Switch Character</button>
+          <button type="button" data-drawer="realm"><span class="mu-drawer-icon">&#10039;</span>Change Realm</button>
+          <button type="button" data-hud="muCampaignScreen"><span class="mu-drawer-icon">&#10070;</span>Campaign</button>
+          <button type="button" data-hud="muInstancesScreen"><span class="mu-drawer-icon">&#9962;</span>Dungeon Finder</button>
+          <button type="button" data-char-tab="equipment"><span class="mu-drawer-icon">&#128737;</span>Equipment</button>
+          <button type="button" data-char-tab="inventory"><span class="mu-drawer-icon">&#127890;</span>Inventory</button>
+          <button type="button" data-hud="muProfessionsScreen"><span class="mu-drawer-icon">&#9874;</span>Professions</button>
+          <button type="button" data-drawer="bestiary"><span class="mu-drawer-icon">&#10087;</span>Guide &amp; Bestiary</button>
+          <button type="button" data-hud="muInterfaceScreen"><span class="mu-drawer-icon">&#9878;</span>Interface</button>
+          <button type="button" data-hud="muOptionsScreen"><span class="mu-drawer-icon">&#9881;</span>Options</button>
+          <button type="button" data-hud="muPatchScreen"><span class="mu-drawer-icon">&#128220;</span>Patch Notes</button>
+          <button type="button" data-drawer="credits"><span class="mu-drawer-icon">&#9733;</span>Credits</button>
+          <button type="button" data-drawer="fullscreen"><span class="mu-drawer-icon">&#9974;</span>Fullscreen</button>
+          <button type="button" data-drawer="save"><span class="mu-drawer-icon">&#128190;</span>Save</button>
+          <button type="button" data-drawer="auto"><span class="mu-drawer-icon">&#9654;</span>Auto-Attack</button>
+        </nav>
+        <p class="mu-drawer-note">Circle / Esc closes &middot; D-pad + Cross navigates with a PS5 controller</p>
+      </div>
+
+      <!-- Target / focus / boss frames, nameplates, cast bar, combat text.
+           Simulated shell frames until the server phase feeds them live. -->
+      <div id="muTargetFrame" class="mu-target-frame" aria-label="Target frame"></div>
+      <div id="muFocusFrame" class="mu-focus-frame" aria-label="Focus frame" hidden></div>
+      <div id="muBossFrame" class="mu-boss-frame" aria-label="Boss frame" hidden></div>
+      <div id="muNameplates" class="mu-nameplates" aria-hidden="true" hidden></div>
+      <div id="muCastBar" class="mu-cast-bar" aria-label="Cast bar" hidden><span id="muCastName">Casting</span><span class="mu-cast-track"><i id="muCastFill"></i></span></div>
+      <div id="muCombatText" class="mu-combat-text" aria-hidden="true"></div>
+
+      <!-- Chat frame -->
+      <div class="mu-chat-frame" aria-label="Chat">
+        <div id="muChatLog" class="mu-chat-log" aria-live="polite"></div>
+        <form id="muChatForm" class="mu-chat-form">
+          <input id="muChatInput" type="text" maxlength="60" placeholder="Say something…" aria-label="Chat message" autocomplete="off">
+          <button type="submit" aria-label="Send chat">Send</button>
+        </form>
+      </div>
+
+      <!-- Bottom action bar: orbs, Battle Power, crossbar hotbar, menu icons.
+           Opaque carved-stone bar covering the bundle's old HUD strip. -->
+      <div class="mu-action-bar" aria-label="Action bar">
+        <div class="mu-orb mu-orb-hp" aria-label="Health"><span class="mu-orb-fill" id="muOrbHpFill"></span><b id="muOrbHpText">—</b><small>HP</small></div>
+        <div class="mu-bar-center">
+          <div class="mu-battle-power"><span>Battle Power</span><b id="muBattlePower">—</b><span id="muHudGold" class="mu-hud-gold"></span></div>
+          <div class="mu-hotbar" role="group" aria-label="Skills and potions">
+            <button type="button" data-hotkey="49,49" aria-label="Skill 1"><span class="mu-hot-rune">&#5792;</span><small>1</small></button>
+            <button type="button" data-hotkey="50,50" aria-label="Skill 2"><span class="mu-hot-rune">&#5794;</span><small>2</small></button>
+            <button type="button" data-hotkey="51,51" aria-label="Skill 3"><span class="mu-hot-rune">&#5798;</span><small>3</small></button>
+            <button type="button" data-hotkey="52,52" aria-label="Skill 4"><span class="mu-hot-rune">&#5805;</span><small>4</small></button>
+            <button type="button" data-hotkey="53,53" aria-label="Skill 5"><span class="mu-hot-rune">&#5811;</span><small>5</small></button>
+            <span class="mu-hot-sep" aria-hidden="true"></span>
+            <button type="button" class="mu-pot hp" data-potion="81,113" aria-label="Health potion Q"><span class="mu-hot-rune">&#9877;</span><small>Q</small></button>
+            <button type="button" class="mu-pot mp" data-potion="87,119" aria-label="Mana potion W"><span class="mu-hot-rune">&#9877;</span><small>W</small></button>
+            <button type="button" class="mu-pot ag" data-potion="69,101" aria-label="Stamina potion E"><span class="mu-hot-rune">&#9877;</span><small>E</small></button>
+            <span class="mu-hot-sep" aria-hidden="true"></span>
+            <button type="button" id="muHotCast" aria-label="Cast selected skill"><span class="mu-hot-rune">&#10022;</span><small>Cast</small></button>
+            <button type="button" id="muHotPickup" aria-label="Pick up nearest item"><span class="mu-hot-rune">&#9995;</span><small>Loot</small></button>
+            <button type="button" id="muHotAuto" aria-label="Toggle auto-attack"><span class="mu-hot-rune">&#9654;</span><small>Auto</small></button>
+          </div>
+          <div class="mu-exp-bar" aria-label="Experience"><i id="muExpFill"></i><span id="muExpText"></span></div>
+        </div>
+        <nav class="mu-menu-icons" aria-label="Menus">
+          <button type="button" data-drawer="character" aria-label="Character"><span>&#9876;</span><small>Hero</small></button>
+          <button type="button" data-hud="muCampaignScreen" aria-label="Campaign journal"><span>&#10070;</span><small>Quests</small></button>
+          <button type="button" data-hud="muInstancesScreen" aria-label="Dungeon finder"><span>&#9962;</span><small>Finder</small></button>
+          <button type="button" data-char-tab="inventory" aria-label="Inventory"><span>&#127890;</span><small>Bag</small></button>
+          <button type="button" data-drawer="bestiary" aria-label="Guide and bestiary"><span>&#10087;</span><small>Guide</small></button>
+          <button type="button" data-hud="muInterfaceScreen" aria-label="Interface panels"><span>&#9878;</span><small>UI</small></button>
+          <button type="button" data-hud="muOptionsScreen" aria-label="Options"><span>&#9881;</span><small>Options</small></button>
+        </nav>
+        <div class="mu-orb mu-orb-mp" aria-label="Mana"><span class="mu-orb-fill" id="muOrbMpFill"></span><b id="muOrbMpText">—</b><small>MP</small></div>
+      </div>
+    </div>
+
+    <div id="muHandCursor" aria-hidden="true"><svg viewBox="0 0 34 40"><path d="M11 3v17M16.5 2v15M22 4v13M27 8v10c0 8-4.5 14-11.5 14S5 29 3.6 22.5L2 15c-.4-2.2 2.6-3.2 4-1.4L8 16V6c0-2 3-2 3 0" fill="#e8dfc8" stroke="#4a3820" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 20v9M16.5 19v9M22 18v8" stroke="#b59a63" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+    <!-- Floating Toast Notification -->
+    <div id="muToast" class="mu-toast" role="status" aria-live="polite"></div>
+
+    <!-- Game Guide & Info Modal Popup -->
+    <div id="muInfoModal" class="mu-modal" aria-hidden="true">
+      <div class="mu-modal-backdrop" id="muModalBackdrop"></div>
+      <div class="mu-modal-dialog">
+        <!-- Modal Header -->
+        <div class="mu-modal-header">
+          <div class="mu-modal-title-box">
+            <div class="mu-modal-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <circle cx="12" cy="8" r="1.25" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="mu-logo-lockup mu-head-lockup" aria-hidden="true"><span class="mu-logo-main">AETHERFALL</span><span class="mu-logo-sub">Ring of the Fallen God</span><span class="mu-logo-sub2">SOLO CLASSIC</span></div><h2 class="mu-modal-title">Solo Classic - Aetherfall: Ring of the Fallen God — Guide</h2>
+              <p class="mu-modal-subtitle">Classic build <span id="muBuildVersion"></span> &bull; Controls, Commands, Rates & Gameplay Tips</p>
+            </div>
+          </div>
+          <button id="muModalCloseBtn" class="mu-modal-close" type="button" aria-label="Close Guide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="mu-modal-tabs">
+          <button class="mu-tab-btn active" data-tab="tabControls">Controls</button>
+          <button class="mu-tab-btn" data-tab="tabCommands">Chat Commands</button>
+          <button class="mu-tab-btn" data-tab="tabRealms">Server Realms</button>
+          <button class="mu-tab-btn" data-tab="tabSaves">Save System</button>
+          <button class="mu-tab-btn" data-tab="tabTips">Upgrading &amp; Tips</button>
+          <button class="mu-tab-btn" data-tab="tabAbout">About</button>
+          <button class="mu-tab-btn" data-tab="tabLorencia">Lorencia</button>
+          <button class="mu-tab-btn" data-tab="tabBestiary">Bestiary</button>
+        </div>
+
+        <!-- Modal Scrollable Body -->
+        <div class="mu-modal-body">
+          <!-- Tab 1: Controls -->
+          <div id="tabControls" class="mu-tab-pane active">
+            <h3 class="mu-section-title">Essential Controls & Hotkeys</h3>
+            <div class="mu-guide-grid">
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Movement & Combat</div>
+                <ul class="mu-hotkey-list">
+                  <li><span class="mu-key-combo"><kbd>Left Click</kbd></span><span>Move, pick up items, interact with NPCs</span></li>
+                  <li><span class="mu-key-combo"><kbd>Right Click</kbd></span><span>Cast selected spell or combat skill</span></li>
+                  <li><span class="mu-key-combo"><kbd>Auto Button</kbd></span><span>Toggle AFK auto-attack (continuous combat skill)</span></li>
+                  <li><span class="mu-key-combo"><kbd>Ctrl</kbd> + <kbd>Click</kbd></span><span>Player vs Player (PvP) attack force mode</span></li>
+                </ul>
+              </div>
+
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Interface Windows</div>
+                <ul class="mu-hotkey-list">
+                  <li><span class="mu-key-combo"><kbd>C</kbd></span><span>Character Stats & Attributes Window</span></li>
+                  <li><span class="mu-key-combo"><kbd>I</kbd> or <kbd>V</kbd></span><span>Inventory & Equipment Window</span></li>
+                  <li><span class="mu-key-combo"><kbd>P</kbd></span><span>Party Management Window</span></li>
+                  <li><span class="mu-key-combo"><kbd>G</kbd></span><span>Guild Management Window</span></li>
+                  <li><span class="mu-key-combo"><kbd>Enter</kbd></span><span>Open Chat Bar / Command Input</span></li>
+                  <li><span class="mu-key-combo"><kbd>Esc</kbd></span><span>Options Menu / Close active dialogs</span></li>
+                </ul>
+              </div>
+
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Potions & Skill Hotkeys</div>
+                <ul class="mu-hotkey-list">
+                  <li><span class="mu-key-combo"><kbd>Q</kbd></span><span>Quick drink Health Potion (HP)</span></li>
+                  <li><span class="mu-key-combo"><kbd>W</kbd></span><span>Quick drink Mana Potion (MP)</span></li>
+                  <li><span class="mu-key-combo"><kbd>E</kbd></span><span>Quick drink Stamina / Antidote Potion</span></li>
+                  <li><span class="mu-key-combo"><kbd>Ctrl</kbd> + <kbd>Q/W/E</kbd></span><span>Assign hovered inventory potion to Q, W, or E</span></li>
+                  <li><span class="mu-key-combo"><kbd>1</kbd> .. <kbd>0</kbd></span><span>Activate assigned skill</span></li>
+                  <li><span class="mu-key-combo"><kbd>Ctrl</kbd> + <kbd>0-9</kbd></span><span>Bind highlighted skill to number hotkey</span></li>
+                </ul>
+              </div>
+
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Map, Radar & Loot</div>
+                <ul class="mu-hotkey-list">
+                  <li><span class="mu-key-combo"><kbd>Space</kbd></span><span>Pick up nearest dropped item or Zen</span></li>
+                  <li><span class="mu-key-combo"><kbd>Alt</kbd></span><span>Toggle / Highlight all item names on ground</span></li>
+                  <li><span class="mu-key-combo"><kbd>Tab</kbd></span><span>Toggle Minimap overlay radar</span></li>
+                  <li><span class="mu-key-combo"><kbd>M</kbd></span><span>Open Fast Move / Map Warp destination menu</span></li>
+                  <li><span class="mu-key-combo"><kbd>H</kbd></span><span>Open Event Timers (Blood Castle, Devil Square)</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mu-guide-card mu-ps5-card">
+              <div class="mu-guide-card-head">PS5 DualSense Controller</div>
+              <p class="mu-ps5-pair"><strong>Pairing:</strong> hold <kbd>Create</kbd> + <kbd>PS</kbd> until the light bar flashes, pair the controller in your iPhone&rsquo;s Bluetooth settings, then open this game and press any button. A gold badge in the top bar confirms it is connected.</p>
+              <ul class="mu-hotkey-list">
+                <li><span class="mu-key-combo"><kbd>Left Stick</kbd></span><span>Walk</span></li>
+                <li><span class="mu-key-combo"><kbd>Right Stick</kbd></span><span>Move the cursor</span></li>
+                <li><span class="mu-key-combo"><kbd>Cross &#10005;</kbd></span><span>Hold left mouse &mdash; move, pick up, talk / confirm in menus</span></li>
+                <li><span class="mu-key-combo"><kbd>R2</kbd> / <kbd>R1</kbd></span><span>Hold right mouse &mdash; cast selected skill</span></li>
+                <li><span class="mu-key-combo"><kbd>Square &#9633;</kbd></span><span>Health potion (Q)</span></li>
+                <li><span class="mu-key-combo"><kbd>Triangle &#9651;</kbd></span><span>Mana potion (W)</span></li>
+                <li><span class="mu-key-combo"><kbd>L2</kbd></span><span>Stamina / antidote potion (E)</span></li>
+                <li><span class="mu-key-combo"><kbd>L1</kbd></span><span>Pick up nearest item or Zen (Space)</span></li>
+                <li><span class="mu-key-combo"><kbd>L3</kbd> / <kbd>R3</kbd></span><span>Minimap (Tab) / Warp menu (M)</span></li>
+                <li><span class="mu-key-combo"><kbd>D-Pad</kbd></span><span>Arrow keys / move through menus</span></li>
+                <li><span class="mu-key-combo"><kbd>Circle &#9711;</kbd> / <kbd>Create</kbd></span><span>Esc &mdash; options, close dialogs</span></li>
+                <li><span class="mu-key-combo"><kbd>Options</kbd></span><span>Enter &mdash; chat and confirm</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tab 2: Player Commands -->
+          <div id="tabCommands" class="mu-tab-pane">
+            <h3 class="mu-section-title">In-Game Chat Commands (Press Enter to type)</h3>
+            <p class="mu-section-sub">Type these commands directly into the in-game chat box to boost your solo progression.</p>
+            <div class="mu-table-wrap">
+              <table class="mu-table">
+                <thead>
+                  <tr>
+                    <th>Command</th>
+                    <th>Syntax / Arguments</th>
+                    <th>Function & Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>/str</code></td>
+                    <td><code>/str &lt;points&gt;</code></td>
+                    <td>Instantly add unassigned points into Strength</td>
+                  </tr>
+                  <tr>
+                    <td><code>/str auto</code></td>
+                    <td><code>/str auto &lt;target&gt;</code></td>
+                    <td>Auto-allocates points into Strength upon level up</td>
+                  </tr>
+                  <tr>
+                    <td><code>/agi</code></td>
+                    <td><code>/agi &lt;points&gt;</code></td>
+                    <td>Instantly add unassigned points into Agility</td>
+                  </tr>
+                  <tr>
+                    <td><code>/vit</code></td>
+                    <td><code>/vit &lt;points&gt;</code></td>
+                    <td>Instantly add unassigned points into Vitality</td>
+                  </tr>
+                  <tr>
+                    <td><code>/ene</code></td>
+                    <td><code>/ene &lt;points&gt;</code></td>
+                    <td>Instantly add unassigned points into Energy</td>
+                  </tr>
+                  <tr>
+                    <td><code>/reset</code></td>
+                    <td><code>/reset</code></td>
+                    <td>Reset character once max level is reached for bonus stat points</td>
+                  </tr>
+                  <tr>
+                    <td><code>/reset auto</code></td>
+                    <td><code>/reset auto &lt;S&gt; &lt;A&gt; &lt;V&gt; &lt;E&gt;</code></td>
+                    <td>Enable automated reset loop with target stat distribution</td>
+                  </tr>
+                  <tr>
+                    <td><code>/grandreset</code></td>
+                    <td><code>/grandreset</code></td>
+                    <td>Perform Grand Reset after reaching reset milestones</td>
+                  </tr>
+                  <tr>
+                    <td><code>/pkclear</code></td>
+                    <td><code>/pkclear</code></td>
+                    <td>Cleanse PK (Player Killer / Outlaw) status back to normal</td>
+                  </tr>
+                  <tr>
+                    <td><code>/clearinv</code></td>
+                    <td><code>/clearinv</code></td>
+                    <td>Wipe unequipped items in inventory bags (equipped gear is safe)</td>
+                  </tr>
+                  <tr>
+                    <td><code>/move</code></td>
+                    <td><code>/move &lt;Town/Map&gt;</code></td>
+                    <td>Teleport to Lorencia, Devias, Noria, LostTower, Atlans, Tarkan, etc.</td>
+                  </tr>
+                  <tr>
+                    <td><code>/post</code></td>
+                    <td><code>/post &lt;message&gt;</code></td>
+                    <td>Global broadcast message to world channel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 3: Server Realms -->
+          <div id="tabRealms" class="mu-tab-pane">
+            <h3 class="mu-section-title">Dedicated Difficulty Realms</h3>
+            <p class="mu-section-sub">Each realm has completely isolated characters, inventories, and vaults tailored to your playstyle.</p>
+            <div class="mu-realms-grid">
+              <div class="mu-realm-card realm-easy">
+                <div class="mu-realm-card-title">Lorencia [Story]</div>
+                <div class="mu-realm-rate">300x EXP Rate &bull; Classic</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 300</li>
+                  <li><strong>Item Drop Rate:</strong> 150% (High drop rate)</li>
+                  <li><strong>Zen Drop Rate:</strong> 100%</li>
+                  <li><strong>Monster Damage & HP:</strong> 0.7x (Soft monsters)</li>
+                  <li><strong>NPC Shops:</strong> Standard Classic</li>
+                  <li><strong>Grand Reset:</strong> 50 Resets</li>
+                </ul>
+              </div>
+
+              <div class="mu-realm-card realm-medium">
+                <div class="mu-realm-card-title">Noria [Classic]</div>
+                <div class="mu-realm-rate">100x EXP Rate &bull; Classic</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 400</li>
+                  <li><strong>Item Drop Rate:</strong> 100% (Balanced)</li>
+                  <li><strong>Zen Drop Rate:</strong> 50%</li>
+                  <li><strong>Monster Damage & HP:</strong> 1.0x (Classic authentic)</li>
+                  <li><strong>NPC Shops:</strong> Standard Classic</li>
+                  <li><strong>Grand Reset:</strong> 100 Resets</li>
+                </ul>
+              </div>
+
+              <div class="mu-realm-card realm-hard">
+                <div class="mu-realm-card-title">Devias [Hardcore]</div>
+                <div class="mu-realm-rate">30x EXP Rate &bull; Hardcore</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 400</li>
+                  <li><strong>Item Drop Rate:</strong> 50% (Rare drops)</li>
+                  <li><strong>Zen Drop Rate:</strong> 25%</li>
+                  <li><strong>Monster Damage & HP:</strong> 1.5x (Dangerous mobs)</li>
+                  <li><strong>NPC Shops:</strong> Standard Classic</li>
+                  <li><strong>Grand Reset:</strong> 150 Resets</li>
+                </ul>
+              </div>
+
+              <div class="mu-realm-card realm-fun-easy">
+                <div class="mu-realm-card-title">Golden Tree [FUN]</div>
+                <div class="mu-realm-rate">300x EXP Rate &bull; FUN Mode</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 300</li>
+                  <li><strong>Item Drop Rate:</strong> 150%</li>
+                  <li><strong>Zen Drop Rate:</strong> 100%</li>
+                  <li><strong>Monster Damage & HP:</strong> 0.7x</li>
+                  <li><strong>NPC Shops:</strong> Top Gear, Wings & Kundun Boxes</li>
+                  <li><strong>Grand Reset:</strong> 50 Resets</li>
+                </ul>
+              </div>
+
+              <div class="mu-realm-card realm-fun-medium">
+                <div class="mu-realm-card-title">Icarus [FUN]</div>
+                <div class="mu-realm-rate">100x EXP Rate &bull; FUN Mode</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 400</li>
+                  <li><strong>Item Drop Rate:</strong> 100%</li>
+                  <li><strong>Zen Drop Rate:</strong> 50%</li>
+                  <li><strong>Monster Damage & HP:</strong> 1.0x</li>
+                  <li><strong>NPC Shops:</strong> Top Gear, Wings & Kundun Boxes</li>
+                  <li><strong>Grand Reset:</strong> 100 Resets</li>
+                </ul>
+              </div>
+
+              <div class="mu-realm-card realm-fun-hard">
+                <div class="mu-realm-card-title">Atlans [FUN Hard]</div>
+                <div class="mu-realm-rate">30x EXP Rate &bull; FUN Mode</div>
+                <ul class="mu-card-perks">
+                  <li><strong>Reset Level:</strong> Level 400</li>
+                  <li><strong>Item Drop Rate:</strong> 50%</li>
+                  <li><strong>Zen Drop Rate:</strong> 25%</li>
+                  <li><strong>Monster Damage & HP:</strong> 1.5x</li>
+                  <li><strong>NPC Shops:</strong> Top Gear, Wings & Kundun Boxes</li>
+                  <li><strong>Grand Reset:</strong> 150 Resets</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Save System -->
+          <div id="tabSaves" class="mu-tab-pane">
+            <h3 class="mu-section-title">Cryptographic Vault & Save Management</h3>
+            <div class="mu-saves-info-box">
+              <div class="mu-info-item">
+                <div class="mu-info-icon">&#9670;</div>
+                <div>
+                  <strong>Instant & Periodic Auto-Save:</strong>
+                  <p>Your characters, inventories, stats, and warehouse vaults are automatically saved every 10 minutes, as well as on character reset and logout. You can also click the <strong>Save</strong> button in the top bar anytime to force an instant save.</p>
+                </div>
+              </div>
+              <div class="mu-info-item">
+                <div class="mu-info-icon">&#9670;</div>
+                <div>
+                  <strong>AES-256-GCM Encryption & Offline Storage:</strong>
+                  <p id="muSaveStorageDesc">All save files are stored in your browser's persistent LocalStorage (or local disk vault in the Desktop app), protected with military-grade AES-GCM-256 encryption and SHA-256 tamper-proof checksum verification.</p>
+                </div>
+              </div>
+              <div class="mu-info-item">
+                <div class="mu-info-icon">&#9670;</div>
+                <div>
+                  <strong>Exporting Backups:</strong>
+                  <p>Click the <strong>Export</strong> icon in the top bar to download an encrypted backup file (<code>.musav</code>). Keep this safe so you never lose your hard-earned items and resets.</p>
+                </div>
+              </div>
+              <div class="mu-info-item">
+                <div class="mu-info-icon">&#9670;</div>
+                <div>
+                  <strong>Importing on Any Device:</strong>
+                  <p>Click <strong>Import</strong> to restore a previously downloaded save file. The game will automatically load your data and reload the WebAssembly client smoothly.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Tips & Upgrading -->
+          <div id="tabTips" class="mu-tab-pane">
+            <h3 class="mu-section-title">Classic 0.97k Equipment Upgrades & Secrets</h3>
+            <div class="mu-guide-grid">
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Jewels & Upgrades</div>
+                <ul class="mu-tips-list">
+                  <li><strong>Jewel of Bless:</strong> Upgrades items from +0 up to +6 with a <strong>100% success rate</strong>.</li>
+                  <li><strong>Jewel of Soul:</strong> Upgrades items from +7 to +9. Base success is 50%, increased to 75% for items with Luck!</li>
+                  <li><strong>Jewel of Life:</strong> Adds additional damage or defense options (up to +16). 50% success rate.</li>
+                  <li><strong>Chaos Machine:</strong> Located in Noria (180, 102). Used for crafting +10 / +11 items and Level 1 / Level 2 Wings!</li>
+                </ul>
+              </div>
+
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Beginner Progression Guide</div>
+                <ul class="mu-tips-list">
+                  <li><strong>Early Levels (1-20):</strong> Hunt Spiders, Budge Dragons, and Hounds outside Lorencia or Noria town gates.</li>
+                  <li><strong>Mid Levels (20-80):</strong> Move to Devias (Worms, Ice Monsters, Yetis) or Dungeon for higher EXP and Jewel drops.</li>
+                  <li><strong>Lost Tower & Atlans (80-160):</strong> Hunt Shadow, Balrog, and Bahamut. High chance of Excellent weapon and armor drops.</li>
+                  <li><strong>Tarkan & Death Beam Knight (160+):</strong> Endgame solo hunting ground for Mutant, Iron Wheel, and Death Beam Knight.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 6: About & Author -->
+          <div id="tabAbout" class="mu-tab-pane">
+            <h3 class="mu-section-title">About Solo Classic - Aetherfall: Ring of the Fallen God</h3>
+            <p class="mu-section-sub">A dark-fantasy solo classic: 9 races, 18 classes, 12 acts, 90 instances &mdash; playable in your browser with touch or a PS5 controller.</p>
+            <div class="mu-about-container">
+              <div class="mu-guide-card mu-author-card">
+                <div class="mu-author-header">
+                  <div class="mu-author-avatar-wrap"><div class="mu-author-avatar-fallback" style="display:flex;">&#30334;</div></div>
+                  <div class="mu-author-details">
+                    <h4 class="mu-author-name">Rimhin Studios: Hyakume Shinpo</h4>
+                    <span class="mu-author-handle">&#30334;&#30446;&#36827;&#27497; &mdash; Hundred-Eyes Progress</span>
+                    <p class="mu-author-bio">Canadian independent studio, Oakville, Ontario.<br>Players first, honestly: no pay-to-win, power is earned in the world.<br>&copy; 2026 ArkansasIo / Rimhin Studios</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Technology</div>
+                <ul class="mu-tips-list">
+                  <li><strong>WebAssembly client + in-browser GameServer:</strong> the whole world runs on your device &mdash; zero-latency solo play, no external server required.</li>
+                  <li><strong>Encrypted local saves:</strong> characters and vaults persist on this device with integrity checks; export a backup from Options anytime.</li>
+                  <li><strong>Phone-first shell:</strong> touch joystick, on-screen keyboard, and PS5 DualSense support around the classic world.</li>
+                </ul>
+              </div>
+              <p class="mu-pick-note">Licence: upstream open-source code &copy; its authors, MIT licence (notice retained); original game assets &copy; Webzen.</p>
+            </div>
+          </div>
+
+          <!-- Tab 7: Lorencia -->
+          <div id="tabLorencia" class="mu-tab-pane">
+            <h3 class="mu-section-title">Solo Classic - Aetherfall: Ring of the Fallen God</h3>
+            <p class="mu-section-sub">The redesigned shell around the classic 0.97k world: title screen, character creation, options, controller support, and the instance roster.</p>
+            <div class="mu-guide-grid">
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">9 Races &times; 18 Classes</div>
+                <ul class="mu-tips-list">
+                  <li>Choose from 9 races (Lorencian to Kanturu Gearborn) and 18 classes on the <strong>Create Character</strong> screen. Your hero is saved on this device and shown on the title screen.</li>
+                  <li>The classic game world still has its original playable classes, so every Lorencia class shows which in-game class it <strong>plays as</strong> for now &mdash; Enter World creates that hero for you automatically — sign-in and character selection happen behind the Aether cover, never on the old screens. Distinct in-game races and classes arrive in a later phase.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">90 Instances</div>
+                <ul class="mu-tips-list">
+                  <li>The <strong>Instances</strong> roster lists 30 dungeons, 20 raids, 25 trials, and 15 towers.</li>
+                  <li>It is the Lorencia roadmap for now &mdash; named instances with levels and bosses, not yet playable in-game. Blood Castle and Devil Square events already exist in the world.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Fairies 1&ndash;9</div>
+                <ul class="mu-tips-list">
+                  <li><strong>T1</strong> Pebble Sprite &middot; <strong>T2</strong> Ember Imp &middot; <strong>T3</strong> Noria Leaf Fairy &middot; <strong>T4</strong> Devias Frost Fairy &middot; <strong>T5</strong> Atlans Tide Fairy &middot; <strong>T6</strong> Tarkan Ash Fairy &middot; <strong>T7</strong> Icarus Sky Fairy &middot; <strong>T8</strong> Losttower Grave Fairy &middot; <strong>T9</strong> Golden Tree Fairy.</li>
+                  <li>Tiers 1&ndash;2 ride the existing Guardian Angel and Imp pet items; tiers 3&ndash;9 arrive as new pet items in a later phase.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Rarity 1&ndash;9</div>
+                <ul class="mu-tips-list">
+                  <li><strong>T1</strong> Common &middot; <strong>T2</strong> Fine &middot; <strong>T3</strong> Rare &middot; <strong>T4</strong> Heroic &middot; <strong>T5</strong> Epic &middot; <strong>T6</strong> Legendary &middot; <strong>T7</strong> Mythic &middot; <strong>T8</strong> Celestial &middot; <strong>T9</strong> Lorencian.</li>
+                  <li>Rarity layers over +0&ndash;+11 enhancement and excellent options; real rarity rolls arrive with the server phase.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Renamed Weapons &amp; Armor</div>
+                <ul class="mu-tips-list">
+                  <li>Examples: Legendary Sword &rarr; <strong>Sword of the Golden Tree</strong>, Dark Breaker &rarr; <strong>Gravebreaker</strong>, Black Dragon set &rarr; <strong>Black Dragon of Tarkan</strong>, Grand Soul &rarr; <strong>Grand Soul of Lost Tower</strong>.</li>
+                  <li>In-game item names change when server + client data rebuild together &mdash; tooltips keep the old names until then.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Levels 1&ndash;720, Ranks &amp; Titles</div>
+                <ul class="mu-tips-list">
+                  <li>Your shell profile tracks level 1&ndash;720 across <strong>12 ranks</strong>: Squire of Lorencia, Knight Errant, Knight of the Tree, Banner Knight, Knight Captain, Knight Commander, Lord of the Marches, High Lord, Warlord, Grand Warlord, Champion of Lorencia, Dawnbringer Eternal.</li>
+                  <li>Campaign titles run Rootwarden (Act I) to Dawnbringer (Act XII). Renamed NPCs (Hanzo &rarr; Master Smith Corvin, Potion Girl Amy &rarr; Alchemist Amy), in-game ranks, and nameplate titles land in the server/client phase; the journal profile is shell-side for now.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Professions &amp; Realms</div>
+                <ul class="mu-tips-list">
+                  <li><strong>Professions:</strong> Mining, Herbalism, Skinning, Fishing, Lumberjacking, Crystal Harvesting + 12 crafting professions (Blacksmithing to Fairy Taming &amp; Breeding), skill 1&ndash;720 in the journal; real crafting in the server phase.</li>
+                  <li><strong>Realms:</strong> Lorencia [Story], Noria [Classic], Devias [Hardcore], Golden Tree [FUN], Icarus [FUN], Atlans [FUN Hard] &mdash; renamed, rates unchanged, saves stay keyed to the realm you choose; Enter World signs you in automatically.</li>
+                </ul>
+              </div>
+              <div class="mu-guide-card">
+                <div class="mu-guide-card-head">Options</div>
+                <ul class="mu-tips-list">
+                  <li><strong>Options</strong> (title menu and top bar) controls the shell: touch controls, on-screen keyboard, sound mute, fullscreen, controller status, and save export/import/reset. Settings persist on this device.</li>
+                  <li>In the world, the Aether HUD carries your HP/MP orbs, Battle Power, hotbar, minimap, quest tracker and chat; the Menu drawer holds Character, Campaign, Instances, Options and Save.</li>
+                  <li><strong>Server streaming:</strong> no download to start &mdash; homepage, title, realms and character creation work immediately. The world files are hosted on this same server and stream progressively in the background (about 210 MB first time, Wi-Fi recommended; the classic engine needs its full data package before Enter World opens, so zones cannot lazy-load yet). A dropped connection resumes from the byte it reached, and finished files stay cached on this device &mdash; later visits load from cache and only an update/patch re-downloads, only the files that changed. Options shows cache status and can clear it (saves untouched).</li>
+                  <li><strong>Aethervale art:</strong> class, race, boss, monster and item art in the shell (creation, selection, Bestiary, instance cards, equipment and inventory) is presentation art from the Aethervale pack, lazy-loaded per screen. In-world 3D models are still the classic bundle&rsquo;s &mdash; new models roll out only after the prototype is approved. Title music is the current Lorencia theme.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        <div id="tabBestiary" class="mu-tab-pane">
+            <h3 class="mu-section-title">Bestiary</h3>
+            <p class="mu-section-sub">374 creatures and bosses beneath the Great Aethertree. Locked until seen; discovered when encountered; fully unlocked when seen and slain. Progress saves on this device.</p>
+            <div id="muBestiaryProgress" class="mu-bestiary-progress" aria-live="polite"></div>
+            <div id="muMonsterShowcase"></div>
+            <div id="muBestiaryDetail" class="mu-bestiary-detail" hidden></div>
+            <input id="muBestiarySearch" class="mu-text-input" type="search" placeholder="Search the bestiary" aria-label="Search the bestiary">
+            <div id="muBestiaryGrid" class="mu-bestiary-grid"></div>
+            <button type="button" id="muBestiaryMore" class="mu-toggle" style="margin-top:12px">Show more</button>
+          </div>
+        </div>
+        <div class="mu-modal-footer">
+          <div class="mu-modal-foot-left">
+            <span class="mu-modal-foot-tip">Tip: Press <kbd>Enter</kbd> in-game anytime to open chat and type player commands.</span>
+            <span class="mu-modal-foot-sep">&bull;</span>
+            <span class="mu-modal-author-link">Rimhin Studios: Hyakume Shinpo</span><span class="mu-build-line" data-build-line>Version 1.1.0 &middot; Build 126 &middot; 2026.12.21 &middot; &ldquo;Fallen Crowns&rdquo; &middot; Build ID AO-LOR-126</span>
+          </div>
+          <button id="muModalCloseFooter" class="mu-top-btn" type="button">Close Guide</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="status">Starting…</div>
+    <pre id="log"></pre>
+    <canvas id="canvas" width="640" height="480" tabindex="-1" oncontextmenu="return false"></canvas>
+    <div id="muWorldCover" role="dialog" aria-label="Entering Aetherfall">
+      <div class="mu-cover-panel">
+        <div class="mu-logo-lockup" role="img" aria-label="Solo Classic - Aetherfall: Ring of the Fallen God">
+          <span class="mu-logo-main">AETHERFALL</span>
+          <span class="mu-logo-sub">Ring of the Fallen God</span>
+          <span class="mu-logo-sub2">SOLO CLASSIC</span>
+        </div>
+        <h2 class="mu-cover-title">Beneath the Great Aethertree</h2>
+        <p class="mu-cover-text" id="muCoverText">Signing you in and entering the world — no classic sign-in screen, ever.</p>
+        <ol class="mu-cover-steps" id="muCoverSteps" aria-label="Entering progress">
+          <li data-step="realm">Realm</li>
+          <li data-step="signin">Sign-in</li>
+          <li data-step="hero">Hero</li>
+          <li data-step="world">World</li>
+        </ol>
+        <div id="muCoverChars" class="mu-cover-chars" hidden></div>
+        <div class="mu-cover-actions">
+          <button type="button" id="muCoverRetry" class="mu-menu-plate mu-plate-primary mu-plate-play" hidden>Try Again</button>
+          <div class="mu-cover-shell-row">
+            <button type="button" id="muCoverRefresh" class="mu-cover-secondary" title="Refresh loading — resumes from cache, finished files are not re-downloaded">&#8635; Refresh</button>
+            <button type="button" id="muCoverRepair" class="mu-cover-secondary" title="Run diagnostics and auto-fix safe issues">&#128295; Repair</button>
+            <button type="button" id="muCoverCharacters" class="mu-cover-secondary">Characters</button>
+            <button type="button" id="muCoverCreate" class="mu-cover-secondary">+ Create Character</button>
+            <button type="button" id="muCoverBack" class="mu-cover-secondary">Back to Title</button>
+          </div>
+        </div>
+        <p class="mu-cover-licence">Solo Classic engine: andvolodko/mu-online-solo-classic (MIT)</p>
+      </div>
+    </div>
+    <div id="muStick" aria-label="Move"><div id="muStickKnob"></div></div>
+    <button id="muRBtn" type="button" aria-label="Right mouse">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="7" y="3" width="14" height="22" rx="7"></rect>
+        <path d="M14 3v9h7"></path>
+        <path d="M15 6.5h4.2" stroke-width="2.4"></path>
+      </svg>
+    </button>
+    <button id="muKeyBtn" type="button" aria-label="Keyboard">
+      <svg width="26" height="18" viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="1" y="1" width="24" height="16" rx="2"></rect>
+        <path d="M4 5h2M8 5h2M12 5h2M16 5h2M20 5h2M5 9h2M9 9h2M13 9h2M17 9h2M6 13h14"></path>
+      </svg>
+    </button>
+    <div id="muKeys">
+      <div class="row">
+        <button type="button" data-vk="49" data-ch="49">1</button>
+        <button type="button" data-vk="50" data-ch="50">2</button>
+        <button type="button" data-vk="51" data-ch="51">3</button>
+        <button type="button" data-vk="52" data-ch="52">4</button>
+        <button type="button" data-vk="53" data-ch="53">5</button>
+        <button type="button" data-vk="54" data-ch="54">6</button>
+        <button type="button" data-vk="55" data-ch="55">7</button>
+        <button type="button" data-vk="56" data-ch="56">8</button>
+        <button type="button" data-vk="57" data-ch="57">9</button>
+        <button type="button" data-vk="48" data-ch="48">0</button>
+      </div>
+      <div class="row">
+        <button type="button" data-vk="81" data-ch="113">q</button>
+        <button type="button" data-vk="87" data-ch="119">w</button>
+        <button type="button" data-vk="69" data-ch="101">e</button>
+        <button type="button" data-vk="82" data-ch="114">r</button>
+        <button type="button" data-vk="84" data-ch="116">t</button>
+        <button type="button" data-vk="89" data-ch="121">y</button>
+        <button type="button" data-vk="85" data-ch="117">u</button>
+        <button type="button" data-vk="73" data-ch="105">i</button>
+        <button type="button" data-vk="79" data-ch="111">o</button>
+        <button type="button" data-vk="80" data-ch="112">p</button>
+      </div>
+      <div class="row">
+        <button type="button" data-vk="65" data-ch="97">a</button>
+        <button type="button" data-vk="83" data-ch="115">s</button>
+        <button type="button" data-vk="68" data-ch="100">d</button>
+        <button type="button" data-vk="70" data-ch="102">f</button>
+        <button type="button" data-vk="71" data-ch="103">g</button>
+        <button type="button" data-vk="72" data-ch="104">h</button>
+        <button type="button" data-vk="74" data-ch="106">j</button>
+        <button type="button" data-vk="75" data-ch="107">k</button>
+        <button type="button" data-vk="76" data-ch="108">l</button>
+      </div>
+      <div class="row">
+        <button type="button" class="wide" data-lock="16">shift</button>
+        <button type="button" data-vk="90" data-ch="122">z</button>
+        <button type="button" data-vk="88" data-ch="120">x</button>
+        <button type="button" data-vk="67" data-ch="99">c</button>
+        <button type="button" data-vk="86" data-ch="118">v</button>
+        <button type="button" data-vk="66" data-ch="98">b</button>
+        <button type="button" data-vk="78" data-ch="110">n</button>
+        <button type="button" data-vk="77" data-ch="109">m</button>
+        <button type="button" class="wide" data-vk="8" data-ch="8">⌫</button>
+      </div>
+      <div class="row">
+        <button type="button" data-vk="27">esc</button>
+        <button type="button" data-lock="17">ctrl</button>
+        <button type="button" class="space" data-vk="32" data-ch="32">space</button>
+        <button type="button" data-vk="37">←</button>
+        <button type="button" data-vk="38">↑</button>
+        <button type="button" data-vk="40">↓</button>
+        <button type="button" data-vk="39">→</button>
+        <button type="button" class="wide" data-vk="13" data-ch="13">enter</button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var g = document.getElementById('muTitleGuide');
+        var f = document.getElementById('muTitleFullscreen');
+        if (g) g.addEventListener('click', function () { if (window.muOpenInfoModal) window.muOpenInfoModal(); });
+        if (f) f.addEventListener('click', function () { if (window.muToggleFullscreen) window.muToggleFullscreen(); });
+      })();
+    </script>
+
+    <!-- Unthrottled Background Worker Timer (AFK Progression Support) -->
+    <script src="assets/bg_timer.js?v=aether119"></script>
+
+    <!-- Preloader Lifecycle & Dynamic Particles -->
+    <script src="assets/preloader.js?v=aether126"></script>
+
+    <!-- Patch cache: streams + caches engine files, patch-only redownload -->
+    <script src="assets/patch_cache.js?v=aether126"></script>
+
+    <!-- Application Controller & Client/Server Worker Bridge -->
+    <script src="assets/app.js?v=aether125"></script>
+    <script src="assets/shell_screens.js?v=aether126"></script>
+    <script src="assets/interface.js?v=aether121"></script>
+
+    <!-- WebGL2 WebAssembly Game Client Core (shell_login.js) is injected by
+         muBootEngine on Play / Enter World, so the homepage never waits on
+         or downloads the 210 MB world data upfront. -->
+  </body>
+</html>

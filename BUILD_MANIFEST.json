@@ -1,0 +1,12 @@
+{
+  "name": "Solo Classic - Aetherfall: Ring of the Fallen God",
+  "description": "A Norse fallen-god dark-fantasy solo classic MMORPG shell around the classic 0.97k world: 9 races, 18 classes, dungeon finder, bestiary, and a resized phone HUD.",
+  "version": "Version 1.1.0",
+  "build": "Build 126",
+  "buildDate": "2026.12.21",
+  "buildName": "Fallen Crowns",
+  "buildId": "AO-LOR-126",
+  "patch": "2026.12.21-126",
+  "shellAssets": ["index.html", "assets/style.css?v=aether126", "assets/shell_screens.js?v=aether126", "assets/preloader.js?v=aether126", "assets/patch_cache.js?v=aether126", "assets/interface.js?v=aether121", "assets/app.js?v=aether125"],
+  "binariesExcludedFromTextRoute": ["assets/shell_login.data (~210 MB)", "assets/shell_login.wasm", "assets/muserver.data", "assets/muserver.wasm", "all .webp/.jpg/.png art", "assets/title_theme.mp3", "assets/three.min.js", "assets/models/Monster45-Devil.glb (828060 bytes)", "assets/models/Vaelthor-v5.glb (15063108 bytes)"]
+}
